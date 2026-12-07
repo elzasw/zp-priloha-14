@@ -4,8 +4,8 @@ Tento repozitář zveřejňuje data serveru příkladů přílohy č. 14 Základ
 pravidel pro zpracování archiválií (ZP) – *Závazné příklady popisu původců
 a entit v ostatních rolích*. Příklady se upravují v aplikaci ELZA a ukládají
 se na server příkladů. Server každou uloženou změnu zapíše jako jeden commit
-a hned ji odešle sem. Kdokoli tak může nezávisle na serveru ověřit, co a kdy
-bylo uloženo.
+a hned ji odešle sem. Kdokoli tak může nezávisle na serveru ověřit, co, kdy
+a kdo uložil.
 
 Dokumentace pravidel a serveru: <https://stands.nacr.cz/zp/pril14/next/>
 
@@ -35,6 +35,10 @@ Větev `main` obsahuje jen tento popis.
   Soubor zneplatněného příkladu zůstává na místě.
 - Jeden commit je jedna transakce serveru. Do větví instalací zapisuje jen
   server a historii nepřepisuje.
+- Autorem commitu se změnou z ELZA je uživatel, který ji odeslal, uvedený
+  jménem (např. „NArP: Jméno Příjmení“); totéž jméno nese `store.json`
+  a revize příkladu. Počáteční import a zásahy správce serveru mají vlastní
+  označení.
 
 ## Jak změny ověřit
 
