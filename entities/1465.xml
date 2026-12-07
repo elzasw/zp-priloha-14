@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1465" entityType="CLUB" entityUuid="c4e9ae83-aa07-402f-8d42-a957b0f81d91" state="ERS_APPROVED">
+    <revision>
+        <rev>d20d49ab-4dd1-4222-adee-6c93438ecfe7</rev>
+        <metadataRev>137f3e14-c570-4fd0-a1b6-58cb4461a06b</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="9fc92cda-9626-4b30-954c-881fabd0bfa4" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="375de1ee-7558-4799-a7db-45502abf6e84">Diecézní charita XY</string>
+                <string type="NM_MINOR" uuid="1ba39b94-9b73-4065-8fda-01b045e60f86">Farní charita XY</string>
+            </items>
+        </part>
+        <part partUuid="c5ba4900-9895-4699-b271-fe15fd8fe2c9" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="2c706bd3-f6a9-45a0-8454-d1e939425358"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_221200" type="ZP_PRIL14_SKTEMAT" uuid="a8372b78-3c6c-489e-845d-0f8c7f1d1292"/>
+                <string type="BRIEF_DESC" uuid="43846e8b-f3a5-4549-9d20-0c1445623fa6">místní organizace sociálně-podpůrného sdružení</string>
+                <string type="ZP_PRIL14_NOTE" uuid="97e4283d-1866-4b7a-b045-f0477688dec0">arcidiecézní; pro organizace bez právní subjektivity; spadá pod Charitu Česká republika (do 2006 Česká katolická charita)</string>
+            </items>
+        </part>
+        <part partUuid="8f6edcb5-efd8-4ec0-b12b-726426dc521b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9f3b0ce0-5046-4447-8161-c3fde9d0e6cf">
+                    <entityRef entityUuid="cefd784b-b2e0-4259-94a4-c1504185e7b5"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="52deaa6d-ba8c-4be9-92d5-2f12f9a0d162" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bc919a67-a09e-402e-9de2-e89a07fe395e">
+                    <entityRef entityUuid="748ef1f3-01fa-4e49-b4e8-b6a58f979aac"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="24e9f933-afcc-419b-a241-8f4f9d0326be" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c2b0d82a-2a27-4946-8471-a365ba028084">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f1663c0e-ed9e-499f-bc7e-27c7333435f7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d1e50a73-ed12-4858-a53b-d46d5c9cf643">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

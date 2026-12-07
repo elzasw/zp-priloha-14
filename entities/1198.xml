@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1198" entityType="CLUB" entityUuid="693abcb3-87df-4746-8f0c-bb058fce605a" state="ERS_APPROVED">
+    <revision>
+        <rev>6c9ad79e-c38e-4461-a98e-84228726bf9a</rev>
+        <metadataRev>6a12e9dc-0d0e-4f4b-8571-731714f42c26</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="9ef095fa-e90a-4d75-98c9-5f8493e92e8d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b3b0b19c-8b0b-4940-990c-4992ffe89eaf">Sokol</string>
+                <string type="NM_MINOR" uuid="26f7e5ee-505d-4b1b-9e7d-c6942957ab15">Tělocvičná jednota XY</string>
+            </items>
+        </part>
+        <part partUuid="f72c02f2-7710-438a-9d4b-5608512df674" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ca2da3a4-4cd6-4cdd-8868-f7a4c6f8996e">Česká obec sokolská; Československá obec sokolská</string>
+                <string type="NM_MINOR" uuid="de4a89a7-0e1c-4f58-8787-48d52aebedbd">Tělocvičná jednota XY</string>
+            </items>
+        </part>
+        <part partUuid="9e0b8ea0-fa8d-4e10-8575-aa985026f239" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="55283fc2-f8e5-4b20-bf49-e37e8a46acc6"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_200100" type="ZP_PRIL14_SKTEMAT" uuid="c793d807-2e04-44d7-b159-963d5d95b6d7"/>
+                <string type="BRIEF_DESC" uuid="2c370bc3-9cba-4515-b4c8-b66b103c3238">místní organizace zájmového tělovýchovného sdružení</string>
+                <string type="ZP_PRIL14_CHRO" uuid="49ad7410-3b73-4d78-a622-6e5ea11acd68">-1952</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="610bd8ec-42f5-437c-be17-4977726ca089">sokolové (členové tělovýchovných spolků) - připojuje se k fyzickým osobám</string>
+            </items>
+        </part>
+        <part partUuid="9408efc6-6f7e-4035-858c-8fd71ae3c9ee" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="838a27fa-3ac2-4ec4-bdf9-821c55b9b8ca">
+                    <entityRef entityUuid="d175d16e-4030-4e1f-acb7-b58976f4c4d8"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="082a2d37-ce27-4275-952d-0fc8601187ce" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d86856c3-91b4-43d8-80d6-1443743cd102">
+                    <entityRef entityUuid="0edd2e57-0139-4042-aed3-357b86b3f4d7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7f45424e-f66c-4387-851d-dc19ca2452e4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b1bc8f33-b445-4c7e-a9dd-781c3fe2d04d">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d2f3a43f-ff93-43e7-809a-d3af54752a53" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d39d8601-a3a3-471d-8011-ca5c214b77bf">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="cec0670b-251e-4813-9c03-6c9b50c098c0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="82780c39-0700-480a-b920-0ec9f327d456">
+                    <entityRef entityUuid="82d40bd0-ada5-4469-8ed3-62e8fabc2bd3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0682b3d5-6090-4a89-9497-23e105ed8e59" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="aa2469e0-f516-4873-8031-1f27c09f2f02">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

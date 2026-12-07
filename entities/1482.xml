@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1482" entityType="HEALTH_AND_EDU" entityUuid="67429d26-f81f-4fec-8463-a832ce15aea2" state="ERS_APPROVED">
+    <revision>
+        <rev>481ea18d-9ac3-437a-93d6-952a3590b540</rev>
+        <metadataRev>c79104cf-6bbe-4dc7-8f1b-7b5e612dd84b</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="2880d7cc-c3af-43ef-8fe1-7f4b75693ede" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="591ffcca-e014-48da-885d-ec370a7cfcc5">Československý ústav práce</string>
+            </items>
+        </part>
+        <part partUuid="3505245b-5361-4374-be96-f4b5ff2c8b43" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="48022a46-1d28-4a54-855a-aff96b68981e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_240400" type="ZP_PRIL14_SKTEMAT" uuid="21cd8d01-5ffd-4c07-8468-2c7b9946bab4"/>
+                <string type="BRIEF_DESC" uuid="c5a08edc-84a5-4d39-affb-79e7abaeec8b">organizace pro studium lidské práce, např. v oblastech psychotechniky a hygieny</string>
+            </items>
+        </part>
+        <part partUuid="b674bc78-26af-46b4-8f9a-0fa369ac21f1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="929920e7-7491-4c36-997e-a6cc0eca7a74">
+                    <entityRef entityUuid="569583e8-58e8-402b-bd5c-af9213562b2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="655b9e04-64a7-48b1-a7e5-1b9642e8f6f2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3dcd1820-326c-4d54-8fc3-3ec25baa5c59">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3437d758-a5f5-4eb6-bc3b-4da5140e4597" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0834e42d-8371-445b-bf2b-2349e68a0801">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="486113b6-9cb9-4c7a-b897-1a87ad27f6e3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c5839153-45a2-426a-8f5e-b0abcbb4dd89">
+                    <entityRef entityUuid="479d3996-3a10-403e-af92-2f98ece7ae78"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

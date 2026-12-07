@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1311" entityType="CLUB" entityUuid="0d84830d-d495-49dd-a696-e1e1f34e28f2" state="ERS_APPROVED">
+    <revision>
+        <rev>eb857c1d-2213-4276-9e3a-a093ea3e3c8e</rev>
+        <metadataRev>5cedc5a6-ebaa-4cb9-8602-616c5dbedc18</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="cf72d9f1-e6d7-40cd-9f14-2fe381b4427e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0cac1b8f-5227-4bfd-8cd9-a08fccfb7867">Spolek rodáků a přátel XY</string>
+            </items>
+        </part>
+        <part partUuid="92a4aebf-de7a-43e4-82ed-06ff61168cab" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="f3828f0f-67fc-4497-94e2-71c816096430"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_201700" type="ZP_PRIL14_SKTEMAT" uuid="f564f12a-a43b-46a0-a245-64873f8989c3"/>
+                <string type="BRIEF_DESC" uuid="e05c7f2e-073b-4462-91b8-a4778843b081">krajanské sdružení</string>
+            </items>
+        </part>
+        <part partUuid="45864d0a-0831-4b2b-9a10-fe408b99ecff" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="39c432df-5081-4a84-8d1f-4569d0195527">
+                    <entityRef entityUuid="fcff895f-90b7-416d-9c6f-1c0bfacd2cfc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="18a70b49-9d83-4578-b0a3-531385e070d6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="70e2031e-f6fb-4e82-a758-2b99aa133803">
+                    <entityRef entityUuid="1afab6b6-9414-4288-b81e-6680760d1346"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4d8ca2ad-ac25-4048-9bb6-b7e3b7ad2cb5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="830a6747-5201-4aae-8515-bd617bd2cbd0">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

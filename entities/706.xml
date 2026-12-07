@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="706" entityType="HEALTH_AND_EDU" entityUuid="7e1811a8-a44b-4162-a32a-b05c9d7c9ddf" state="ERS_APPROVED">
+    <revision>
+        <rev>2d8867ac-82dc-4b95-b6d4-8db2e0ed49e9</rev>
+        <metadataRev>eebfe612-9eeb-4a72-a1c8-833ebf87d915</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="3c78fdc4-5681-4dea-8c3d-85e882336919" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b6ba23d1-900e-48d5-b196-39fd10cd8fa0">Domov mládeže XY</string>
+            </items>
+        </part>
+        <part partUuid="fb9dc87d-9419-4a7e-8e91-b53ff15041d5" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="8494cca0-06a9-49b9-ab68-0d1425a821d7"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_91400" type="ZP_PRIL14_SKTEMAT" uuid="20655a4e-8136-4167-99ff-47aa2692b57f"/>
+                <string type="BRIEF_DESC" uuid="c9150a9d-2705-4661-88ed-32be43a5935a">ubytovací a stravovací zařízení pro školy</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="b4ecdda8-f8d4-44dc-9822-33f85371c3f8">veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace
+příspěvkové organizace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="78d71c57-ed83-496f-9a0f-e5e509b134aa">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="b478c741-c16f-471f-a1d2-64ad0659862b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="97df462b-ad5e-403b-878b-c27295544fb4">
+                    <entityRef entityUuid="2dfa9403-24a0-47b2-b92d-2435f24966d7"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="883" entityType="HEALTH_AND_EDU" entityUuid="fd8b396b-3978-433b-b093-8a37c12fb2e1" state="ERS_APPROVED">
+    <revision>
+        <rev>a37a415d-99d5-4610-b39a-cfc05503639d</rev>
+        <metadataRev>5d9a23ca-d6ac-4738-bc74-236c5796d606</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="db0d8cb8-fcd9-4a8e-9aa8-de739bbeb782" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f8c0d1cd-eafb-4d59-8bfd-5b4d626db0b0">Chlapecký domov XY</string>
+            </items>
+        </part>
+        <part partUuid="0100f07a-bc24-4aa6-9e76-0f7f1e7b37f2" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="9012dd58-3e3a-4450-adb9-2a0d1e8c8310"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160500" type="ZP_PRIL14_SKTEMAT" uuid="72386a5e-e60e-44f5-95fd-7b1e7c01e2be"/>
+                <string type="BRIEF_DESC" uuid="501a99c4-dc21-4f55-b578-032d0adf59b8">zařízení pro výchovu a péči o děti</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="47f68cb5-e3f5-4f10-8bbe-6ba9c734a1e3">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="94b4df2b-0a77-412c-9948-cb54e21e961b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d5e5cb13-6633-43c2-a99f-4927b09cc2bc">
+                    <entityRef entityUuid="68df36fd-a659-453a-8fd9-e91e700c9a7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

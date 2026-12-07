@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="810" entityType="COMPANY" entityUuid="856e890a-33a2-4ccb-8b50-70ba92b479a4" state="ERS_APPROVED">
+    <revision>
+        <rev>0e112cc4-9f31-445b-ae8d-50e3c0368584</rev>
+        <metadataRev>a5a5c94d-8b7f-4571-a0f0-1b5c3a374022</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="f98c2ba3-4854-4977-984d-5fd41e4fab56" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="db742597-b9ab-4efe-9cee-e5e5b6ef43f5">Státní pojišťovna XY</string>
+            </items>
+        </part>
+        <part partUuid="32011cd9-ce10-48ea-ad83-3b3477f4906f" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="2aa4c2d2-dbb0-482d-9ea4-fa11758d349d"/>
+                <string type="BRIEF_DESC" uuid="0fd2be63-cffd-4e18-a9ce-022b8d9bf90b">finanční instituce poskytující pojištění</string>
+                <string type="ZP_PRIL14_CHRO" uuid="c26a615c-ab13-4d6c-82f2-5a22d481b78f">1953-1968</string>
+            </items>
+        </part>
+        <part partUuid="d9c3aa67-20bb-464b-a541-7ae05b7aa5ed" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="189b0a67-0946-49ce-9eb4-1af284b9e2cf">
+                    <entityRef entityUuid="114a776e-e9b4-4aa2-bea2-9da1ce0016c5"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9867cc03-99e1-4d99-beb3-ddfdf463ad46" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="02df2c08-3894-4a1a-b715-a032404fb5fb">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

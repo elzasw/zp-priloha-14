@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="67" entityType="PUBLIC_ADMINISTRATION" entityUuid="8932ed8f-ad94-4edf-a4ff-a5e59ca8fe75" state="ERS_APPROVED">
+    <revision>
+        <rev>c8ae4e2c-1c77-4525-b712-ca76c9476b21</rev>
+        <metadataRev>194e88ce-1981-417e-9853-918b5f925786</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="08d2d58d-11dc-4c08-a46c-044d315ed165" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="41ece576-ba67-43e7-baf8-cf68658fe8ea">Česko</string>
+                <string type="NM_MINOR" uuid="3f6770bd-66ff-4bb8-9856-c7ab8d62336f">AB agentura regionálního rozvoje XY</string>
+            </items>
+        </part>
+        <part partUuid="cdc74671-28ab-46bb-ba86-204bfa81dd01" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="32668c63-5657-4f58-9412-c8d5df22ef5a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10300" type="ZP_PRIL14_SKTEMAT" uuid="e906a9bf-96b4-4d3b-9a75-3d46d75fe12b"/>
+                <string type="BRIEF_DESC" uuid="34c17502-5284-4da9-9a0f-1cb54d8cd928">organizace pro podporu a koordinaci hospodářského a sociálního rozvoje</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="575090d6-3c18-40e5-92d4-24333b8dd4c0">regionální rozvojové agentury zakládané samosprávou nebo soukromými subjekty</string>
+            </items>
+        </part>
+        <part partUuid="fb012177-b7b6-4729-bc49-8e9a280c9f32" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="08f86304-b2eb-43e6-a20c-4326f2426b25">
+                    <entityRef entityUuid="eee93467-d9b9-408a-85d9-aa980ceb3cb7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2a1f66b7-ce7e-49e3-995e-10351a36cf70" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="986bebef-947c-49ff-90a2-1fc9a3c81d2a">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6231987c-748f-4aa8-8466-55888cfdeece" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="51cc8802-9469-4081-9450-ab5b04daeaa3">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8601785f-fcb0-449a-bfbd-d550043eabd5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="41280013-f7fd-4ffa-81ce-29d1d4be1903">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

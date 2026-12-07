@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="263" entityType="ORGANIZATION" entityUuid="aa998865-c04b-454d-8182-cf68eed68cf4" state="ERS_APPROVED">
+    <revision>
+        <rev>9d92f403-f459-4de0-904d-ee3eaa85631a</rev>
+        <metadataRev>5c167c02-944e-4f48-acfd-1dd3c7e37e84</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="2b884150-ee97-494b-bab1-05f481ac3aa8" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="dbbfea99-55d1-4bfb-aae1-35c1269b1e11">Svazek obcí ‹doplnit›</string>
+            </items>
+        </part>
+        <part partUuid="7a814911-0cbc-4e73-8ecf-54f85a2f26b3" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="0a985204-983e-4a04-aa12-3468532d9c9c"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_40630" type="ZP_PRIL14_SKTEMAT" uuid="5e09380f-dba1-45b0-8335-ce44409765f9"/>
+                <string type="BRIEF_DESC" uuid="6c63a3f2-098f-4a25-bd66-5e41fe19283e">regionální sdružení obcí</string>
+            </items>
+        </part>
+        <part partUuid="5f8bd8f2-107f-4990-99af-a8805404e69f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b56defc1-ee68-488e-9aa8-7e64a37c47ca">
+                    <entityRef entityUuid="d1934d3d-be2e-4568-b078-b76f35bb8722"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0eec710b-dfb0-4e87-9424-44c6f10a0fa5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f9a1d47f-1b8d-4bad-bebc-9cee189e6215">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

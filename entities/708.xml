@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="708" entityType="HEALTH_AND_EDU" entityUuid="78d26d1c-78cd-4514-9cfd-97ff4810b1de" state="ERS_APPROVED">
+    <revision>
+        <rev>04509514-915f-49e7-9116-193e554f74ed</rev>
+        <metadataRev>3f24dc11-b56a-4d7c-a110-132ca309f773</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="0494c589-88ce-4a4b-b699-d285a72d8fe1" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ca893738-81be-4ded-8dcf-0a4d679db823">Školní statek XY</string>
+            </items>
+        </part>
+        <part partUuid="adfdb15a-081f-490a-9980-8b475358e455" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="44768a21-c544-4dad-8362-f3c666c1b708"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_91400" type="ZP_PRIL14_SKTEMAT" uuid="7dcc1724-b67b-4cd2-8787-5f5b6eedb0ca"/>
+                <string type="BRIEF_DESC" uuid="ad1abfd6-456d-437d-b1f5-dcb0cbf4dff6">výukové zařízení pro odborné školy</string>
+                <string type="ZP_PRIL14_NOTE" uuid="2cc9967d-f11c-4246-bc0a-c766442741e9">pouze pokud je samostatný</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="bc551776-322d-4a06-870a-67fc69fcfe3e">veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace
+příspěvkové organizace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="ba55c81d-6e6d-4c8a-9b1d-5bc0fae2ea14">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="b763034f-8425-46ec-ab1d-e918f6aa33d9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6f015f97-c344-480d-a12b-88f1d36fcad1">
+                    <entityRef entityUuid="6e8a9e1e-39f2-48e1-80e0-445b4deb082e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

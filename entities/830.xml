@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="830" entityType="HEALTH_AND_EDU" entityUuid="c2fe598e-0088-4019-a9b6-d7b345f120f3" state="ERS_APPROVED">
+    <revision>
+        <rev>2761c6a9-c602-466e-9717-d1ae57482a74</rev>
+        <metadataRev>05c2b066-ecd0-46c2-9097-484925715f67</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="e03beb26-cffa-4482-89b8-a6790cea08bf" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9896dae9-908e-4873-a21a-8112c359d3ec">Centrum XY</string>
+            </items>
+        </part>
+        <part partUuid="7c80c92d-e29e-4676-b7eb-24c75c18a150" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="942697a3-37b1-4f56-bc51-5ff264fc675e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160210" type="ZP_PRIL14_SKTEMAT" uuid="34b81ca2-7a01-4db5-a85f-c5d75db41f83"/>
+                <string type="BRIEF_DESC" uuid="961f3751-8c45-4bb6-8791-629e9022aee3">zdravotnické zařízení ambulantní</string>
+                <string type="ZP_PRIL14_NOTE" uuid="3f449818-092c-4cbe-9960-a8bf9cb006e9">kardiovaskulární a transplantační chirurgie, medicentrum</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="34093298-992f-4500-95db-8bd369039489">zdravotní zařízení, případně jejich druhy
+veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+    </parts>
+</entity>

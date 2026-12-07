@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1322" entityType="CLUB" entityUuid="5f425368-b799-4195-811d-6c7b32ce05da" state="ERS_APPROVED">
+    <revision>
+        <rev>cf4c895e-2b42-4543-9031-836a3df5def5</rev>
+        <metadataRev>81f4251b-590d-4334-9fb8-306768264410</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="e201eb17-a775-40a3-9bc8-828d3db9e126" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7e86084a-98a2-48c7-8122-a3fe322497ca">Pionýrská skupina AB XY</string>
+            </items>
+        </part>
+        <part partUuid="3a42c845-20cd-427d-873b-1a6068a56afa" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="19fe363f-d916-4023-9481-5b589bbe1029">PS PO ČSM AB XY</string>
+            </items>
+        </part>
+        <part partUuid="987d6d1d-29dd-4c02-ba4e-bf06392f6b0d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="529d7a3b-3665-44ae-b5fb-375a04c19bd8"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_210100" type="ZP_PRIL14_SKTEMAT" uuid="e42bc609-c81c-42de-963c-ab2f73771d2e"/>
+                <string type="BRIEF_DESC" uuid="c08c6b64-2498-48c2-bab8-f8392d166c0e">místní organizace zájmového mládežnického sdružení</string>
+                <string type="ZP_PRIL14_CHRO" uuid="e3a52139-e0b7-4049-b8a8-25ed2e9ae00a">1949-1968</string>
+            </items>
+        </part>
+        <part partUuid="d70d1b99-c726-4367-a264-cbac4a2797fb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b2394af4-75b2-45dc-8ae5-6fa9c9df02ac">
+                    <entityRef entityUuid="07264a9b-2a9a-4efb-8564-2ee3e6ba63c9"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6601478e-84aa-46db-a8d4-6737a45ff218" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b212176d-15e8-4bf1-a6c1-773803ff60fe">
+                    <entityRef entityUuid="908f0eb8-b6bb-4547-b0c1-aa08a37d7ac2"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1deb5619-d440-412d-9190-651368a1a69b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="68b483ce-76c6-4752-945b-afbf8cf87f82">
+                    <entityRef entityUuid="0edd2e57-0139-4042-aed3-357b86b3f4d7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="de1a35a7-2939-4861-8707-fb5843110c72" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3b5573d5-3dfc-44e3-a439-bb500e3ad17b">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="12001315-c9c7-4ae5-8432-66e0ca987364" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="67e010ff-3040-496a-92c3-9af78eaf6b4d">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="66f122a3-aa97-42c4-8ca6-7cfd76e8d783" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2b124fe8-1e75-4c0f-8627-65cd0ed57848">
+                    <entityRef entityUuid="a490f901-bb8a-45ba-93ce-292a0976f48a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e29f909f-6ffd-4c7c-a8f3-2cd1c937bd52" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c0780217-f621-409a-8f02-7333b9dc910b">
+                    <entityRef entityUuid="23e17da8-4f62-4074-a2b3-91839f286287"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

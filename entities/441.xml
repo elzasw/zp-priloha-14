@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="441" entityType="GUILD" entityUuid="ffcccabb-6d81-4e39-a6df-7109bfa06e6b" state="ERS_APPROVED">
+    <revision>
+        <rev>79996e70-5a2d-47c6-bb9d-02bd3bf268f5</rev>
+        <metadataRev>2e1ca66d-b7f5-417c-bd12-213b354bf890</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="dbbf42b8-6c94-435a-b153-2ae9fd3bc6c4" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8ac91e46-1878-401a-a153-51b481ca670a">Nationalsozialistisches Fliegerkorps</string>
+                <string type="NM_MINOR" uuid="901849c3-4b46-4e99-b22f-ea49505a584b">Standarte XY</string>
+            </items>
+        </part>
+        <part partUuid="5d3a6ff3-2de9-4b45-93b2-ce5cb3cd1671" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="efbca7f5-8022-43c7-91a6-9f77e50b1096">NSFK; Nacionálně socialistický letecký sbor; Národně socialistický letecký sbor</string>
+                <string type="NM_MINOR" uuid="846cf899-7486-4eae-8688-a6e4c52c6eca">Standarte XY; Standarta XY</string>
+            </items>
+        </part>
+        <part partUuid="c52c6ad3-95a8-4bf5-b73e-b80de2424722" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="3c99a448-2b1c-4861-a521-2377211b3914"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60620" type="ZP_PRIL14_SKTEMAT" uuid="7d70f04a-fb07-4b88-ad5e-cb8c52ac5375"/>
+                <string type="BRIEF_DESC" uuid="dd705426-3e67-4af8-add1-d45456b64935">organizační složka NSDAP</string>
+            </items>
+        </part>
+        <part partUuid="54b6d58f-49c3-42d1-b582-f4a8ee5f3328" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7d70f83b-8c9a-4fcd-b75d-b513d706dab1">
+                    <entityRef entityUuid="7ce4359f-3c57-4aba-99a2-2182bbdf3a62"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9bf3b0a4-a5b7-450e-832e-1f8852efa1a7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1245000d-57be-42d0-b243-ddf86f86db64">
+                    <entityRef entityUuid="0b79e04c-72f9-4f56-9741-abacda87cce7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2984d370-7438-499d-942f-201282d35423" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="523c7f5b-3d88-4b81-b3f3-42868347c428">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="64d9d420-0afa-4d31-998d-f1327b5303c1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="20e7aeda-0dc7-4a7f-a368-936844951ce2">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="cf90a86a-f98b-4b71-8b2f-0bd7e7603b3a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="df9ccf30-ae71-4d6e-8587-3fa9301933aa">
+                    <entityRef entityUuid="422f3d52-9dfa-4d1a-b9fa-9e0c13e779d6"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

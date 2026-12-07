@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1519" entityType="CHURCH" entityUuid="55b67dca-c225-4f0f-9639-4ebd2c9a3158" state="ERS_APPROVED">
+    <revision>
+        <rev>58061019-161e-43f7-af43-2d7654608db0</rev>
+        <metadataRev>0b7a79d9-74e6-4084-bfe5-cb4f96899c7e</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="5ec49b3c-7497-48d1-bde7-a535b20435af" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d39d0484-0c72-4b0c-9321-c6ac9fa5466d">Bosí augustiniáni</string>
+                <string type="NM_MINOR" uuid="a291c607-0252-4bd4-be6d-89ce0568c22a">Konvent XY</string>
+            </items>
+        </part>
+        <part partUuid="34fe0ffe-7490-43a5-9811-0387429f6575" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8c164c78-fb58-464b-9b19-4636284aa932">Řád bosých augustiniánů; Ordo fratrum eremitarum S. Augustini discalceatorum; OESAdisc; OAD</string>
+                <string type="NM_MINOR" uuid="61622366-8950-4614-85ce-b981bc1ee1ac">Konvent XY</string>
+            </items>
+        </part>
+        <part partUuid="054bd2e9-59d1-43be-9c7c-a026568aef61" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="26a33326-6ad0-41ea-a267-8b8367997e78"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250140" type="ZP_PRIL14_SKTEMAT" uuid="dcf415b7-ae7c-4318-9ee1-6d64e373edde"/>
+                <string type="BRIEF_DESC" uuid="389be43a-cffc-4b7a-9c11-e8c866e58334">organizační jednotka řeholního institutu</string>
+                <string type="ZP_PRIL14_NOTE" uuid="59b18117-e974-462a-ad3b-28d68abe4dae">nezaměňovat s jinými augustiniánskými řády</string>
+            </items>
+        </part>
+        <part partUuid="886f861d-668d-4928-a28d-3998a6a87c1c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6e7f1ea4-3555-4b8b-b116-4769cbeb4b22">
+                    <entityRef entityUuid="f5438816-123b-47c5-8a30-4c0aeee0415a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="60000203-8342-4329-aa69-75e5989d07d0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5ef446be-7890-4fd5-8ad0-98e915cbd4bb">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1f348a98-8dcb-4c85-9a06-ad4258ab7835" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="71710807-64af-4046-923e-bd65df8f8841">
+                    <entityRef entityUuid="724ca7c4-e049-43bd-97ce-49ed422b5370"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

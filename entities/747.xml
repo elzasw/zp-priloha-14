@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="747" entityType="COMPANY" entityUuid="9ba9bf20-a1eb-480a-8b98-275ee24d6e16" state="ERS_APPROVED">
+    <revision>
+        <rev>5db475f7-ceaf-47ad-a2d8-fa951e2a5ea5</rev>
+        <metadataRev>fe54e01c-63c3-461b-979b-0ea8836ba7e9</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="f7e0fe46-45c8-4ffb-b78b-50c3712af5c7" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7d0c4a02-7996-41c8-b2ca-c5e1eff8b8d1">Severomoravské státní lesy</string>
+            </items>
+        </part>
+        <part partUuid="a1bd7248-4442-4549-b58d-188c53042380" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c14c1431-694e-451e-9863-90e4848dc55c">Krajská správa lesů v Místku</string>
+            </items>
+        </part>
+        <part partUuid="ef4daa59-76d1-46e3-a288-522931fa3d2f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="015a454a-02f2-44ed-a92b-49c6cf4fde1b">Krajská správa lesů Ostrava ve Frýdku-Místku</string>
+            </items>
+        </part>
+        <part partUuid="a397d939-002a-42cd-8972-7a6f25007067" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="5777dcc6-720c-449b-aec7-0f3891132868">Krajská správa lesů Ostrava se sídlem v Krnově</string>
+            </items>
+        </part>
+        <part partUuid="13a0acae-6ed9-4502-80ef-b42a5465b0d7" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="73e653a4-53a1-4ced-993b-177c2337d439">Státní lesy v Krnově</string>
+            </items>
+        </part>
+        <part partUuid="4ca1bfaf-3db2-4a3b-87c4-05ac56476b35" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="573ad0f8-bd8f-4347-9c8c-2d9a2ed78fc1"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_140230" type="ZP_PRIL14_SKTEMAT" uuid="7dcb3084-6632-437d-be93-0bbbc66cc095"/>
+                <string type="ZP_PRIL14_CHRO" uuid="d0fca52b-728c-4da0-b88c-76b362161a3e">1956-1988</string>
+                <string type="ZP_PRIL14_NOTE" uuid="603c0710-d4a2-4b1c-8287-f4743bbc50e2">krajská úroveň řízení; U některých podniků proběhla v roce 1988 (případně později) změna korporativnosti ze státní hospodářské organizace na státní podnik. V tom případě se zakládá AAZ i pro fázi státního podniku až do privatizace.</string>
+            </items>
+        </part>
+        <part partUuid="2a732130-f960-4b96-85ab-18044bbb2288" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8931c512-7f21-4d33-839e-a74898250444">
+                    <entityRef entityUuid="bf9d72f3-4de5-4dfd-bd00-1c0dd8ff5e3c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="fd20e51c-4614-4e97-aed9-0eee6adb1e42" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7b9a5255-b0c8-491a-94f9-2f70b857b8c3">
+                    <entityRef entityUuid="cdcf07e8-97fd-4840-9e05-9f80962823e3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8b5175b9-1067-4c46-8233-4e277a95cba1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ea4e16d1-5875-4003-afbf-b8904b965217">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="53c05e8f-6f7a-4e46-8788-7f5a198294ae" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="60aa472c-122b-4db0-8cbd-a6846dab4b57">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="73afdee6-8dc1-4276-b5db-d5cd92e4a832" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="df368cd6-5e02-4f95-ad21-50ca3a4569a1">
+                    <entityRef entityUuid="00587091-b4ba-4de0-99a0-f27130ab9545"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="af8ed2e2-d3a6-4bda-95fc-13a51c0e0327" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4cc3a90f-347b-4951-9169-9421294cdadf">
+                    <entityRef entityUuid="3778cda1-d354-465c-b45f-cc5e50ac56aa"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8f114de2-4800-43df-92a4-97331e006636" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9d2a9c65-d34d-4906-b919-be94d0a1131c">
+                    <entityRef entityUuid="8ca1f197-c07a-4134-9efc-943ffe4b2e5e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

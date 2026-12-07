@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="385" entityType="ARMY" entityUuid="e218bc2b-beab-4bc3-a210-ed5765e6de45" state="ERS_APPROVED">
+    <revision>
+        <rev>6600a871-4340-49f0-b94a-5c54bac6eb31</rev>
+        <metadataRev>08e7092b-2888-461f-a7bc-4c57fd9f4f85</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="3f7fc6a2-fc67-476c-ad22-8c4c9e588482" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="17ead1a0-3c2a-4b62-b007-7e5d394781d2">Geheime Staatspolizei</string>
+                <string type="NM_MINOR" uuid="1e5deb5c-2539-4f40-907c-7997d1018ffe">Stelle XY</string>
+            </items>
+        </part>
+        <part partUuid="16d04b81-e776-43cc-b5e2-224d15578046" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="851f5d24-a803-4cc5-991f-e0fb1906ae4a">Gestapo XY; Tajná státní policie</string>
+                <string type="NM_MINOR" uuid="d361a484-e63e-4fef-9202-fdd17eb30cf7">Služebna XY (vztahuje se k hlavní části VAR Tajná státní policie)</string>
+            </items>
+        </part>
+        <part partUuid="c56fc8d3-f1b9-4df7-bd0a-208ca5eb5d11" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MINOR" type="ZP_PRIL14_OBLIGATION" uuid="f06def5b-2073-4746-ab7e-d94a3d86425f"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60400" type="ZP_PRIL14_SKTEMAT" uuid="69cdaece-92da-4389-a010-6f4963a02c41"/>
+                <string type="BRIEF_DESC" uuid="03327af1-cac6-4d0c-8d20-1df76d25e383">složka nacistického bezpečnostního aparátu</string>
+                <string type="ZP_PRIL14_CHRO" uuid="11c37406-eed1-4e1e-82b6-44938c8edc0b">1938/1939-1944</string>
+                <string type="ZP_PRIL14_NOTE" uuid="6d9c59ff-89bd-4ab3-b164-c97d2fb199aa">v letech 1944-1945 součást Sipo</string>
+            </items>
+        </part>
+        <part partUuid="a6cf829a-3659-4782-8680-08d9734dd192" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2f3195ed-a874-4933-8865-2b06f4cbb36f">
+                    <entityRef entityUuid="59ffdefd-af75-4883-938b-d39c303c7730"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="49697bb0-ff57-4d0c-879b-91d4c67fc013" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fc8642ea-ec7a-4caa-b6cc-0f6bfa5c0454">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="924837f5-2e8b-41d7-895d-f2a0e3077fee" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2f57280b-e7fc-4cbc-b5ac-ac021ba71fc5">
+                    <entityRef entityUuid="fad16036-19e7-4d8c-a6e1-b8c75c636825"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="232176b1-c91a-4fbe-8a6a-c5a9c3ae2c8a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="015bc134-5683-4e05-b010-fcd4829486e2">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="19faed44-7b5e-479f-a773-6825430f88d8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1d132364-c55e-4d35-a4d8-c87975de623e">
+                    <entityRef entityUuid="a3525d2b-c183-4ebb-ae7e-2ad6c0890c98"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d6b3db41-676c-446f-9348-90ac9a2afca7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="551030ae-a58d-44f1-8e8e-f25e9d666b65">
+                    <entityRef entityUuid="45d3a5d1-2289-4f46-bd43-44640909f207"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

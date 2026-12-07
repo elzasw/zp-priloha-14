@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="969" entityType="COMPANY" entityUuid="cbd0da4b-4d5c-4114-a1f7-a12d0f335088" state="ERS_APPROVED">
+    <revision>
+        <rev>83117545-eaf6-41cb-8c6e-4a395ef0b716</rev>
+        <metadataRev>28c935a3-423a-452e-9f92-79fe908f23c8</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="2ac4ea72-45ff-4bd0-9235-9dd62415dc96" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4c04520e-7327-4cc8-9523-27ec4a3ccfba">GRÁL - Železniční a zdravotní pojišťovna</string>
+            </items>
+        </part>
+        <part partUuid="0a7ed64a-f7f3-4272-9665-74a8f565e64a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="1589aafc-79ff-4379-ad31-7272656e980c"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_170700" type="ZP_PRIL14_SKTEMAT" uuid="8974fcfe-0a30-41b8-b9f4-89fbeed1e030"/>
+                <string type="BRIEF_DESC" uuid="aee5bef6-4127-466e-81a2-075c77f190dd">orgán poskytující veřejné zdravotní pojištění</string>
+            </items>
+        </part>
+        <part partUuid="ea1e9bb1-c0fd-4393-8cb4-a4a878c26726" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="732de0d8-6f09-41aa-87a2-d9d538f67022">
+                    <entityRef entityUuid="7136aa3c-3612-4977-a5a2-208d1379cd5f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="856e42c7-6f84-435b-a9f9-40aa8a4aac08" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b13b68f4-ba33-4305-ba14-5b3d84e5d0be">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

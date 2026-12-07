@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="303" entityType="PUBLIC_ADMINISTRATION" entityUuid="57e1210e-a299-4dd3-ab37-cea26ff4cade" state="ERS_APPROVED">
+    <revision>
+        <rev>2a5d8f98-9d5b-43f4-a0cf-602d7e645774</rev>
+        <metadataRev>d872df30-bbc5-4e50-a6c9-c3ec136870a7</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="fa5d17db-8efc-4de4-b92e-63ac6b4f6e9f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="47d4c0ff-5425-41ff-8518-de2b91e7bb22">Internační středisko XY</string>
+            </items>
+        </part>
+        <part partUuid="4d7988f8-08ec-43fd-90ff-8a66be4cb742" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="02a8ac60-a59d-4305-970e-a1d3d95e3ef4">Internační tábor XY</string>
+            </items>
+        </part>
+        <part partUuid="6875d4b0-6e42-4fc7-b00f-ddb4ff4d83ea" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2b6259af-a41b-4db5-9942-cced66d3f896">IS XY</string>
+            </items>
+        </part>
+        <part partUuid="535f40a1-5274-4ba8-99b0-2944c588d02a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="a7ea7b09-04b0-4602-a12c-daf432acc334"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_50500" type="ZP_PRIL14_SKTEMAT" uuid="6122effd-3fed-4c25-9b23-8c45c5786150"/>
+                <string type="BRIEF_DESC" uuid="4edfad00-c116-4977-b2e0-436958d4ba67">zařízení sloužící k zajištění Němců</string>
+                <string type="ZP_PRIL14_NOTE" uuid="d3804df3-7d88-40f5-8ae6-2644aeeba62f">ne vždy se jedná o samostatný fond</string>
+            </items>
+        </part>
+        <part partUuid="698fd143-1f38-4282-9be0-ed63bd5387fb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="77636ac4-2aa7-4ff2-9585-d00c237a189f">
+                    <entityRef entityUuid="a1bec878-b922-4c3d-8352-5244c567bf9c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2a617fc1-9a7e-49ed-ab6b-a36a18bc987f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f615a36c-f173-4e92-8855-6963d3aabd5f">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

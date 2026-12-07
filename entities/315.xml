@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="315" entityType="COMPANY" entityUuid="973f412e-75f5-40ea-86b7-4eddf111d438" state="ERS_APPROVED">
+    <revision>
+        <rev>c02b6b4c-94b0-4211-bf92-5421792437a5</rev>
+        <metadataRev>970cd72c-2fe2-4813-921d-af583facbf19</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="513fa8de-f82e-46ca-96ac-ae9371ee14ca" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2475b181-3654-4d5a-b805-6a597ce8d885">Komunální podnik XY</string>
+            </items>
+        </part>
+        <part partUuid="487dde31-b186-4f7a-80a1-08d52fe95efd" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0b712e37-4225-4b0a-89ec-c39a30aa2bf6">KP XY</string>
+            </items>
+        </part>
+        <part partUuid="7efaf96f-c309-4ba8-a1fa-e4e699abb0e6" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="558691c3-37ad-4168-afd4-e0c9a2705d61"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_50630" type="ZP_PRIL14_SKTEMAT" uuid="8e7132d1-c2bc-480e-879a-d21734da6a11"/>
+                <string type="BRIEF_DESC" uuid="8b8ca6d3-f9ae-46ba-a121-df920087c056">podnik zajišťující drobné služby, ‹popř. specifikace›</string>
+                <string type="ZP_PRIL14_NOTE" uuid="d7e86391-516d-4c56-8b1a-13d1ed1967b1">do charakteristiky popř. doplnit konkrétní zaměření</string>
+                <string type="ZP_PRIL14_TS_NOTE" uuid="ae59aa2f-9043-43ab-8489-25e2c1d78c6b">nikoliv TS 151600!</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="1fd54acb-5b1b-4e9c-a2a5-4ea7a6df1684">komunální služby města</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="53d4cf21-fed4-4a7f-b34d-36b1c213211b">podniky podle oboru</string>
+            </items>
+        </part>
+        <part partUuid="7fe07329-4965-494b-896b-21aed4db50a8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="82d94365-a858-433b-923c-67399f624f94">
+                    <entityRef entityUuid="e44b57e8-8b3f-4448-96ea-506d0353271d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="63b6d13c-07ea-4825-8d9b-e44e7ef9a6bf" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3701e8aa-ab2b-4d90-92e9-20b3fa363547">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="32c9d891-3c3f-425e-a670-69ceab901b85" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1e9e4e5d-6ca9-4c9b-b204-5ac3e9cdf8d6">
+                    <entityRef entityUuid="71eea46e-95cc-41d5-bc80-298c99b12e93"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e0b4b5c1-a3c4-4344-9e96-552dedd873a4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="784adeea-f437-44a5-95ae-27fa4818da44">
+                    <entityRef entityUuid="8ca1f197-c07a-4134-9efc-943ffe4b2e5e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

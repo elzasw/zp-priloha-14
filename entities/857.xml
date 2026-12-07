@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="857" entityType="HEALTH_AND_EDU" entityUuid="83f42563-f3f0-44ae-95bd-a730dbfa6835" state="ERS_APPROVED">
+    <revision>
+        <rev>b41311f9-1f40-478d-b594-df6d302aacf1</rev>
+        <metadataRev>75797632-24af-4d10-896d-4b911d6c527c</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="1ca5824a-05e9-4821-901a-01974c184ef5" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="5159a16d-6177-43b1-82e3-fe899f78fa9a">Výzkumný ústav XY</string>
+            </items>
+        </part>
+        <part partUuid="a0a69c3e-e788-46e4-8921-d6494376a5e9" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="eca259a3-a381-4a9e-9722-c54204d5c08e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160250" type="ZP_PRIL14_SKTEMAT" uuid="2ac9fbf9-a63c-4fea-bfea-5ede7fbf87fb"/>
+                <string type="BRIEF_DESC" uuid="d21df819-2e30-4ab0-b5d7-612be3204774">zdravotnické vědeckovýzkumné zařízení</string>
+                <string type="ZP_PRIL14_NOTE" uuid="7f99293f-25f5-49b1-94a1-64f9403dceeb">klinické a experimentální onkologie, balneologický</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="1f852128-ebc6-44f0-a8e5-b576a9e2355c">výzkumné organizace, případně jejich druhy
+veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace
+korporativnost - např. státní příspěvkové organizace
+případně i druhy zdravotních zařízení podle oboru a zaměření - např. onkologie (lékařská pracoviště)</string>
+            </items>
+        </part>
+        <part partUuid="e455d051-2827-4fb9-8ba5-cc70aecf398d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b119ee66-d3ad-42e8-86a8-b697b43b7707">
+                    <entityRef entityUuid="cf1b16ff-2154-45e3-a12d-95959a5c0312"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

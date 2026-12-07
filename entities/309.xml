@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="309" entityType="PUBLIC_ADMINISTRATION" entityUuid="8794d70d-3052-497b-9a08-8c95483eb018" state="ERS_APPROVED">
+    <revision>
+        <rev>6feb1228-42e4-4700-983a-1c9f7bd0d28f</rev>
+        <metadataRev>4aa16194-c695-4243-97ad-08a62abb44cb</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="b5e57a71-80bf-404f-bd6b-ed7ac5ced0e3" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="83fca80d-e7c1-40db-a6b2-1bc632ac9fb7">Krajský plemenářský podnik XY [datace použití jména: 1973-1988]</string>
+            </items>
+        </part>
+        <part partUuid="301fb829-4790-41a4-b0b6-5687e8a08150" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6dbd92f3-bc30-4b3c-b9fc-dad663d0009c">Ředitelství inseminačních stanic XY</string>
+            </items>
+        </part>
+        <part partUuid="4480fc5c-ecda-4737-a4ad-782640b8cfe8" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="235a4d6f-ddcb-4d2f-833d-6443246cdef1">Krajská správa inseminace XY</string>
+            </items>
+        </part>
+        <part partUuid="f9409f51-08f0-43bc-a590-e0c295cd27ef" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="1ae57e9a-d018-4c47-8781-2aea214e9dd3">Krajská správa inseminačních stanic XY</string>
+            </items>
+        </part>
+        <part partUuid="86c1763b-d7c4-4c85-9f02-c6cb4caef247" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3f404c7a-5977-496d-8450-1f881e7361e4">Krajská správa státních plemenářských stanic XY</string>
+            </items>
+        </part>
+        <part partUuid="13a6fccf-0bbd-4647-876d-25f6cb6b00d9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="007263d5-c0d8-4403-b81a-325140626f82">Krajská plemenářská správa XY</string>
+            </items>
+        </part>
+        <part partUuid="dc87c743-2bb3-493b-9aaa-482735173bad" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b39e7b36-661f-4086-a784-da55dc84d935">Plemenářský podnik XY [datace použití jména: 1967-1972]</string>
+            </items>
+        </part>
+        <part partUuid="4cd6de97-f86b-4799-8335-86829bf5daf0" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="b06c89cb-93d1-4114-a851-b5429bb5ceb4"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_140621" type="ZP_PRIL14_SKTEMAT" uuid="f4490599-1772-418c-aae4-63e40fbb8007"/>
+                <string type="BRIEF_DESC" uuid="1e7f2d4b-6403-4919-be18-d5b3d8ef0307">korporace plemenářské služby</string>
+                <string type="ZP_PRIL14_CHRO" uuid="278f3220-a379-41f3-93ac-cee32cc226e6">1951-1988</string>
+                <string type="ZP_PRIL14_NOTE" uuid="7a4a1657-178c-48ce-ae90-7335e29cde76">Ředitelství inseminačních stanic XY - datace použití jména: 1951
+Krajská správa inseminace XY - datace použití jména: 1952
+Krajská správa inseminačních stanic XY - datace použití jména: 1952-1953
+Krajská správa inseminace XY - datace použití jména: 1953-1955
+Krajská správa státních plemenářských stanic XY - datace použití jména: 1955-1960
+Krajská plemenářská správa XY - datace použití jména: 1960-1967
+Plemenářský podnik XY - datace použití jména: 1967-1972</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="86caa4b7-6223-4207-b518-6825f6c05b2d">Ke korporativnosti viz § 42 zákona č. 109/1964 Sb., zákon č. 86/1972 Sb.
+Na celostátní úrovni existovala Státní plemenářská správa, resp. Státní plemenářský podnik.
+Po 30. 12. 1988 vznikla struktura státního podniku s koncernovými podniky. Viz Obchodní rejstřík k IČ 00017191. Vyžaduje další průzkum.</string>
+            </items>
+        </part>
+        <part partUuid="bd2f87b1-6129-48de-95fc-eedb26e039e0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8db15249-6ecf-4024-b9f1-b2239e0dcfb8">
+                    <entityRef entityUuid="5891d2ce-4e20-4b58-8073-1f8f36c54a1b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9db63219-893d-47a0-8c00-9914a6ee6017" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="608e2d4d-ab8e-4cd6-94c7-fe132eb7b33b">
+                    <entityRef entityUuid="cdcf07e8-97fd-4840-9e05-9f80962823e3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b56c09bc-18fe-469f-8b4d-ab7fa6df3ed8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="cab85bec-2db8-4bc7-bc80-f1188c7712fe">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

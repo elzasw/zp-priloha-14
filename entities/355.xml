@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="355" entityType="PUBLIC_ADMINISTRATION" entityUuid="19526962-8b7f-421c-bc96-28b1158dd2ed" state="ERS_APPROVED">
+    <revision>
+        <rev>7c553c77-3ad9-4e24-87b6-3e539af260e2</rev>
+        <metadataRev>cfb93561-df9a-4e14-9cca-88973553f242</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="981d3509-8c22-483a-8a92-1e9df29b6e49" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="48cdd8b2-d3cb-4c76-bf33-ec2f12612d4b">Hauptzollamt XY</string>
+            </items>
+        </part>
+        <part partUuid="84a3fc10-4751-4d58-9d94-172e547a415c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b131c8f2-255e-4473-860d-dab5966b1228">Hlavní celní úřad XY</string>
+            </items>
+        </part>
+        <part partUuid="13c5cf1e-3608-4c8b-9777-6afeb236f64e" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="7671e3c5-68ba-4fba-9ffe-9d40bb6eccbc"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60200" type="ZP_PRIL14_SKTEMAT" uuid="ed827fa0-5c6a-4a59-94d2-2a54e0a92eba"/>
+                <string type="BRIEF_DESC" uuid="456f78c3-9270-4aaa-8561-143b6bf4ea9d">finanční orgán německé okupační správy pro vyměřování a výběr cel a daní</string>
+            </items>
+        </part>
+        <part partUuid="5ef8128f-0680-45c9-8868-36481a0818de" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="22b04cfe-9ff2-441f-8cc6-e5e1ee9ef563">
+                    <entityRef entityUuid="48c0fa13-b2c1-463a-ab6b-54e1c392e1ab"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="862156ae-c85c-43cc-90ce-10f8fe13f145" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="33a69028-e1e7-403d-a058-770036633a6a">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="bde5d1ba-ba4e-4b20-9fb1-a2e6da10ee1a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f78e0c55-9615-4637-bacb-8c785872d25c">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="becc589b-ba97-429e-9eb2-c50fba82717d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bb1e6c0c-6762-4c59-89da-7b1b9fd08325">
+                    <entityRef entityUuid="a3525d2b-c183-4ebb-ae7e-2ad6c0890c98"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

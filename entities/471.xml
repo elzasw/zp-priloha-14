@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="471" entityType="CLUB" entityUuid="107dbae2-14d2-461a-bcc4-1c2c8851459e" state="ERS_APPROVED">
+    <revision>
+        <rev>519b3791-1d4e-4f02-a857-253302fd4ab1</rev>
+        <metadataRev>699f5d85-7848-426b-ba45-df2ab599b9d3</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="cb2a205b-0bf3-4d2e-877e-56d998747418" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="84705b34-27d6-4409-8325-fc6ef6781351">Nationalsozialistischer Reichsbund für Leibesübungen</string>
+                <string type="NM_MINOR" uuid="e207cb6c-ff20-4bfb-944d-84f88c5989af">Turngruppe XY</string>
+            </items>
+        </part>
+        <part partUuid="a292eb25-6538-4cbe-a50a-cc0de35c515c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a86f92d9-c896-4212-8018-c58e3b664adc">NSRL; Nacionálněsocialistický říšský svaz pro tělesnou výchovu XY</string>
+                <string type="NM_MINOR" uuid="7506c6e4-49dd-4ab2-92e9-5126186599db">Turngruppe XY</string>
+            </items>
+        </part>
+        <part partUuid="e02a29ce-60e1-4231-9586-64157c909352" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="25a2609f-09ca-411b-a696-807e7412c66f"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60620" type="ZP_PRIL14_SKTEMAT" uuid="fbc38c5e-0197-46e4-9f52-054cad37e8ea"/>
+                <string type="BRIEF_DESC" uuid="467b6991-ebeb-4692-94f0-0b5489b9407c">svaz zastřešující sportovní organizace</string>
+            </items>
+        </part>
+        <part partUuid="e9b5782c-78c0-4504-91f1-d25a59e18b5b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7f46cb2b-21e5-4926-ab79-1772ca6187ea">
+                    <entityRef entityUuid="d175d16e-4030-4e1f-acb7-b58976f4c4d8"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0b61ef1b-810f-4567-8e34-5d11fac86b09" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4970467d-f4c9-4566-8e12-77a1b37a7a37">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="cc196feb-66f5-419b-9f93-3e7765c58a81" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b0b26496-0473-4f23-8323-824cb5f3aa51">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="298550dd-d3cb-4326-a3c2-da3026062308" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bde8ae8d-161e-4a6b-8f72-250ae8385421">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

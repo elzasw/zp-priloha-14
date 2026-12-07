@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="871" entityType="HEALTH_AND_EDU" entityUuid="434173d3-f99b-4111-bb2b-ee28709e9355" state="ERS_APPROVED">
+    <revision>
+        <rev>08003fc3-c9ad-41e0-b610-23c10b8effc1</rev>
+        <metadataRev>aaa251f2-83c0-45f9-b89a-c9aaf6eb8090</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="1d1109c9-d644-4348-bdbb-e883aed3cf40" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="92577ec9-6593-484a-84e0-cc6c2fa7ff76">Dětský útulek XY</string>
+            </items>
+        </part>
+        <part partUuid="0bcba6b2-7fbb-4e29-a908-deb7b84ffcda" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="24b5e18f-5432-4c4a-9236-922e555bd080"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160500" type="ZP_PRIL14_SKTEMAT" uuid="cabf3f9a-494b-4f44-94c4-961398b86d8a"/>
+                <string type="BRIEF_DESC" uuid="2d66121d-cf90-45e1-a779-39832565fc20">zařízení pro výchovu a péči o děti</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="c4b953b6-5718-4ae3-8279-49c9d43a7a12">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="59df649b-bfe1-4ce4-9cce-be380e521c7f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6daaf91b-bc20-4a89-bdf3-b4ead20e101b">
+                    <entityRef entityUuid="96115420-f343-4fe0-bc67-f54e98401331"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

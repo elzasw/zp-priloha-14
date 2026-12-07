@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="431" entityType="CLUB" entityUuid="82e01ba2-e5e3-4b87-b798-b7202552cce1" state="ERS_APPROVED">
+    <revision>
+        <rev>65c801a1-3096-4884-a6b8-d03d7cca68e1</rev>
+        <metadataRev>2c495c09-1fc2-4590-b862-5fd630412cdd</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="67d31ba8-dad1-44a1-98f6-fd9a359a9c52" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="92f206b0-4cb0-4266-8595-550f40c1d61f">Hitlerjugend</string>
+                <string type="NM_MINOR" uuid="bf2a7a35-b82a-4903-842a-b79ee814a026">Unterbann XY</string>
+            </items>
+        </part>
+        <part partUuid="02da2fd7-ed3f-44ab-8275-7a744e81cd60" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="54e28d64-fa3e-4f1d-b485-aff7e656948e">Hitler-Jugend; HJ; Hitlerova mládež XY</string>
+                <string type="NM_MINOR" uuid="b078b778-69e6-4a03-a309-d979c1a0ba2b">Unterbann XY</string>
+            </items>
+        </part>
+        <part partUuid="6a855454-4ae1-4505-9dbf-070f91ccd220" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="37209128-9945-42be-8be0-ec3355fcbeca"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60620" type="ZP_PRIL14_SKTEMAT" uuid="3a79913e-928a-45ef-b7e5-ab4c3d40aa5a"/>
+                <string type="BRIEF_DESC" uuid="3e2edfd1-afe7-4074-9226-aa96b5f903db">organizační složka NSDAP - polovojenská organizace pro výchovu mládeže</string>
+            </items>
+        </part>
+        <part partUuid="000b8d1a-769c-4b4b-a273-6196d30156de" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bdfa9ddd-b3e2-472d-b253-b163251ccd30">
+                    <entityRef entityUuid="07264a9b-2a9a-4efb-8564-2ee3e6ba63c9"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="08996e68-3652-46ba-9ea3-9430ef2ec4be" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="04c210d7-607b-410b-b3e4-b3ed460adc63">
+                    <entityRef entityUuid="0b79e04c-72f9-4f56-9741-abacda87cce7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="57672b46-c0b5-4105-a564-2953d9bef1ef" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1505347c-0182-400c-8a43-a6e7fa5757c1">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="39355988-d98b-497c-8a54-2b6fcbe5b738" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="201ef949-bc93-4b3d-af11-0b36dcbf0013">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7b6d3081-6fbd-490f-86fc-7469a6486323" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0e1d9b45-803b-41ca-a522-403423ee7fa3">
+                    <entityRef entityUuid="422f3d52-9dfa-4d1a-b9fa-9e0c13e779d6"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

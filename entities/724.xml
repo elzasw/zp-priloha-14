@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="724" entityType="FAMILY_BRANCH" entityUuid="f513fd93-207b-4934-b849-a18293d2cd8a" state="ERS_APPROVED">
+    <revision>
+        <rev>b9d88e36-3222-4899-a751-46dabfeaf5c9</rev>
+        <metadataRev>bc53e605-d2a6-4fed-afed-de5acb80a3b9</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="71b2f64a-f0aa-4102-8892-0126d9a9e5fa" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b37c8dc7-550d-4f2d-a559-3f57242fcdf4">Auerspergové</string>
+                <string type="NM_MINOR" uuid="7750a20d-12cb-40fa-8db5-f9b6db920052">Žlebská větev</string>
+            </items>
+        </part>
+        <part partUuid="87e40872-c212-4027-bf4a-871180e402cb" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="01308632-105d-411a-a200-65d089cad6d3">Auerspergové</string>
+                <string type="NM_MINOR" uuid="7d9d3381-4cf0-462f-a678-04e5bf1ebd63">Mladší knížecí linie</string>
+            </items>
+        </part>
+        <part partUuid="dc2543ce-a1f5-40dc-ba25-62b6f24ae58c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0ac637c5-3adb-418f-ad1a-0892da509cf6">Auerspergové</string>
+                <string type="NM_MINOR" uuid="2bb1303e-f37a-449b-b47b-49573a2df246">Žlebská knížecí linie</string>
+            </items>
+        </part>
+        <part partUuid="91b0eacf-36e6-44a9-8e7d-186ae2334b8e" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="7104748a-79ea-494c-bb09-a3baeca8bc23"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_110100" type="ZP_PRIL14_SKTEMAT" uuid="6eb55979-db2b-4238-9081-8f78d55d7d84"/>
+                <string type="BRIEF_DESC" uuid="7dd460b8-e8e8-46c0-95a1-68e7fb32180e">větev šlechtického rodu s rodovým sídlem v Čechách</string>
+                <string type="ZP_PRIL14_CHRO" uuid="28d550db-4bc5-433f-b132-86768dde9bf8">1721-</string>
+                <string type="ZP_PRIL14_NOTE" uuid="c97e5667-52e9-4866-85b0-d092b460375e">podtřída "větev rodu"</string>
+            </items>
+        </part>
+    </parts>
+</entity>

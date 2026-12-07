@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="488" entityType="GUILD" entityUuid="acee9f8f-5ca3-4568-b498-58df3557ed3f" state="ERS_APPROVED">
+    <revision>
+        <rev>a4dfc201-0adb-4520-a6ec-c5beebcbabeb</rev>
+        <metadataRev>b3a8c665-2447-441e-bb02-4cfebc078099</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="3e406854-27de-4325-9854-93421a8e53fa" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e16f57f6-072f-446d-b9be-96d348965dbe">Deutscher Sängerbund</string>
+                <string type="NM_MINOR" uuid="ebeadade-d201-4a15-9815-ae97d657d58a">Männer-Gesangverein XY</string>
+            </items>
+        </part>
+        <part partUuid="5ad1836e-fe93-4729-9b2c-2c5c995f8203" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0e80618a-650f-4f3b-bc27-16d15f4fe53c">Německý pěvecký svaz</string>
+                <string type="NM_MINOR" uuid="756f2c4d-70a8-4493-a388-da40ccefa49e">Mužský pěvecký spolek XY</string>
+            </items>
+        </part>
+        <part partUuid="1faea021-7ca1-484f-85cc-9f68d40481a0" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="23362ea4-d9f8-4491-82d6-154bc94d2e27"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60800" type="ZP_PRIL14_SKTEMAT" uuid="92517092-d8d7-4dab-9e0a-d9fd928d9bc1"/>
+                <string type="BRIEF_DESC" uuid="e42968a2-ee2a-4c05-8dba-48a2ad371fb1">organizace zájmového kulturního sdružení</string>
+                <string type="ZP_PRIL14_NOTE" uuid="c9a66e99-a9ec-4f9d-b667-954c73fe13c1">může existovat i ženský a smíšený pěvecký spolek, název je v těchto případech třeba analogicky upravit</string>
+            </items>
+        </part>
+        <part partUuid="7a43e1d6-aaf8-4299-aaf9-7640c4c5fc9d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c0bdb63d-00d9-4908-99fb-35358f4e002f">
+                    <entityRef entityUuid="0ab76c13-0570-4632-bfa5-5f877dcd602a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="dfc290cd-1888-477a-9354-3d675dcdf769" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2e489c8d-81fc-4a5b-ad99-ba1867d3d8fb">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a450a0a0-2090-4e04-ab6b-893626f3bddd" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2618cbe7-c006-4fb2-8c2f-15be3d6068f9">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="223643d1-f556-46e4-862d-39ac9e917d16" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1bafe817-d2f8-49c5-bcfc-6345109fd6ce">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

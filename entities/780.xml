@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="780" entityType="COMPANY" entityUuid="02ba5217-56ea-4f16-9f42-122789fbc7b4" state="ERS_APPROVED">
+    <revision>
+        <rev>b62fc387-96f9-4a9a-a40c-5867b69ba140</rev>
+        <metadataRev>32cd587a-fe35-4113-98e9-4b2c87b07aaf</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="3243b597-9a18-4c43-95b4-f7a6890ffabb" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4d15f17b-6f84-42d6-a69a-c65d7e66fd7d">Bavlnářský průmysl</string>
+                <string type="NM_MINOR" uuid="48f6a0cd-494d-4d90-97fc-64e649394346">Generální ředitelství</string>
+            </items>
+        </part>
+        <part partUuid="e26e24c0-b2db-40c1-ac2c-196059f8cb2f" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="6477c4e0-233f-4fbe-8939-526a92a0483d"/>
+                <string type="BRIEF_DESC" uuid="e887b90d-3950-4e00-b429-1daad65b5981">řídící orgán samostatných výrobních podniků</string>
+            </items>
+        </part>
+        <part partUuid="3340152e-49b0-4817-a91e-2b249eec5917" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="243b5a1f-4541-4374-9836-cbf673115220">
+                    <entityRef entityUuid="2292f40f-0356-470d-9b30-4724400db440"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="14454155-b77e-43d1-849f-3a22572d8e76" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a1b74664-1367-4e97-92c9-4c0d069ef53a">
+                    <entityRef entityUuid="bed150ed-a8e3-4441-96b9-ac9e23f1d3c1"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ef50b108-edfb-48b6-9aca-66452456ce5a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5fa6985b-fe12-435f-aee4-a3566d9400d2">
+                    <entityRef entityUuid="8ca1f197-c07a-4134-9efc-943ffe4b2e5e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

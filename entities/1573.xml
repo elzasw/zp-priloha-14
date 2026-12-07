@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1573" entityType="CHURCH" entityUuid="7c152d7f-90ee-490b-8d3d-4e2b60300938" state="ERS_APPROVED">
+    <revision>
+        <rev>af7f707c-c767-4f4f-b1b6-b55cc71616fc</rev>
+        <metadataRev>225bf028-de52-48f7-bb8e-fdc570601571</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="fe4db924-01d5-4383-9b4b-782f026b9eb6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2160cd7c-8fbe-41f0-907d-2358c5cadf0d">Apoštolská církev</string>
+                <string type="NM_MINOR" uuid="160f22fb-1e53-428d-9a04-5b9da3836bc0">Sbor XY</string>
+            </items>
+        </part>
+        <part partUuid="608ca8af-2aa1-4bea-82ed-f78cfcf44b1b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="a4861f76-3597-4724-adce-8d41b16b554f"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_259900" type="ZP_PRIL14_SKTEMAT" uuid="0730a787-841e-4624-9ac2-7a1b39be1521"/>
+                <string type="BRIEF_DESC" uuid="9f91a86d-b12d-4e14-8ca4-cf19004a6508">místní organizační jednotka církve</string>
+            </items>
+        </part>
+        <part partUuid="c3e43116-e859-48db-957c-3b4be899a605" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8a7f4932-28ac-4ea5-b975-a3dfd0365477">
+                    <entityRef entityUuid="d62a2b98-d3f4-4eb4-a134-8157f44dbbaa"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="39c92321-4ede-4a16-8fc3-420e8efd23bd" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a47b34fb-14b1-4bd9-b417-a63257db1eca">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8057cdd0-5a02-4ebc-adbf-7bbaee26cbc4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a7dc22a7-0bb2-45c7-9461-4d8f1eb0c7d6">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a48bb585-89fa-40df-b864-33d9895eb4bc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d0b4433b-3c8a-4a21-ac40-840b99033b4a">
+                    <entityRef entityUuid="74783457-859a-46fc-9d98-9dfb332ddb26"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="726" entityType="PERSON_INDIVIDUAL" entityUuid="094c3e3a-d73a-479a-95f4-65252b05269e" state="ERS_APPROVED">
+    <revision>
+        <rev>bd405ba1-8428-4e0e-b75c-1ca0bdeb2f47</rev>
+        <metadataRev>ee225f33-468c-4d27-a998-072b18263ec7</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="1a198a6c-b5a4-4743-9a2e-f7f4aadf6878" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4c19c11b-5629-4b2c-accd-c7d94518bfeb">von Auersperg</string>
+                <string type="NM_MINOR" uuid="092020e5-7441-4ec9-989a-6f3a051bb86b">Eduard Severin</string>
+            </items>
+        </part>
+        <part partUuid="8a4ddc4a-b0ea-4cd6-ad62-6c12f9a8ab19" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="18403d9a-754e-4271-ac49-ce2a48847244">Eduard Severin von Auersperg</string>
+            </items>
+        </part>
+        <part partUuid="03464c79-dafb-48e5-b518-3c040eb1a792" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="e2b43103-8f68-4244-968a-702de64ab538"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_110100" type="ZP_PRIL14_SKTEMAT" uuid="a319aeeb-c942-4352-86a1-b4b6d0ce0072"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_110200" type="ZP_PRIL14_SKTEMAT" uuid="c4685761-abc8-448c-85a0-5c6c507b3fee"/>
+                <string type="BRIEF_DESC" uuid="a477e67e-a105-489b-a0ec-4e7b58434f31">šlechtic, kníže</string>
+                <string type="ZP_PRIL14_CHRO" uuid="fea469bb-0b48-48a1-a8bc-456eeadc8a4d">1863-1956</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="d692b01a-d640-444b-8d43-d2ee916caba1">vztah "status osoby":
+šlechtici (sociální skupina)
+knížata (šlechtici)</string>
+            </items>
+        </part>
+    </parts>
+</entity>

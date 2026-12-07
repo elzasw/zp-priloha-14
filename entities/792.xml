@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="792" entityType="COMPANY" entityUuid="9307c4be-6f77-483d-b4d2-b1f8b76c3977" state="ERS_APPROVED">
+    <revision>
+        <rev>ac44958e-d9d7-4c97-88eb-8992ac98edb3</rev>
+        <metadataRev>80deb637-e5fc-4923-ae50-760e2d5c47d3</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="bb003d7d-6956-4b90-bec5-b967283af9ba" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3a6abf50-f61b-4c5d-ac31-0f1f6e3de084">Těžební podnik XY</string>
+            </items>
+        </part>
+        <part partUuid="23a15f06-08f6-4176-805d-b8edec433f8c" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="ada7294c-cf7d-49af-be0a-476dd41dda33"/>
+                <string type="BRIEF_DESC" uuid="d7a2613f-0645-4dbf-913f-2067a7378293">těžební podnik ‹dopsat zaměření›</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="84f5fcf9-de3a-4ba9-92ca-6b7f8dc7b1d4">báňský podnik, dolovací podnik, důlní podnik, těžařský podnik</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="ef40cb6f-7791-4cb4-b486-6f2ff844603f">těžaři, případně jejich druhy, např. doly (korporace), lomy (korporace), pískovny (korporace)
+soukromé podniky, případně další druhy podniků (státní ad.)
+obor těžby, např. těžba černého uhlí, těžba písku</string>
+            </items>
+        </part>
+    </parts>
+</entity>

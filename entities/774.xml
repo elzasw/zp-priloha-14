@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="774" entityType="COMPANY" entityUuid="91c1682a-6ac5-424b-9bfd-2fa668758c00" state="ERS_APPROVED">
+    <revision>
+        <rev>f740b54c-e2cc-4384-ad40-f405309f15bd</rev>
+        <metadataRev>632da982-4235-4b08-94e9-10276b0fc838</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="c5117462-2599-49b7-bceb-11c7eacf0e1b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b3a3d156-028b-4695-b58a-a2ed8b0d0a39">Technolen, s. p.</string>
+            </items>
+        </part>
+        <part partUuid="ca922e4e-8a33-4bb3-8a69-60357488bcb3" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="e6ec8a55-12be-4893-baff-fa9a469cd177"/>
+                <string type="BRIEF_DESC" uuid="788a9786-12e1-46c2-8742-12dc5fb2288c">výrobní podnik ‹dopsat zaměření›</string>
+            </items>
+        </part>
+        <part partUuid="e99959c4-d96c-4633-aede-9d4f04d6f123" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="41ed5919-5175-4ec8-b6f4-06397c4b3b4c">
+                    <entityRef entityUuid="179b668b-32e6-4a0e-8ca4-35fd796fd75b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a8c13288-472a-47ce-bf79-73b4b12435c3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="92011b3d-43f4-472a-a80c-d1fc2d400b14">
+                    <entityRef entityUuid="00587091-b4ba-4de0-99a0-f27130ab9545"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="25ec2daa-140e-4b7c-82ac-69027d4010c8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="01734eda-e0b3-4902-bcd4-c281adf39385">
+                    <entityRef entityUuid="8ca1f197-c07a-4134-9efc-943ffe4b2e5e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

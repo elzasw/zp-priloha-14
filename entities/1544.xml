@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1544" entityType="CHURCH" entityUuid="4350427b-0022-4eb0-925c-c52efddeaaf6" state="ERS_APPROVED">
+    <revision>
+        <rev>489e2f9f-f18b-4a45-83c2-ad581d9073a4</rev>
+        <metadataRev>b7dd90ed-47fa-442b-adeb-d2f335dea0a2</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="4b0051a8-4656-4475-bb19-78343ba80ea8" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8643e744-4650-47c9-b595-fc8273f5040b">Církev československá husitská</string>
+                <string type="NM_MINOR" uuid="3e9e64e8-b5f0-4799-a969-2e5aee24746d">Diecéze XY</string>
+            </items>
+        </part>
+        <part partUuid="c6ab02fa-4f02-4ca1-be63-96fcfb9b6922" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7b5ee928-f8d2-407a-b53c-56af7a8d2b4d">Církev československá</string>
+            </items>
+        </part>
+        <part partUuid="9135a29d-6569-4828-bbe1-e315250a15f2" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="820be9dc-2bd5-4e55-9826-9b3702920bd7">Církev českomoravská</string>
+            </items>
+        </part>
+        <part partUuid="5965c820-763c-4e37-abef-2b5554d0c56d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f2eb7c3c-517a-4881-8fb5-b00a4e3da170">CČS</string>
+            </items>
+        </part>
+        <part partUuid="3e55ed0a-130a-4bbe-80e6-7f8ed6203fcb" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9d73fd8c-eb44-4297-b065-2aa6fb8499c2">CČSH</string>
+            </items>
+        </part>
+        <part partUuid="6c0f40a6-56ac-47e0-82e0-19f28f94ca3b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="ffc363ce-296e-486f-bdce-87c9af582c8e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250600" type="ZP_PRIL14_SKTEMAT" uuid="a33365d2-74ef-49c6-9f7c-7328bb7f7e0a"/>
+                <string type="BRIEF_DESC" uuid="0d111124-36b1-4795-9dd2-f859dd7c700e">vyšší regionální organizační jednotka církve</string>
+            </items>
+        </part>
+        <part partUuid="e22997e3-4b1f-4b76-bd98-ff20cd5328d6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="84beedf1-898a-4491-9136-69b887d120f3">
+                    <entityRef entityUuid="e290c6fd-7c5f-485a-88cf-96caeb40c584"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d61e41de-1f45-46ed-b102-c0ab9083ad03" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e98cea72-a1e3-49b4-8faf-9023da454f79">
+                    <entityRef entityUuid="748ef1f3-01fa-4e49-b4e8-b6a58f979aac"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="79c33bbf-dd8c-4046-aaeb-948ad9c4142f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6c845588-7d6e-4bc0-aa3a-8c8e41506b07">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8df01898-13d9-45cc-a873-b64218bc0c54" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f60ede09-00ea-4f14-b61b-8c2e8a476237">
+                    <entityRef entityUuid="74783457-859a-46fc-9d98-9dfb332ddb26"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

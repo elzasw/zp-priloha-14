@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="364" entityType="PUBLIC_ADMINISTRATION" entityUuid="d69c3e53-8a9a-4710-bc5c-4d17abdff0aa" state="ERS_APPROVED">
+    <revision>
+        <rev>7d609d95-3b0f-4f46-96a4-49ed34b98dbc</rev>
+        <metadataRev>6d52fb23-c6ee-4b15-a52e-99332a740478</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="7016a2bf-b289-411c-b20c-fe5a330f634f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="fe35019a-3cf8-4ef6-8a8e-8ab464e657b6">Notariat XY</string>
+                <string type="NM_MINOR" uuid="7ed4d539-e963-4be4-94d7-5026c0122410">‹titul jméno příjmení›</string>
+                <string type="NM_SUP_GEN" uuid="990bfea1-7595-426d-9e90-f31bdf946cdb">notář</string>
+            </items>
+        </part>
+        <part partUuid="af343adc-29eb-417b-8a39-32c016203e9e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3192be4c-e10c-4461-89d5-3dfa879801a5">Deutsches Notariat XY</string>
+            </items>
+        </part>
+        <part partUuid="4fcc1345-6609-433f-b5ad-eeff07d475e1" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b93e31c9-584e-49be-8ecc-038c973615ac">Říšské notářství XY</string>
+            </items>
+        </part>
+        <part partUuid="5da9842a-4219-4d71-a59d-873de051d5b5" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="1b2c4640-707a-4b46-a134-8082773f4821">Říšský notariát XY</string>
+            </items>
+        </part>
+        <part partUuid="b97b4275-72a6-46e6-8132-08fe2e69408d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="38beeaa5-06bb-4dca-a8aa-f7f21ffb8448"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60300" type="ZP_PRIL14_SKTEMAT" uuid="e4cc90e5-b72c-4e23-930f-0d821c186941"/>
+                <string type="BRIEF_DESC" uuid="8bfa8702-1d2f-479f-bce4-5b5ce0306767">úřad pro výkon notářské činnosti</string>
+            </items>
+        </part>
+        <part partUuid="5ecb3ca8-f853-4421-a84f-4406c6cf1dbd" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="557c0481-f0d4-42c7-88ce-2db4915ea6ec">
+                    <entityRef entityUuid="5387506e-5088-4f39-9763-1b31b9096f00"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3acc3082-f220-4756-b46a-8b0fa644d03d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4270faa4-d169-4066-8b8b-76c3c9f51f8d">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d8a74e7a-a90e-44dc-9343-c546a8581265" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3a796e92-2eaf-4b68-8e7b-5cab8095a897">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="fa2b605b-40ff-453b-94a0-b07dfc91a844" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="deadcb7e-24ea-4d8d-b5f5-5bfb6946520e">
+                    <entityRef entityUuid="a3525d2b-c183-4ebb-ae7e-2ad6c0890c98"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

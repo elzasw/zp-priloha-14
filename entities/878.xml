@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="878" entityType="HEALTH_AND_EDU" entityUuid="07c52197-ccbc-41c6-a464-4011e3891b3b" state="ERS_APPROVED">
+    <revision>
+        <rev>a6326a62-49bd-4b0c-9142-407e5bce646a</rev>
+        <metadataRev>d79ad270-492d-4585-976d-9729a6e2977a</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="afb51ff0-5dbb-4b76-9c12-589ccd156f29" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6a06cd61-764a-4c3b-8155-35407f8478ec">Curatorium XY</string>
+            </items>
+        </part>
+        <part partUuid="ada313b3-f760-492d-9b5d-05d1395b4524" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="17de67b0-8167-4544-980f-51bdb36e2278">Kuratorium XY</string>
+            </items>
+        </part>
+        <part partUuid="877e3f32-cac0-4e30-9204-d6554b6433b1" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="35430058-0e62-4eaa-8856-56ebb9fb3ad4"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160500" type="ZP_PRIL14_SKTEMAT" uuid="58dc3828-18cf-4699-b331-221feae4c476"/>
+                <string type="BRIEF_DESC" uuid="17b20e2d-340f-4ded-9035-1a5594f7aec3">korporace pro zřízení nebo udržování sociálních zařízení</string>
+                <string type="ZP_PRIL14_NOTE" uuid="a477380d-d4ef-4462-9955-76a8e032de2f">chudobince, nalezince, sirotčince, domu sociální a zdravotní služby ad.</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="da5de95c-8411-429d-a79e-c5b4ad46206b">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace
+druhy sociálních služeb</string>
+            </items>
+        </part>
+        <part partUuid="e1154e98-c34c-4f5c-8e54-de0ad7b1b8bc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="408c682e-7d61-4c53-9b29-583666317178">
+                    <entityRef entityUuid="05e0bf0c-6fa5-49cf-9a5f-74f9d17d2fbb"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

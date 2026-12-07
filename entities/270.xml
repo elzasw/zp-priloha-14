@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="270" entityType="HEALTH_AND_EDU" entityUuid="6cef98d0-9cf0-4022-9b46-7c775e46518c" state="ERS_APPROVED">
+    <revision>
+        <rev>88403c61-cc52-44f4-8325-5835b0409166</rev>
+        <metadataRev>7ea60eb8-f102-49fd-92bb-48d0df9b8f94</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="c42c9b49-8da4-4ee9-bd89-67aedae7d569" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3d75b32d-09c4-4f09-bcfb-2781b74a5ef0">Městský osvětový sbor XY</string>
+            </items>
+        </part>
+        <part partUuid="9534e1be-0bd1-4e88-a09d-7cb2a27a4934" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="63620edb-3525-4d8f-8740-9f4c1a789e19"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_40650" type="ZP_PRIL14_SKTEMAT" uuid="8d0c31dc-a6e9-4be1-99c4-3fc0d5092925"/>
+                <string type="BRIEF_DESC" uuid="155f4c1b-bce3-4618-a2fb-ff9a0ef1bb3b">orgán pro zajištění osvěty a kulturní činnosti</string>
+            </items>
+        </part>
+        <part partUuid="42c822cd-728a-4121-9be8-6034f4fd3bbd" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d38cb6c5-cc00-444d-8937-bcc95e3ef73c">
+                    <entityRef entityUuid="3cd93469-ef43-4976-b3a5-a48f6eca2502"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ba5d3dcb-8e81-4a8f-9e8d-cf737c79c45c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8342cf9b-4a79-4d71-862f-41437bbd36d0">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d2ff7f27-d0c8-4402-a5c8-0671ea43aea0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="cb6d9a18-c09d-44f8-8b46-7c19ccb01fc0">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

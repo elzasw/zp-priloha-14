@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="601" entityType="HEALTH_AND_EDU" entityUuid="322c0a3f-80b3-4c6c-8ae0-91970b244121" state="ERS_APPROVED">
+    <revision>
+        <rev>ac23303c-ef12-4f52-b1f6-cc6251385a71</rev>
+        <metadataRev>a2f8c251-9d65-45dc-8686-f7370e4de00d</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="5880576b-2b10-4f48-b26d-3cb4a842aadd" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9ef08cc8-b831-4e58-91d9-4113a779cdd6">Gymnázium AB, Základní škola a mateřská škola XY</string>
+            </items>
+        </part>
+        <part partUuid="32256ebf-ebb0-4546-98c6-b638991a61ea" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d9b6636b-941c-4ada-97dd-ca0c246d51e6">Gymnázium AB</string>
+            </items>
+        </part>
+        <part partUuid="e003057c-69c6-482f-a12e-4aae3b97ddbc" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e060f1ea-a1d9-466c-a9d2-6f0266971ad3">Základní škola XY</string>
+            </items>
+        </part>
+        <part partUuid="75b6d379-6c12-4ac6-83b1-b1ebd19238a2" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a5723ba2-b55b-45a1-ae8e-25ccbdd6b29c">Mateřská škola XY</string>
+            </items>
+        </part>
+        <part partUuid="86bfda8e-0736-4f7c-aaa9-ae9ec6c9ebd1" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="441b1888-c519-4c75-a33d-67cc994486f4"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90600" type="ZP_PRIL14_SKTEMAT" uuid="37d7c342-fdb3-4fad-aa89-83f5a714a1de"/>
+                <string type="BRIEF_DESC" uuid="8620cdbc-abc8-4c09-90b2-3e00853406ed">škola základního všeobecného vzdělávání; škola středního vzdělávání; předškolní vzdělávací zařízení</string>
+                <string type="ZP_PRIL14_NOTE" uuid="5a9cf029-7b74-470d-a29e-5cd931ac248a">možné další typy škol v kombinaci;</string>
+                <string type="ZP_PRIL14_TS_NOTE" uuid="6eb2d365-7af5-4e9f-90f5-12e7c2eeb344">nutno zapsat též do dalších TS, zde např. 090700, 090600, 090200</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="d7faa4e2-b140-47af-ad0c-972883952959">veřejnoprávní školy (případně jejich druh), soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace
+příspěvkové organizace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="c935f41a-5a06-411e-ac7f-ee0a00e9ef0c">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="5bae8397-2b49-4810-a6bd-32587681345a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5907bb4f-1d27-4dfc-ac46-7d4d9588e41f">
+                    <entityRef entityUuid="d39c5dd0-e884-4edb-a676-ad215ef9fd2c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="64e1c1d8-8221-4080-8184-0cb9e59662f5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4de9b53a-488a-4379-99d0-9259b0a1e21d">
+                    <entityRef entityUuid="b24f0b58-91d3-43b4-80cd-8280f405efcf"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8f3669b0-ab75-4e76-8eaa-eb556d2d50ff" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="889fc05e-7c73-4484-a7da-a6867c165661">
+                    <entityRef entityUuid="a4b86644-6571-46f4-bd90-a4216d91201a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

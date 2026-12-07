@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="970" entityType="COMPANY" entityUuid="926d97ae-0477-4362-b995-192f8f64f887" state="ERS_APPROVED">
+    <revision>
+        <rev>bf899897-58db-48e4-b020-38613f07189c</rev>
+        <metadataRev>472d834b-8aab-434c-b772-4dabbe4631d6</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="6f63ec99-097e-458e-9e89-88c02216cf83" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ef1dc006-5467-41fa-b401-c333b304a890">Otevřený penzijní fond XY a.s.</string>
+            </items>
+        </part>
+        <part partUuid="a77997bc-91cf-4ff5-a9cd-abf79c165e09" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="68d6ab68-9eb8-4594-8926-62d6814e4b44"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_170700" type="ZP_PRIL14_SKTEMAT" uuid="5121a053-ca5b-4a11-9f46-3a501ea2bf2f"/>
+                <string type="BRIEF_DESC" uuid="b4bf1ae3-48f2-4ea2-87cb-3ab96b292b03">orgán poskytující veřejné zdravotní pojištění</string>
+                <string type="ZP_PRIL14_NOTE" uuid="53dad9da-57bf-4052-91a4-14fb88cb11b7">též Vojenský, Bižuterní</string>
+            </items>
+        </part>
+        <part partUuid="322829ed-332a-4a6a-b0a8-0996218174fa" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7b8a63bb-4096-4401-a4b1-0d589da00120">
+                    <entityRef entityUuid="1a847266-c93a-46ff-ad81-19c82c88223a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1bb17d1a-5986-4132-aa69-d6832907aa4b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="26a24d0f-e03f-4d0a-bf2e-063ee6efd60a">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="93824a84-1946-4b0f-bd69-559a91ebc7d1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="68f00184-a3b2-4717-a0a5-029fe6d22c4d">
+                    <entityRef entityUuid="a78adabe-115a-4f7e-aed3-a4878a52946a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

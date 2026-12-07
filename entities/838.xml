@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="838" entityType="HEALTH_AND_EDU" entityUuid="6657a76f-107b-43b1-858a-8166075d6178" state="ERS_APPROVED">
+    <revision>
+        <rev>883293b2-0e47-4aa8-b9e5-540185cd1ee2</rev>
+        <metadataRev>a14470aa-cfc1-4260-af27-8b73cd3ab84c</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="78c38f1a-de5a-4e4d-a5c6-6cb71311e932" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c0844429-3aa9-4bd0-b28f-93a6d523da76">Lázně XY</string>
+            </items>
+        </part>
+        <part partUuid="92057d26-e327-44bd-bdd4-7d99f4301356" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="6c849d31-7c0a-4818-80eb-15d329cb3a56"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160220" type="ZP_PRIL14_SKTEMAT" uuid="aff618e2-64be-49a7-9b50-022477933c11"/>
+                <string type="BRIEF_DESC" uuid="6c9d3a95-8cd9-4523-8c64-84cddec21952">zdravotnické zařízení následné hospitalizační péče</string>
+                <string type="ZP_PRIL14_NOTE" uuid="7d8308d0-70f1-4423-a04e-742f0d26dbc9">státní, slatinné, vřídla, zřídla, jodové</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="55254b6e-304f-4ec1-9690-d182e9130e2a">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace
+korporativnost - např. společnosti s ručením omezeným</string>
+            </items>
+        </part>
+        <part partUuid="a0ec0e50-7057-420d-8a8e-f069b1840cb3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e5323b8c-7f14-47dd-9379-41945a997355">
+                    <entityRef entityUuid="d7f86784-4d3b-4e1f-9ff8-24d86ba4542d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9f8afbf3-ccbd-418e-aeb0-a7a5eb1bfefb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f561aa1c-61ad-48f8-afbd-92ac970e76e5">
+                    <entityRef entityUuid="5795a047-c06c-4555-9823-c5fcb658a26c"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

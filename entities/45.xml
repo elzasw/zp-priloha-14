@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="45" entityType="PUBLIC_ADMINISTRATION" entityUuid="db48318c-9a20-43e7-aa11-5eaaaa23a75d" state="ERS_APPROVED">
+    <revision>
+        <rev>2f1942a1-d6c8-4d07-8b9e-f59a5241621f</rev>
+        <metadataRev>4851f976-45fd-493d-aa41-ecbb0071dfb5</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="0df9bf85-6c8d-4a6b-a011-a51ab8f9d768" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7f74b9a3-6bb8-469c-8b13-26ef3e106f8f">Československo</string>
+                <string type="NM_MINOR" uuid="53554615-60a8-4dad-baac-b85318cd9cd8">Ministerstvo výkupu. Okresní plnomocník XY</string>
+            </items>
+        </part>
+        <part partUuid="aa3ba89f-f71d-4cca-a225-b644650949e3" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="cabf27bd-8939-4c79-b7af-ad8dc0985eb6"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10300" type="ZP_PRIL14_SKTEMAT" uuid="6ca68d9f-05c3-4be1-84b2-bfae19d2a653"/>
+                <string type="BRIEF_DESC" uuid="c6359bf1-980e-4c5b-8d9f-0c64f930d35b">regionální orgán pro plánování, řízení a kontrolu výkupu zemědělských výrobků</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="bb3f7bae-f68b-41f1-8326-d95165f2d0a3">správa obchodu</string>
+            </items>
+        </part>
+        <part partUuid="32af08a3-3b83-4163-b23c-036df70f85b7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4288b2e1-a1b1-48b0-963b-49b544c0f0bb">
+                    <entityRef entityUuid="38e34661-cb5b-4019-8522-4dc8f88084eb"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="50829551-ab4b-4074-a36d-33cd32c63e5b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2018e628-9dbf-41f8-bd87-b0c0c28b8aa9">
+                    <entityRef entityUuid="d69c7d67-636d-4ee8-8998-3ad91050aa2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2467b6b3-1b8a-46d9-80a6-a454d087b50c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="898fff4b-f4e4-457d-99da-5ed169b9fb71">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b60fb07d-7041-4e19-a970-401621c0899c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="efef3c17-1524-44fa-979a-b077f002c51a">
+                    <entityRef entityUuid="08d98aa3-9a1e-4964-92ac-f8c8376b0447"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a71bfc44-9b4b-4094-928c-7dd53fac9a5c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="47f50260-d373-40b6-9fcd-388dda2c02f8">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f2e3152e-1994-4535-9f8a-441e83976076" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9ba490b1-dc55-4ff4-a3da-614611cbef0d">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="be8484c4-bf1c-41f6-9fa0-271dfa285631" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ab827cf8-3065-4095-9873-88c213a373df">
+                    <entityRef entityUuid="d2cccb7f-9dac-4e0f-9852-a2b585f731ac"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

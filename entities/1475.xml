@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1475" entityType="HEALTH_AND_EDU" entityUuid="2fb6cc0e-914d-4ef5-9b2f-5f69b3b448fa" state="ERS_APPROVED">
+    <revision>
+        <rev>7ee80ffb-891e-407a-956b-92596c08c1bb</rev>
+        <metadataRev>9d715c53-7129-4e42-8f34-0503e264e639</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="6a537c9b-2f27-4e18-bd47-df702c1864fb" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0140fb48-c099-426b-83ea-1c8ac66f2f4c">Československá akademie věd</string>
+                <string type="NM_MINOR" uuid="417345fb-7c3c-43df-860b-f179f9bec18d">Ústav československých a světových dějin</string>
+            </items>
+        </part>
+        <part partUuid="f2d78c4b-d2c4-46f0-898d-7fade07791ca" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d96d1614-8153-4041-af55-81a941416100">Ústav československých a světových dějin Československé akademie věd</string>
+            </items>
+        </part>
+        <part partUuid="d74d4ebb-a5ed-4464-9ec3-aac2f76551d6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c5751acc-1399-4d6b-a299-800cc0ca70ea">Ústav československých a světových dějin ČSAV</string>
+            </items>
+        </part>
+        <part partUuid="46af339e-eb86-4fd3-855c-1d714af411de" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="9393f6cd-c81b-450a-8b1d-d656812e1d5e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_240100" type="ZP_PRIL14_SKTEMAT" uuid="9713533c-1a20-4b95-9aba-bd0b637f3535"/>
+                <string type="BRIEF_DESC" uuid="166b805b-68dd-45be-a031-b91ad1543afa">vědecká instituce v oblasti historie</string>
+            </items>
+        </part>
+        <part partUuid="1339be2b-c536-4e39-95ff-dc33dc9f15ee" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="baa6ba67-8166-4d6f-9608-e28643cb8764">
+                    <entityRef entityUuid="c2365411-f994-4e78-9a0d-58db1a24839a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="fed90064-935c-45d8-96ef-58d5aaace014" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="371867a8-a399-4939-8a8b-ceba9cc2be8b">
+                    <entityRef entityUuid="569583e8-58e8-402b-bd5c-af9213562b2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3f353e9c-7389-4b65-bc57-4198a261ad3a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="755ac747-7efd-4fe0-b612-6ae505901aaf">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="95166c74-f95a-4d78-b701-64c552f7f333" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f2c8dc24-b1e9-4112-b7a7-e20c36518809">
+                    <entityRef entityUuid="34b6a01f-8c1d-4fde-bc95-7a20fb457f4b"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

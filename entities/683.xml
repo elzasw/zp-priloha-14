@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="683" entityType="HEALTH_AND_EDU" entityUuid="1247c8c0-e87a-4ecb-9c19-57ee16ded292" state="ERS_APPROVED">
+    <revision>
+        <rev>18e8cf55-3d24-4f6a-8ff4-786f9dd6e814</rev>
+        <metadataRev>7f1a93a6-ccaa-43ea-a878-7ec7e24a99f7</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="bfafbd00-74b4-4ee1-8f32-a7229fdcd9b9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="74857c96-60c8-485f-a2d6-6bea4170d3be">Učňovská škola XY</string>
+            </items>
+        </part>
+        <part partUuid="72870913-2ab9-4dce-8864-7420a208e9de" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="09025f86-c459-4445-a1f4-dc2bc18ac443">Závodní učňovská škola</string>
+            </items>
+        </part>
+        <part partUuid="812fb3c0-a1be-48c4-8461-52cd713d663a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="e5b937dd-e578-4581-8a35-8b986392b590"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_91100" type="ZP_PRIL14_SKTEMAT" uuid="e0c91cea-bdd6-4d4a-8bdd-bf08f1114682"/>
+                <string type="BRIEF_DESC" uuid="e6160b56-a967-425d-9acd-f31d5c774422">učiliště odborného vzdělávání</string>
+                <string type="ZP_PRIL14_CHRO" uuid="204675af-6d55-495e-94bf-9f32ca20e1c0">1948-</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="a547e48e-3023-403e-b1d6-ff38b5d2c108">veřejnoprávní školy (případně jejich druh), podnikové školy, soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace
+příspěvkové organizace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="02c4cf0a-ea47-45f0-9df9-4c8c37851664">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="cd843111-16cc-4da0-8128-2a544a637021" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7bfa44b3-720a-44a2-a7a2-da9c10d249b2">
+                    <entityRef entityUuid="8078f4a6-d7fb-493f-a048-94c093c429d7"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

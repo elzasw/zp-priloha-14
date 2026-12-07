@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="851" entityType="HEALTH_AND_EDU" entityUuid="378b1b21-e92e-427a-b527-d0a8d0e84b45" state="ERS_APPROVED">
+    <revision>
+        <rev>e785419f-e0ed-483b-892c-a729662d2ab5</rev>
+        <metadataRev>4168ba00-b679-4bea-b4e3-f1372adf7938</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="baf50c04-de7c-43bb-96f5-0c2987244b6e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="1e4d210e-e143-43b3-a2d8-773ca9031a1c">Okresní hygienická stanice XY</string>
+            </items>
+        </part>
+        <part partUuid="d7f2ca78-b13a-4e0d-babb-4f5e6b402fec" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7c7bddb4-f102-42eb-9b33-7c5e42885ffd">Okresní hygienicko-epidemiologická stanice XY</string>
+            </items>
+        </part>
+        <part partUuid="5a12148c-697d-440e-b940-0440daf0fb06" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7c941c5f-41f1-4b8e-a4df-37ec16364fbd">OHS XY</string>
+            </items>
+        </part>
+        <part partUuid="8bb6ca3c-5ad7-4d1f-88a3-8543d358c9b9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8b0dd452-4741-45e7-ba17-548ff4d6d3d2">OHES XY</string>
+            </items>
+        </part>
+        <part partUuid="56b2afb7-48b7-4013-a4a4-2a05fa85e2b8" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="b0960583-1d52-4c68-9b66-8800715c5874"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160250" type="ZP_PRIL14_SKTEMAT" uuid="b7c08c90-2d9c-4c99-8dc7-e08bc83ada84"/>
+                <string type="BRIEF_DESC" uuid="8081fb3c-c042-4981-9527-b61e839d8376">orgán zdravotního a epidemiologického dohledu</string>
+            </items>
+        </part>
+        <part partUuid="b372934c-6193-4e71-97ab-d21d2b1fc576" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5ee74018-71d8-4463-b0b7-7cb651b24bf9">
+                    <entityRef entityUuid="a5d2995d-408b-43ec-8f2b-65a9e0d11f1d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="baf85a66-167f-4dc8-95e4-789b6a870081" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8a091867-e165-4d78-942f-ea81ddc60297">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6c068c46-8b0e-45bb-a17c-35f7543a16d8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0c71ae57-69f0-40cd-bb50-803b05de1c83">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7bef5b93-acbc-4270-8900-85b6b14cb987" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8699bf03-fefa-45d9-8e31-bdb5fbfae67a">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

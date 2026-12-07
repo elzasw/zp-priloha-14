@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="859" entityType="HEALTH_AND_EDU" entityUuid="38ead5c3-7a34-485a-8f98-6184fea173cd" state="ERS_APPROVED">
+    <revision>
+        <rev>c8c05740-b7c6-446a-b37f-d824d5014ec9</rev>
+        <metadataRev>2e142468-c3b7-4e28-a91d-77f9cd1f660d</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="e3fa2633-9138-4e32-93cd-bb620f8a345f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0d56003e-72aa-40d3-b416-62aff02f18a6">Krajská správa lékáren XY</string>
+            </items>
+        </part>
+        <part partUuid="97a58b3c-4568-46a1-b663-5c0a24067dfe" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="b7d19894-5f04-49ed-b27e-31bc47603929"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160300" type="ZP_PRIL14_SKTEMAT" uuid="16e25d15-6ad8-4c2b-b2cc-963f1f063833"/>
+                <string type="BRIEF_DESC" uuid="90beb5cd-dd35-489c-bd58-1e773af009e9">zařízení vykonávající řídící působnost na úseku lékárenství</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="d60e5f74-63da-4f84-80b0-6dfeeb1ed664">veřejnoprávní korporace (případně jejich druhy)</string>
+            </items>
+        </part>
+        <part partUuid="20950c35-1395-4ceb-b675-13e768d8a807" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d7dceeb3-ebcb-4014-9d8a-d6b5c7ba4332">
+                    <entityRef entityUuid="3fe2f116-467f-4ec8-985f-027773db8371"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="74982302-5d2e-47ba-b206-2d1c055561ae" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3536c759-916f-4d77-bc6f-57e8e0e86174">
+                    <entityRef entityUuid="cdcf07e8-97fd-4840-9e05-9f80962823e3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7f2141ef-eebb-4d83-a4e6-93ddbcac1aec" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5282ee70-ef43-4b22-81ec-7c91bb84913d">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

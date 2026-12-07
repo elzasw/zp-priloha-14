@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="90" entityType="PUBLIC_ADMINISTRATION" entityUuid="f93648a0-af8d-4198-80ba-30b9fb5b84f9" state="ERS_APPROVED">
+    <revision>
+        <rev>7d1978eb-eb78-4e19-b788-abfca867e832</rev>
+        <metadataRev>4d981f1f-5804-4373-97c2-214f17ca51fd</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="473c2068-8b59-4f07-ba37-1441954d6fc7" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="bf30034a-22c1-4c7b-ad87-095f82ce3e1e">Pozemkový úřad XY</string>
+            </items>
+        </part>
+        <part partUuid="dd576908-fc61-46ae-a982-c5e6791dca2c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e31b62f7-8a64-47f8-8147-ab2f3e7e4053">PÚ XY</string>
+            </items>
+        </part>
+        <part partUuid="bfe7ae29-702c-4e4e-ba72-3ddf93608ecb" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e0c21e40-dae7-4da9-8be8-91577e55fbfd">Ministerstvo zemědělství. Pozemkový úřad XY</string>
+            </items>
+        </part>
+        <part partUuid="aad58581-03f7-47bf-a007-77fe69e2b188" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="b8912702-1892-4c14-a24e-f58e7aa1de50"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10350" type="ZP_PRIL14_SKTEMAT" uuid="df5e6ebb-f9e3-410b-834d-2ec9726f6e6f"/>
+                <string type="BRIEF_DESC" uuid="c3e44c86-d0c2-40f3-a6e6-9546fe65639c">regionální orgán pro správu zemědělského majetku a jeho převod na soukromé a právnické osoby a vydávání restituentům, řízení pozemkových úprav, aktualizace bonitovaných půdně ekologických jednotek</string>
+                <string type="ZP_PRIL14_CHRO" uuid="8bcead5e-6d0a-4623-b250-6a74b68df342">2009-2012</string>
+            </items>
+        </part>
+        <part partUuid="735f6f0e-ab37-4121-bdbc-4ec43dbe5027" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d90cc897-47d0-42ac-a0e9-caca255a1cb5">
+                    <entityRef entityUuid="d90d225e-05c7-433d-8229-a56bbfa5f627"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9ebb1871-943c-41ca-b2d0-3ed3bc8ae633" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6ccb20de-8c99-4670-81c2-7807d7c02055">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8345b09d-f680-405b-aadc-81f5612c13f8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5d66645c-603a-4919-82d4-7689bd7711ec">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="62d9d543-3c15-4d48-a19f-fefb1f428828" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="29ee74f6-1715-4f40-968f-01d5e3b31da0">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="28ab680d-80e5-466e-86fb-ed47c63437e2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6cb0c65b-24ad-4cc9-aa7f-cac8c8e840f3">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

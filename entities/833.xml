@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="833" entityType="HEALTH_AND_EDU" entityUuid="a5c428ac-ae16-4989-aded-37d5f7684722" state="ERS_APPROVED">
+    <revision>
+        <rev>9d7423c4-0aef-4dd3-a65f-f35062f4fd5c</rev>
+        <metadataRev>6273f42b-8dad-427a-ab81-7e30d6b96134</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="ef2fda15-aba1-4166-a84f-e888a3f20adf" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="98cf3c47-5f95-43ae-84e0-592c78466830">Zdravotnické zařízení XY</string>
+            </items>
+        </part>
+        <part partUuid="6510b29d-032a-484f-99f5-8316a607e44b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="bdf72086-281a-4fa8-8608-9e292007d32f"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160210" type="ZP_PRIL14_SKTEMAT" uuid="c2c6ba80-235c-45ea-8306-1775de61eda2"/>
+                <string type="BRIEF_DESC" uuid="433a0019-5698-46e4-9951-9122139b82fd">zdravotnické zařízení ambulantní</string>
+                <string type="ZP_PRIL14_NOTE" uuid="8f524a2d-4864-4f8e-9c3e-bc7ed4b84652">s. r. o., fyzicky podnikající osoba, oční lékař, oftalmologická ambulance, ortopedie, psychiatrie, neurologie, dermatologie, rehabilitace, urologie, klinická psychologie
+klinická logopedie, ORL, alergologie, dermatovenerologie, zdravotní rehabilitace, nestátní ad.</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="25927aae-eaa4-4dba-bb43-c2f521490d89">zdravotní zařízení, případně jejich druhy
+veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace
+korporativnost - např. akciové společnosti</string>
+            </items>
+        </part>
+    </parts>
+</entity>

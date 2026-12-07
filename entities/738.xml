@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="738" entityType="COMPANY" entityUuid="e47335a4-e7f0-449d-8b7a-770a41218ce3" state="ERS_APPROVED">
+    <revision>
+        <rev>52502def-16d2-4f82-b04a-6eb2782ccd94</rev>
+        <metadataRev>5ad68eb1-eb6e-4fcd-9569-c5ff2830950f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="5d77e8b7-0103-4d82-b835-8f33621ffdb4" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="07fde4fa-6203-4b07-b11c-f2b9abe59679">Státní statek AB, s. p. XY</string>
+            </items>
+        </part>
+        <part partUuid="487b3b80-05b2-42b1-9a8c-9deb99bab680" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="a50ff0bb-fac0-431c-8540-029028e7bbea"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_140130" type="ZP_PRIL14_SKTEMAT" uuid="714bc18f-3a7d-4b07-90f6-249ccf7122f4"/>
+                <string type="BRIEF_DESC" uuid="6761adb1-2e6b-4707-ac45-0c541683756d">podnik zemědělského hospodářství</string>
+                <string type="ZP_PRIL14_CHRO" uuid="28d4438e-5feb-439c-b064-fd16bbecad6d">1988-1997</string>
+            </items>
+        </part>
+        <part partUuid="e16153a0-99b7-44cb-9945-7fc92dd264c3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="681dde86-fcdb-4969-b5fe-3d286eea2b48">
+                    <entityRef entityUuid="7152dfb0-243f-4fa7-bdac-103222d4de6d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4ae25c8f-cdad-47f9-9ea7-f691d39d1a4a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="07131ea8-86de-44eb-8b77-50be35190d9a">
+                    <entityRef entityUuid="00587091-b4ba-4de0-99a0-f27130ab9545"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3928a4d7-17c1-4f0c-beaa-c9ae24a64846" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f0ef3309-b69c-4a37-b614-8707ec500065">
+                    <entityRef entityUuid="8ca1f197-c07a-4134-9efc-943ffe4b2e5e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

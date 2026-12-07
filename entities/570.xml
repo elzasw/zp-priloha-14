@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="570" entityType="CHARITY" entityUuid="3c886f84-af41-44bd-8fad-f40abad066ff" state="ERS_APPROVED">
+    <revision>
+        <rev>d45f8596-5a47-4935-8794-3a17b8ae26cb</rev>
+        <metadataRev>4d8a97cc-ea4a-46c5-82f7-7542820d5601</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="99993628-ffda-45ba-9359-4ce2a1fbf68d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c022e8de-47cd-4441-a1f1-8915968fb3b5">Kuratorium XY</string>
+            </items>
+        </part>
+        <part partUuid="57c3de7d-171d-4876-8e8c-5a4fb566c24c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f532cc3a-bece-46eb-a169-0859251f4ad4">Curatorium XY</string>
+            </items>
+        </part>
+        <part partUuid="54e62cd2-162a-43b0-acb7-16e3547f658e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="adde8f02-5fd1-46de-bf41-8e2067e581f9">Školní výbor XY</string>
+            </items>
+        </part>
+        <part partUuid="9d31a7d9-dbdd-4f81-8332-1b20f82b47fa" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="3279a1f2-43fa-4259-a539-3647e9223ae7"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90100" type="ZP_PRIL14_SKTEMAT" uuid="25721281-7224-4296-85ce-8b3ec12c72e4"/>
+                <string type="BRIEF_DESC" uuid="ebce0441-f1fd-4225-8b0d-a5929b481838">korporace pro zřízení nebo udržování školských zařízení</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="e9fbc213-6add-415e-ae2f-16f6d467afde">výbor pro zřizování a vydržování škol, výbor pro postavení školy</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="9f93f3f7-7561-49b6-8b0a-cbb63e390f64">veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="e001cad5-1d1b-48bc-8e69-d0ebc350d13f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3ce083c6-f031-48db-b4cb-1bde5dce030b">
+                    <entityRef entityUuid="0bc341a2-43cf-4a43-9779-db2f5ed6133d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="702dbe85-7154-4480-ae22-f306d0a8adca" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a194643e-104a-4dca-a5e3-b98c48198e66">
+                    <entityRef entityUuid="463e8a38-c98d-43c0-9dcc-efaf443ababb"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d1ea4c53-ffd7-4d28-8786-5b1967063895" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="39235e0c-7a98-43fa-acf9-408418d36812">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1169" entityType="COMPANY" entityUuid="c94dea7d-2109-40fb-ba92-ca0be5dd8b5d" state="ERS_APPROVED">
+    <revision>
+        <rev>ed615fc0-8ca9-4162-8d99-291e1bd31127</rev>
+        <metadataRev>e00765ec-9da0-4f32-8772-c25a27af1850</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="e28a4d9f-80b9-42d5-985e-5a8e178e5b82" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="12d193ad-0507-46eb-9cc9-bda8a9ea0b2d">Výbor svazu družstev</string>
+            </items>
+        </part>
+        <part partUuid="f52f4846-e35b-4cdc-9527-0e3bfd28f4ae" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="1adc7747-b349-47e6-860d-bcde9460954b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_190100" type="ZP_PRIL14_SKTEMAT" uuid="b954cb29-4513-40b3-96ea-c230fdb9c210"/>
+                <string type="BRIEF_DESC" uuid="caa3865f-f726-4f49-a52e-2ee5c9ca9191">řídící orgán družstevních organizací</string>
+                <string type="ZP_PRIL14_NOTE" uuid="c32e62af-4bea-45e0-ab2a-409fb7b363ef">ústřední, krajský, okresní, obvodní, zemědělských, stavebních, spotřebních, výrobních, bytových, svépomocných ad.</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="59ae25f5-5c1f-4a58-9bef-9648971aadf8">družstva (hospodářské korporace), případně jejich druhy
+korporace podle územní působnosti - celostátní, krajské, okresní, obvodní korporace
+výbory, případně jejich druhy, ústřední správy</string>
+            </items>
+        </part>
+        <part partUuid="a2158560-56c7-40f1-82ac-2c63dad8bed5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4f050672-0f9a-4a03-a9e9-373d16f170b5">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="904" entityType="HEALTH_AND_EDU" entityUuid="7295aca4-c1aa-4bda-8a8e-d28b6c0bb9f5" state="ERS_APPROVED">
+    <revision>
+        <rev>7f1fb400-ed97-4146-9557-fb9cdf5c5566</rev>
+        <metadataRev>e2d8e437-c96b-4237-98fc-84b0a68db4d5</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="f2add3b4-6a1b-472a-9743-709f33102a23" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f06107ae-66fc-4bbb-8b4e-5aa414f7a871">Úřadovna ochrany mládeže XY</string>
+            </items>
+        </part>
+        <part partUuid="8c6c0bba-38f8-46a2-bac6-5eaaddfbcd69" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="299edd48-4ae9-4eee-a845-fb03dbdc6571"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160600" type="ZP_PRIL14_SKTEMAT" uuid="83f40538-b241-472d-8daa-d46df2ea48dc"/>
+                <string type="BRIEF_DESC" uuid="94610526-26cd-43b6-b7a3-786efdc716fe">úřad pro sociální a právní péči o děti</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="87d52cd0-d615-427e-9e38-d80fa540017f">veřejnoprávní korporace (případně jejich druhy)</string>
+            </items>
+        </part>
+        <part partUuid="ab1df58b-47d3-4018-a8c7-5c1115349be3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b723639d-b87f-431a-a7d1-5b62303a0561">
+                    <entityRef entityUuid="b65956d6-d241-417e-b01c-6549a879a95e"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7bd9c590-067a-4165-b05f-86ffe745416f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f68b2123-7e88-432c-b06a-8bc844dee271">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

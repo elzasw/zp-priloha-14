@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="633" entityType="HEALTH_AND_EDU" entityUuid="bbb97c4f-a8c1-47a9-a347-998ab2bcd859" state="ERS_APPROVED">
+    <revision>
+        <rev>fc042776-bc44-4f4e-90be-33f893a6623c</rev>
+        <metadataRev>c26e96a7-b439-4565-aea9-f88a95567679</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="9efe2397-e19d-40c0-b0f0-830edf0042b1" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ebc330eb-a182-40a0-947b-09a4da9acd1b">Lidová škola hospodářská XY</string>
+            </items>
+        </part>
+        <part partUuid="85bf3199-5687-4dcf-82c2-47cc1a7d6c0a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d27a76d3-1147-4ba9-977d-f821762088cc">Landwirtschaftliche Volksbildungsschule XY</string>
+            </items>
+        </part>
+        <part partUuid="71b09183-bc22-42f1-8453-fb8b0345e616" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="7a368d4d-2afd-45e5-9c29-e100c38cdea3"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90830" type="ZP_PRIL14_SKTEMAT" uuid="704c398b-32b5-46f6-a1e4-6f9538c1ad62"/>
+                <string type="BRIEF_DESC" uuid="9eed23c0-e483-4bb8-9689-c62eda72085d">učiliště odborného vzdělávání</string>
+                <string type="ZP_PRIL14_NOTE" uuid="f06492d3-0018-403b-927c-8ded5961e61f">lidová škola zemědělská</string>
+                <string type="ZP_PRIL14_TS_NOTE" uuid="30fd50ba-c22a-41e0-9305-e4737bf9df4f">nutno též TS 091000</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="04188bc9-cd85-4bcd-97d5-90053346989f">veřejnoprávní školy (případně jejich druh)
+veřejnoprávní korporace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="24920374-c42d-4763-a7b3-7eb1eb9c343b">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="a572fa99-477b-4d3b-975c-2adac4667e9d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4166e4e3-29d7-4f54-94b0-23fa66c0587d">
+                    <entityRef entityUuid="744d1b20-e4ce-4972-b257-798cc6f1bee2"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="22ae6f9a-a9d9-4aec-b2e5-5d3b34297093" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c4bdb8a0-1bd8-414b-8b24-3b7db724b5c4">
+                    <entityRef entityUuid="d110f55c-f17b-47aa-b772-a58a7a1275df"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

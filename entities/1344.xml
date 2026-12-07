@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1344" entityType="GUILD" entityUuid="6922a50d-c60c-4811-abfe-51649511a379" state="ERS_APPROVED">
+    <revision>
+        <rev>5a7d61d7-99db-4c50-9322-ccec346f75b2</rev>
+        <metadataRev>32dc00a4-af95-4c5b-92cc-a4a698065f76</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="1415474d-1c79-4c21-bac3-49809e2f8a50" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="31b03dd7-8a3b-42a3-8c7d-6be2c65aae34">Československý svaz hasičstva</string>
+                <string type="NM_MINOR" uuid="0e1a63fc-6a41-4dd3-a9d7-5b6b85949319">Místní jednota XY</string>
+            </items>
+        </part>
+        <part partUuid="7c8fb629-9b2e-42a4-9aa7-9d26095f05da" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="599a1f4b-8daa-4509-9758-f5b899a36bd3">MJ ČSH XY; Svaz československého hasičstva; SČH</string>
+                <string type="NM_MINOR" uuid="16bc1f92-5b96-40cd-9ccf-d9b43c0bad36">MJ XY</string>
+            </items>
+        </part>
+        <part partUuid="9373efb7-6f0e-445d-a76e-2391fcbd6b6e" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="286f5acd-06ac-4e97-8dc6-0c5e638ce2df"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_210300" type="ZP_PRIL14_SKTEMAT" uuid="56078168-ac5a-46ea-8a18-ae0996e204e1"/>
+                <string type="BRIEF_DESC" uuid="d1328792-8992-4e4a-8d63-f72e98e710e1">místní organizace zájmového hasičského sdružení</string>
+                <string type="ZP_PRIL14_CHRO" uuid="7f6264de-f69f-4a6c-b836-b176ba9e96d9">1945-1952</string>
+                <string type="ZP_PRIL14_NOTE" uuid="dafd62d3-e196-4298-8668-b5a9927ade04">nezakládá se v případě, že místní sbor dobrovolných hasičů nezměnil v období 1945-1952 svůj název - viz výše entitu "Sbor dobrovolných hasičů XY"</string>
+            </items>
+        </part>
+        <part partUuid="6c0ec782-27a4-47b8-b4f7-4bd99b8232d3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e371e3e0-d9aa-481a-bc82-d2966069e100">
+                    <entityRef entityUuid="8ec3e2f0-cf06-40c9-9c88-a4464ea9340d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9bf8e2a6-f864-4a3a-83cb-ff3b99719fba" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="40406aef-7e25-43ae-a2b1-f1c3bb011998">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d03a2958-665f-4286-9664-33186e312bbf" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="faba37cb-fe36-4fc6-a261-5211d4bc0369">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="55fa42dc-ff2f-491a-9efa-8bc8f9eba14a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e4f31a46-79fe-4077-ba3f-7ff1e6c45e0c">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2165a1b9-a376-4198-9865-47f3402be87d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c42e87e5-f606-44e4-a39a-b57bf0bb1335">
+                    <entityRef entityUuid="82d40bd0-ada5-4469-8ed3-62e8fabc2bd3"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

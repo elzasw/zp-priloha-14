@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="40" entityType="PUBLIC_ADMINISTRATION" entityUuid="0dc335e3-6095-4726-bb14-2001e35d79ee" state="ERS_APPROVED">
+    <revision>
+        <rev>a35a53e7-861f-46a0-9df9-3bb0c497558b</rev>
+        <metadataRev>e7ed7f19-a8bc-43e9-84f3-8073ec2c61dd</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="9c37461c-8cc7-42bb-98bd-787a5a4bb3ee" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6ba1c7f8-5b4a-4d7a-89bf-b03fff085849">Oblastní obnovovací sbor XY</string>
+            </items>
+        </part>
+        <part partUuid="8a625cdf-b606-44db-8d8b-58663d017bc1" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="86ab000b-f540-4acb-8e53-14606c55bc01"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10300" type="ZP_PRIL14_SKTEMAT" uuid="7f72b869-b544-4ca2-b7ef-b9d612a317c5"/>
+                <string type="BRIEF_DESC" uuid="a43ebe16-d0fd-4812-a3a9-61e51473de80">regionální orgán pro plánování ekonomiky</string>
+                <string type="ZP_PRIL14_CHRO" uuid="e15cdd78-abf8-4065-8c49-441f08ee455b">1945-[1947]</string>
+            </items>
+        </part>
+        <part partUuid="c3e65e20-c037-4f9e-89a7-aece33c5477b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="93592b30-b210-4eba-838d-0b7d8a9552df">
+                    <entityRef entityUuid="25eb6edd-758d-4680-9197-d71ece5e684d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0bb68765-485b-47da-a6ce-8e92e5036cc9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8687a5af-b9d1-4369-b767-6fd6a86c02c8">
+                    <entityRef entityUuid="50a9ac66-8846-413a-b8d6-58baed936f0c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7f03ed6e-4644-438a-b271-b8a8b18fb5d2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0df857e9-f2fe-419c-8a0c-0393f9d07cff">
+                    <entityRef entityUuid="748ef1f3-01fa-4e49-b4e8-b6a58f979aac"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8a5aa691-ff62-4861-a8a9-9d9eb7d178c6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0704294a-0c64-4681-8195-28d3aec1b198">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

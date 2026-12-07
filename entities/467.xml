@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="467" entityType="CLUB" entityUuid="a8cba392-08d0-457a-bba6-bea127cf46cb" state="ERS_APPROVED">
+    <revision>
+        <rev>92ff77e1-7f2b-475c-9084-e25f5270494b</rev>
+        <metadataRev>e1e6f918-1c28-413c-8e2e-4724f53539c9</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="e03e237c-63d9-4772-b7cc-3f27f1671faf" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b9958e68-deca-46d5-9196-75aaca673c6e">Nationalsozialistischer Reichsbund für Leibesübungen</string>
+                <string type="NM_MINOR" uuid="2343552c-bf8a-465c-8df6-780b5f14fda4">Gau XY</string>
+            </items>
+        </part>
+        <part partUuid="3d06027e-4026-4bb7-9d71-c25948bddf6d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2a830ad8-e90d-4b18-8213-d372254e4777">NSRL; Nacionálněsocialistický říšský svaz pro tělesnou výchovu</string>
+                <string type="NM_MINOR" uuid="b37c7850-7058-48a7-acca-0cf4879042e2">Gau XY; Turngau XY; Župa XY</string>
+            </items>
+        </part>
+        <part partUuid="850c9cff-2780-40e8-b863-f10d6d29d5fa" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="0f615aa9-3d12-4af7-9c9e-36f29ce19bc4"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60620" type="ZP_PRIL14_SKTEMAT" uuid="72c5ebbb-6722-47ff-ad34-13ce9d5e1d60"/>
+                <string type="BRIEF_DESC" uuid="97a65e5a-e1e9-4bd7-acee-00670d8c33fa">svaz zastřešující sportovní organizace</string>
+            </items>
+        </part>
+        <part partUuid="10ba650c-7410-4f98-b450-2bef4680df99" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3b26ab31-66bd-46f9-a05b-ebcc10e02efb">
+                    <entityRef entityUuid="d175d16e-4030-4e1f-acb7-b58976f4c4d8"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="61254c97-3747-4079-b019-f084844425f1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9db569c9-6161-4176-8ea7-17c45224e51a">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4f097eba-128d-4305-bf83-8ecde4abee0f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2fa9cb4a-1b17-4893-ac9d-feb8cbbfaf56">
+                    <entityRef entityUuid="32c1d7b5-d679-4cb3-aa0e-c1f556de2f7b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5adebc6c-5cb2-4adc-bad3-7d61d31df2a5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="34806ca9-40e7-44cf-9726-2bff3e014bda">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d48895c5-3733-44e2-87b9-f22634ac34d7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="30ff8bd6-7699-4c48-ba9c-5cc3c45b1d5d">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

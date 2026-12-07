@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1479" entityType="HEALTH_AND_EDU" entityUuid="3d7643f7-162e-4348-a965-d59baac227a4" state="ERS_APPROVED">
+    <revision>
+        <rev>33d00d70-554a-4fae-aca0-ca7a7041ded6</rev>
+        <metadataRev>48d1d671-fd1e-4e37-b9f0-1a15d62a16b2</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="61dba323-8d2a-48b3-bcf8-b1caa5bdada9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3eaa02e5-0627-4b36-a745-e59637c71241">Zoologická zahrada XY</string>
+            </items>
+        </part>
+        <part partUuid="37be81ad-58c0-46f7-8c5c-c003a118f218" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="138d9152-c062-472d-9823-ef12007f239a">ZOO XY</string>
+            </items>
+        </part>
+        <part partUuid="166ac22b-68a1-48d0-8a62-0a7c5ce76cb2" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="5b5ab517-7a4f-4386-a05d-feb8f48f914d"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_240200" type="ZP_PRIL14_SKTEMAT" uuid="7b87879c-37f8-4bc4-8f8a-fb79a029c4ee"/>
+                <string type="BRIEF_DESC" uuid="88dab0ed-4fd7-4c43-b771-7c2649686acb">instituce pro chov a ochranu zvířat</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="a28fde21-5b41-454d-8aad-629b68361fc2">veřejnoprávní korporace, případně jejich druhy</string>
+            </items>
+        </part>
+        <part partUuid="f67264a7-3a57-4932-8518-6279cdc8995b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e5ac7426-1204-447d-b1ec-f6da6a003156">
+                    <entityRef entityUuid="995ca98b-d6c2-45e9-97b7-21bdbca3c464"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="cf66cdd7-b7db-41e7-9257-d1b7e23daa68" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="da83f929-55af-431c-ae71-5c64e7a6dabc">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

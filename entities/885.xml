@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="885" entityType="HEALTH_AND_EDU" entityUuid="f50bf26d-dabc-44a8-925a-7333119e659b" state="ERS_APPROVED">
+    <revision>
+        <rev>e3588077-ede3-4078-bdf2-946d9cfcf65b</rev>
+        <metadataRev>0c25c743-bc5e-40ab-a300-06e5dc8b7521</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="5f02b7d6-8233-4ed5-8190-23c8aad3965c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="905b830a-15e9-427d-96b2-ff1011022fb5">Ústav ‹specifikace› XY</string>
+            </items>
+        </part>
+        <part partUuid="e8e13cb5-4514-4e21-9b55-e4a770c5cf7a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="fdb58165-6f3a-4ee1-895c-a834b05eb76b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160500" type="ZP_PRIL14_SKTEMAT" uuid="d7a42103-fb4e-4fc3-9c60-f6645028eaf0"/>
+                <string type="BRIEF_DESC" uuid="9a97515f-59ed-4f95-b0de-0c3f1f4ae46d">zařízení pro sociální péči o handicapované</string>
+                <string type="ZP_PRIL14_NOTE" uuid="2c64fd1b-9bb0-4ee0-8c35-d9a73d73b01a">slepců, hluchoněmých, sociální, výchovný</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="7f27445d-f24a-4ea4-b8cc-f651effd9e02">ústav sociálních služeb, ústav sociální péče, ÚSP</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="d9714282-bd27-4060-89f1-c355f3c8e62b">ústavy sociálních služeb (korporace), případně jejich druhy
+veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace
+příspěvkové organizace, případně jejich druhy</string>
+            </items>
+        </part>
+    </parts>
+</entity>

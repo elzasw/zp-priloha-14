@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1092" entityType="POLITICAL_PARTY" entityUuid="af3999f1-e85f-4cfd-a981-027695aa091a" state="ERS_APPROVED">
+    <revision>
+        <rev>24cee83b-8b9b-4c9b-b74c-9dab9672c465</rev>
+        <metadataRev>58c83ffe-2d2d-431f-8a08-e253dac50d43</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="b1c99c9d-1acf-4db6-baa5-952f394a6441" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="873ed50e-edd7-49fc-9f36-5e981db53812">Komunistická strana Československa</string>
+                <string type="NM_MINOR" uuid="2165e077-9775-46e0-ad71-7ced824308f7">Poslanecký klub</string>
+            </items>
+        </part>
+        <part partUuid="9e96b3bc-f115-40b7-bc10-503778eb0669" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="dc3b9ca5-9b5e-4524-8854-33f2040b89c6"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_180600" type="ZP_PRIL14_SKTEMAT" uuid="af977bf7-cc19-4f54-b7aa-84e77eabe5d7"/>
+                <string type="BRIEF_DESC" uuid="8f456a4d-5b9b-48a9-89f6-2ad6d4eb5ebb">poslanecký klub politické strany</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="d2c62180-555d-4820-99a4-ba826943530c">poslanecké kluby</string>
+            </items>
+        </part>
+        <part partUuid="06904686-3441-430a-84e4-8820286748b0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="05c55deb-5373-4ab4-aeed-81ef8b98ae19">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="93809173-2179-485c-8b74-eb489ccd1960" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="aa38b4f7-b87d-44e7-b336-e40af6d5895f">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

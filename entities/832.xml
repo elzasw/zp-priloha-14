@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="832" entityType="HEALTH_AND_EDU" entityUuid="b1f91a74-d098-435d-8c48-d4ada833d9f4" state="ERS_APPROVED">
+    <revision>
+        <rev>0a00a0bb-5f04-4912-a626-ff6b529c3ad4</rev>
+        <metadataRev>f8c83be5-d5ac-45f7-aa4f-eb44a0685b4f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="161bbb17-d8a1-48b3-a88b-d6cc9013bd4e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="cb456521-7a26-4074-9401-e9ec7481ec77">Chorobinec XY</string>
+            </items>
+        </part>
+        <part partUuid="22ade0ca-8768-463c-b93b-1ff78f4d4bd3" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="1ab4014e-4d2f-4756-860f-4fe73fc3e52d"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160210" type="ZP_PRIL14_SKTEMAT" uuid="f4ed9dd7-6a94-4835-885c-e2dc01ecd2cc"/>
+                <string type="BRIEF_DESC" uuid="c5ddd6df-dacb-4882-aef5-88d56ed94107">zdravotnické zařízení hospitalizační</string>
+                <string type="ZP_PRIL14_NOTE" uuid="63e40f97-4a3e-446b-98ed-b2e824da6c04">okresní, městský</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="27c1ba2e-c882-4f6d-bff7-d79128d0b926">okresní, místní korporace
+veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="fe090d3f-5eb2-411b-9905-814541125026" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ee0a1619-b9a7-4ea0-88ec-e1e23fd89dc6">
+                    <entityRef entityUuid="f58812c8-c319-4281-8e1a-ffa081195fd0"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

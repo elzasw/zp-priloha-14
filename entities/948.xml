@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="948" entityType="CLUB" entityUuid="e0cb22be-3ad1-422f-8b44-a91681027eab" state="ERS_APPROVED">
+    <revision>
+        <rev>31bb9e91-76a8-40af-ae7e-4054b2464c2e</rev>
+        <metadataRev>71ae1cf9-9c90-4c0f-bd35-bf2d0b9975a0</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="07f97c7a-71a1-4907-bf64-c6fc43a520c0" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ab5cf996-832c-4838-8fb8-bb382336b701">Penzijní fond pro zaměstnance firmy XY</string>
+            </items>
+        </part>
+        <part partUuid="0b17042d-5995-4f05-8ec1-4d28fcc3de3a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="dc1be867-6719-41ee-a177-29333c57ec7a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_170300" type="ZP_PRIL14_SKTEMAT" uuid="fbe7185c-960b-4830-bac1-4e4a0b4972c0"/>
+                <string type="BRIEF_DESC" uuid="c8594f08-5ca8-452d-87ef-b267d14fa98c">orgán poskytující sociální, zdravotní a nemocenské pojištění</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="5123fcb3-9c5d-4a64-ab6c-0bf89a3b05f0">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="32fcef6d-4614-4bb2-943a-cdb36822aa02" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b4da70ee-8107-421f-810b-250885505e1e">
+                    <entityRef entityUuid="1a847266-c93a-46ff-ad81-19c82c88223a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f996fb14-659d-4a32-944e-b15a109d27f2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="146864cc-7217-4280-8b17-724faf872b56">
+                    <entityRef entityUuid="135b2252-848f-442d-bc22-a57e525b6c44"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

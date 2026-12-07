@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1531" entityType="CHURCH" entityUuid="76e5c75e-6df2-4c6e-82a9-032302faa18a" state="ERS_APPROVED">
+    <revision>
+        <rev>86a9a7ec-f9b6-4f5c-8008-5acc518712cd</rev>
+        <metadataRev>0abc3d06-9c8b-4ce8-a30f-b206ef9a9197</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="8eb502de-cadd-4707-be5e-17caf7a5c310" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8485c546-ed78-462e-b4f8-fd955435fd20">Pfarrkirchenrat XY</string>
+            </items>
+        </part>
+        <part partUuid="2b1d7e4a-4b28-4b5b-9f39-bbefa066fd2c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="56d16998-5f5b-47e2-b396-d90ac6cb8136">Farní kostelní rada XY</string>
+            </items>
+        </part>
+        <part partUuid="205997b1-ac25-4607-99d6-0725784fee07" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="2fdedab5-a309-46d2-99ac-d17bbd048b56"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250170" type="ZP_PRIL14_SKTEMAT" uuid="25eddbd9-89fe-4c74-a680-ae5c25ae2582"/>
+                <string type="BRIEF_DESC" uuid="723a2afa-1a94-42f7-9345-90a46f0962e5">korporace pro správu církevního majetku</string>
+                <string type="ZP_PRIL14_NOTE" uuid="b9c8027f-1530-4b8e-a7a4-5df4f770bc76">pouze na odstoupených územích 1939-1945</string>
+            </items>
+        </part>
+        <part partUuid="9bc7136a-2d96-4c22-8a0b-ded15a51810b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3ae6a0f1-b814-40bc-aff7-443e698cd687">
+                    <entityRef entityUuid="1ea49285-2888-47c2-9363-e5dac0de2b89"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="56bdb6d2-1716-4638-892d-cd70e3e28ce8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="826229c8-e797-498f-b8f8-b4890001e850">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="54766a07-beec-49de-88d8-219d21351430" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="360e9f65-b356-48bf-8844-963fb8263be6">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

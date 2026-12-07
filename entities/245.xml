@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="245" entityType="GUILD" entityUuid="6db80a46-4341-4c3a-b159-2bb4fbd0133f" state="ERS_APPROVED">
+    <revision>
+        <rev>0e455062-0db6-467f-9291-27164431d214</rev>
+        <metadataRev>1f619ac0-690c-402a-8579-97a65fbdbcbf</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="c6ab98b5-cb03-4e7a-a461-0ce865cd4793" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4656cdd8-f012-4746-b3bb-93bd7ef34a95">‹Druhé› živnostenské společenstvo XY</string>
+            </items>
+        </part>
+        <part partUuid="8c980d7e-bf98-4442-9752-5e08b3d0f8a5" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="ce63c19f-8610-49bb-9e82-67994c15c2be"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_40610" type="ZP_PRIL14_SKTEMAT" uuid="14a7c448-c562-4a50-8bda-b92ba9f80a20"/>
+                <string type="BRIEF_DESC" uuid="e75b502a-c774-46b9-8629-547805693b7f">profesní sdružení živnostníků v oboru ‹doplnit›</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="6bc2ee57-5333-4a27-b46c-7bc7f83041b8">obor činnosti</string>
+            </items>
+        </part>
+        <part partUuid="205a5b50-2b7a-4f68-8d43-09b77d101441" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b251f2d1-12f9-4897-bbd4-b4ad5cd16010">
+                    <entityRef entityUuid="deb7bb68-9303-4dab-a1d6-3090fa1e88ba"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="36dc6472-8af4-464f-8d9f-d7d0cd2eeaba" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a71ca474-8969-45ee-901f-30689edd31d8">
+                    <entityRef entityUuid="5dd4bba8-bc28-434d-9134-dd7735aeacbc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8e928ecf-e1de-4600-99a3-2872a6e59c2b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="cd4c08e2-87d2-4b0b-9fd3-b41501cbab54">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

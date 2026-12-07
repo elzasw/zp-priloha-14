@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="717" entityType="COMPANY" entityUuid="ce0c9d82-1f22-48db-9d4d-0f5b10852895" state="ERS_APPROVED">
+    <revision>
+        <rev>62d0545f-efdf-462f-a040-7da5d8fb23ab</rev>
+        <metadataRev>b21f4626-ae7b-44bd-8bc4-05d6b1272b02</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="55361392-762d-4f5e-9a98-95fe333fe508" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a8585ce2-4623-41f0-8c88-7d038ac820f3">Dopravní podnik města XY, a. s.</string>
+            </items>
+        </part>
+        <part partUuid="41615231-b144-429c-812d-24b38992c8cf" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="55de1517-9993-461f-8658-89f5ebaacabc"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_100210" type="ZP_PRIL14_SKTEMAT" uuid="3debc6c8-8aca-4f26-8d34-be32fb789a6e"/>
+                <string type="BRIEF_DESC" uuid="6e323e65-fea5-49ee-9ab9-06a22e7c4ca3">provozovatel městské a regionální hromadné dopravy</string>
+            </items>
+        </part>
+        <part partUuid="a72042ce-34de-492b-9b2f-11a29da0f22c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="abc6e120-a121-4510-a217-e6b15585eb1a">
+                    <entityRef entityUuid="422a3ad6-5d7f-4834-a38f-529681edd02c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="23b9c8a2-bf05-4685-b347-b0754381b8da" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bd2ebdc2-d2df-49d4-ae12-16047dea5c5d">
+                    <entityRef entityUuid="71eea46e-95cc-41d5-bc80-298c99b12e93"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="dc9156eb-91c7-4575-b364-c8cb72c64474" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="775bb950-33cc-4e83-b73e-0c7fc1279550">
+                    <entityRef entityUuid="a78adabe-115a-4f7e-aed3-a4878a52946a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

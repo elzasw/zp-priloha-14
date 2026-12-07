@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="818" entityType="COMPANY" entityUuid="6d86cb12-b163-4ff2-9ff6-6681f492f0c2" state="ERS_APPROVED">
+    <revision>
+        <rev>f557dd75-a0ee-443a-9310-c89b12c6a449</rev>
+        <metadataRev>7ed201f5-29a3-48cb-9a4b-0cf547defbff</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="91bff12b-a2bf-49a5-8f50-8705d059e7d6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="5f0c45f1-450a-43ec-8659-c6d6880a8fa8">Náboženská matice XY</string>
+            </items>
+        </part>
+        <part partUuid="f96517ed-77d5-46a8-97e3-b45f335ac958" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="f58f9962-5929-48a9-a794-44a0d6e90b47"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_152800" type="ZP_PRIL14_SKTEMAT" uuid="a3830ccd-b458-4ff1-90d8-1a68d1b3606c"/>
+                <string type="BRIEF_DESC" uuid="0991a1b0-b3cb-42a6-afe3-e74894ee33dc">korporace pro správu církevního majetku</string>
+                <string type="ZP_PRIL14_CHRO" uuid="39637e0a-32f6-40a5-8918-5e3e59d7d598">1782-1950</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="bebafcbe-76d0-4947-b2b4-128eeeb38ea9">náboženský fond</string>
+            </items>
+        </part>
+        <part partUuid="09345b15-df99-48fa-a66b-6dc8e73448be" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ad61cb71-71ce-43f2-8148-34a3eb701dad">
+                    <entityRef entityUuid="e1c563c8-d99b-48d3-9a7e-fea31c7397b4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b0ced44e-c34b-4a9d-a211-7feae0414d8f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9261b5a5-a68a-4aa3-bb72-d8d4011245a6">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

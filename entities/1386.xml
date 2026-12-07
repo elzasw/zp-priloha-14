@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1386" entityType="CLUB" entityUuid="7ee5d48d-e0ba-4515-8ccf-e0bbf799fb1b" state="ERS_APPROVED">
+    <revision>
+        <rev>6439c6ce-a659-4c53-a700-82cf8da8e489</rev>
+        <metadataRev>955cbbc1-da30-4c91-b80e-7472d4a4a3d3</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="9fe0cce1-efe8-4447-95e7-92a5e6bc920b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2e50b35e-3b25-409b-8a12-28c666645fa6">Československý červený kříž</string>
+                <string type="NM_MINOR" uuid="d743f340-fc04-4ee9-9757-4241a5153e9b">Závodní skupina AB</string>
+            </items>
+        </part>
+        <part partUuid="91e52938-f5f2-4d1a-a85d-0f60aa1d23a2" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="63153f0f-b1b5-4854-ab4d-266648ede0cb">ZS ČsČK AB</string>
+            </items>
+        </part>
+        <part partUuid="fe94e512-e634-48b4-b7fc-7fac2cf48edf" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="256f779b-3c33-4b77-927c-ee756bf9f88e">Závodní aktiv AB Československého červeného kříže</string>
+            </items>
+        </part>
+        <part partUuid="327a4d8e-e29d-4c7b-a43d-586712fec642" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="b0615a31-1355-4e1f-b63d-10ea7a601a74"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_210800" type="ZP_PRIL14_SKTEMAT" uuid="54bd6908-70c7-4233-86f5-a03f362ae9ae"/>
+                <string type="BRIEF_DESC" uuid="8c7553b9-8e48-4aa1-8549-7ee4fdf4b0f9">místní organizace zájmového zdravotnického sdružení</string>
+                <string type="ZP_PRIL14_CHRO" uuid="0d55daed-163f-4160-a078-f9c5d4cd0c21">1949-1992</string>
+                <string type="ZP_PRIL14_NOTE" uuid="7e6b2508-714b-4752-86f5-957121aabeda">závodní skupina 1949-1953 tvořila část entity "Československý červený kříž. Okresní spolek";
+Závodní aktiv AB Československého červeného kříže - datace použití jména: 1983-1992</string>
+            </items>
+        </part>
+        <part partUuid="72e8534d-93cc-4af8-b8a8-16b5551a8de6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a595679c-da96-47b6-8b45-7f54a1ceb533">
+                    <entityRef entityUuid="83de73bd-eb29-4e13-b7b4-6b206ce6e0fe"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="aa9537bb-1e59-44c3-8125-22d802bfa41a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="38864422-fa0b-47f9-8754-61a1c66f41ab">
+                    <entityRef entityUuid="0edd2e57-0139-4042-aed3-357b86b3f4d7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="bfad1d73-d269-4254-a7e0-e82c480c4ebc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8c03c94b-06c0-48aa-9727-92ad37092998">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="195a4dbe-219d-4f2f-85aa-27156efcd5eb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3494bcb6-6433-41ab-a68e-884b9ded7c65">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="44ba139e-8f0a-4b52-9532-7529480a4224" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b4dc304e-d2e9-4011-a2d1-b93712236e46">
+                    <entityRef entityUuid="a490f901-bb8a-45ba-93ce-292a0976f48a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d6f106eb-ab75-4d69-b36a-e1d91ecbbb75" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e8202f12-8871-416f-b8f3-b7c86dad03cb">
+                    <entityRef entityUuid="23e17da8-4f62-4074-a2b3-91839f286287"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="203" entityType="PUBLIC_ADMINISTRATION" entityUuid="e61bded7-7b52-4d7f-937c-cb5681258480" state="ERS_APPROVED">
+    <revision>
+        <rev>2bd68c34-c58e-4ec0-adba-c1c8cb5a4047</rev>
+        <metadataRev>8658db8a-1df7-4f48-8136-2f4965554bbf</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="54add63e-d952-4c6a-9e1b-94108a735552" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7440218e-a4ea-4476-8aac-164512a3db18">Rakousko 1804-1867</string>
+                <string type="NM_MINOR" uuid="2072065a-3c8e-4e57-b34a-9151e407659a">Dvorská komise pro regulaci pozemkové daně</string>
+            </items>
+        </part>
+        <part partUuid="ea84c1ce-4aec-4e3e-9156-47f4dd7b3a8a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ddeaf546-81fe-4612-b047-af64f13476c7">Dvorská komise pro úpravu pozemkové daně</string>
+            </items>
+        </part>
+        <part partUuid="5570b3d8-cbf3-41c0-90bc-adf8fb3bf40c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b86efb6e-3a53-4421-9db2-9916a5e54b2e">Grundsteuer-Regulierungs-Hofkommission</string>
+            </items>
+        </part>
+        <part partUuid="2bfc9088-0422-458d-b602-7f08c49bc5f9" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="3fc27eda-2048-4f2e-94cf-3bd0e803b7bf"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_30300" type="ZP_PRIL14_SKTEMAT" uuid="6eead093-bd13-40c4-85e1-72558ab28722"/>
+                <string type="BRIEF_DESC" uuid="2e4206c4-0817-4880-a321-20ec4e6b289f">orgán pro správu katastru pozemkové daně</string>
+                <string type="ZP_PRIL14_NOTE" uuid="58835674-c3b5-4542-a7ae-349886af2939">stabilní katastr do 1827</string>
+            </items>
+        </part>
+        <part partUuid="2c13910d-4aaf-4ffe-8a2e-d3b6368f0952" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="870f8726-acb4-4eb2-9c07-8c46c88bcece">
+                    <entityRef entityUuid="ba07967d-3f17-4432-8974-14b71d55c6c9"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="acbf65a2-ca8c-4e99-bad3-e744a32b9578" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c3e4da16-661d-45a4-91b4-a5826bad6437">
+                    <entityRef entityUuid="87da92e2-e645-4144-92ce-e3f1860585b8"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="68f11866-1e31-4c19-9f46-c39522c20236" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6c5b1186-6055-4925-a383-b19bb6c26165">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0fff3d64-c8aa-4f04-b27c-78fa68837042" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d7789bd7-ea6c-4b0d-9c3c-996a4b450344">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

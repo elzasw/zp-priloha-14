@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1291" entityType="CLUB" entityUuid="3fb27063-fdf3-48d8-bcd3-e1cf5b7066cf" state="ERS_APPROVED">
+    <revision>
+        <rev>8d6e4d48-a003-4f43-883a-9cd0135048da</rev>
+        <metadataRev>b28f43b2-3e12-4357-b6ef-089415e582ed</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="44dbb660-dbf4-41f1-922c-f5e47b113852" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3775a63a-c340-407b-ac54-8a69a68ae7ad">Deutscher Schulverein</string>
+                <string type="NM_MINOR" uuid="67de8904-f0d8-48de-91c0-b8daae9b4501">Ortsgruppe XY</string>
+            </items>
+        </part>
+        <part partUuid="18f18f7d-d529-4961-a5f9-37aa78d6d310" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e2bb949d-be3a-498c-b3fb-b6210771b025">Německý školský spolek</string>
+                <string type="NM_MINOR" uuid="3bc22853-17ad-41c7-a9a3-e74626ba8757">Místní skupina XY</string>
+            </items>
+        </part>
+        <part partUuid="d1fd960c-882f-49f0-91c8-57691318e4a1" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="370cd3ff-9294-495f-aa8e-26e42f35e407"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_200900" type="ZP_PRIL14_SKTEMAT" uuid="c21a8647-3c0d-4290-94b7-dfcdb1a03700"/>
+                <string type="BRIEF_DESC" uuid="791ba149-8478-4f28-b01b-3911dec2c65e">místní organizace sdružení pro podporu národnostního školství</string>
+            </items>
+        </part>
+        <part partUuid="b83c7361-0ead-4a06-a41d-838f4522e218" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5aaebb70-bff4-4bb2-a217-6ce43ce91dd7">
+                    <entityRef entityUuid="a923e4ef-9cdd-42c4-a9c1-f306ee6cbd23"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6a6e862a-ee96-4487-a1fb-8897354c3bee" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5b71967e-95a3-4b91-88bc-5ecc99e828ee">
+                    <entityRef entityUuid="6027b8af-e1aa-41f8-b6b0-fd4fc1115e9b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="19afd20b-2e31-4716-9a5e-1e8f37128f1c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="42cb5fb1-65f6-483f-95c6-2f0c07881023">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9ac657cc-2a67-4378-a1c8-6f252e44e648" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6c2711ba-9338-47c7-9e73-46f2b247c560">
+                    <entityRef entityUuid="1afab6b6-9414-4288-b81e-6680760d1346"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="010b1046-670c-4d81-bd7e-28e6a7ba3c68" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b17ffb94-753b-415c-ae6b-47ba5b7c7f6f">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

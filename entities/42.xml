@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="42" entityType="PUBLIC_ADMINISTRATION" entityUuid="bf1e5721-fd76-4e9d-9d65-ab386ebff9d8" state="ERS_APPROVED">
+    <revision>
+        <rev>59994c20-4e5f-491e-9a3f-6c4850ca2a5b</rev>
+        <metadataRev>bfb6238d-109d-469d-8092-c10897eb1ccb</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="691c9821-9bf7-4824-b91d-cd54c4727ca4" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c308ffee-401d-41b1-9b85-d93ca965c5e5">Česko</string>
+                <string type="NM_MINOR" uuid="d795bcbc-8ea6-4a5b-977c-961983dac051">Státní obchodní inspekce. Inspektorát AB kraje XY</string>
+            </items>
+        </part>
+        <part partUuid="ca11732b-a5b7-4838-a67a-be7d6e92c390" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="74a81918-2ec8-494b-84a4-541418fbae27"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10300" type="ZP_PRIL14_SKTEMAT" uuid="44b5fd11-92cc-4691-93c7-284b7593301e"/>
+                <string type="BRIEF_DESC" uuid="b30e273f-7b24-4db7-b089-7334cec3f4cc">orgán pro kontrolu prodeje a dodávek výrobků a zboží na vnitřním trhu</string>
+            </items>
+        </part>
+        <part partUuid="0011f5c2-68f0-49fa-ade7-1642356edc5b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="cde07577-a429-4883-b443-14d32986ee61">
+                    <entityRef entityUuid="9013a6e9-4a74-46ad-84b8-a25d9499d2ee"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f4b2379b-c6df-4bc9-a854-daf6f66a76b8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1cd6b6f9-c4f8-41b9-9ee2-2b09ac84720d">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2f1bfb9d-0b1b-40bd-841a-00509302a124" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="05afc9b8-8250-4b0f-bcdc-2dc335a5fb5e">
+                    <entityRef entityUuid="cdcf07e8-97fd-4840-9e05-9f80962823e3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b0397aee-c3a5-4981-a68c-59043fd61573" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bc60bf47-f0cb-426e-8c50-5cc0fd8b01a2">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="83a8247f-81dd-4d66-9b0b-992d87dbde3b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="766458ca-ce1c-4e24-b06d-9c8e43c83a25">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="30928b04-b4d1-4d44-90b7-a5700d111040" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="85fae650-ebca-4739-8f5c-031eba7d73bf">
+                    <entityRef entityUuid="89b1fc6f-21b6-487f-839c-fbd3c236bfbd"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

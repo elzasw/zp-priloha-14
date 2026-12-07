@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="727" entityType="PERSON_INDIVIDUAL" entityUuid="0b5156fb-53ff-4b0a-88c0-4562ae7f277a" state="ERS_APPROVED">
+    <revision>
+        <rev>d8bffeab-00df-40b0-8dd8-afbe83deb464</rev>
+        <metadataRev>e520cbcd-cb42-4d40-8053-5ced4165f3bc</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="bd34e4ae-81b0-4f63-9cd1-3a97da94944b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d37bb8a5-b6ca-4ebd-a624-3e188ec5ef07">von Windischgrätz</string>
+                <string type="NM_MINOR" uuid="05b21be5-dea5-40a0-bbd5-7ec575e68aa9">Gabrielle</string>
+            </items>
+        </part>
+        <part partUuid="c05d0441-bbd9-4b40-8081-0f28fa16f338" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4a09ff42-2789-4101-8b30-2ce6da53ed17">von Auersperg</string>
+                <string type="NM_MINOR" uuid="844217e1-8d6c-4257-aab1-a015e3551c97">Gabrielle</string>
+            </items>
+        </part>
+        <part partUuid="25e295b5-4bb1-4c55-a6f9-c7568c8c599a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="66bb7651-e8ec-4c0c-8da2-6ca0856bcb34"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_110100" type="ZP_PRIL14_SKTEMAT" uuid="01d235e8-8651-4a54-983a-319511c6a089"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_110200" type="ZP_PRIL14_SKTEMAT" uuid="e2a0e7cc-d3a3-4125-ace0-b19e1e409082"/>
+                <string type="BRIEF_DESC" uuid="d85ff404-332c-47f8-8afc-9981967c5c78">šlechtična, kněžna</string>
+                <string type="ZP_PRIL14_CHRO" uuid="07842ef4-f567-4fae-89d6-9affdd7d0089">1855-1933</string>
+                <string type="ZP_PRIL14_NOTE" uuid="7fea4c4a-2cb4-432d-8832-33c1a8c76879">členka rodu von Auersperg; provdaná von Windischgrätz; ve VAR lze uvádět i přímé pořadí "Gabrielle von Windischgrätz", "Gabrielle von Auersperg"</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="13a1c21c-d13c-400c-a86d-45a9f8e503d9">vztah "status osoby":
+šlechtici (sociální skupina)
+knížata (šlechtici)</string>
+            </items>
+        </part>
+    </parts>
+</entity>

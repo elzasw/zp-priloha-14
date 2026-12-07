@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1047" entityType="GUILD" entityUuid="928115cd-3b52-4285-b3bf-aeb2daea654e" state="ERS_APPROVED">
+    <revision>
+        <rev>44e51661-deae-463a-bd89-36c4d3e5bf4d</rev>
+        <metadataRev>72ea86ee-f856-4d00-895c-14f1a567a0bf</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="cf39137e-4387-4963-80ab-60c9457fcbb0" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e8e0548c-bd73-4e66-9d9d-55b0c861c2e6">Revoluční odborové hnutí</string>
+                <string type="NM_MINOR" uuid="53995d0b-eeb4-4ef5-9cd2-78497ef02f99">Podnikový výbor název korporace XY</string>
+            </items>
+        </part>
+        <part partUuid="7ab21e84-3b27-4f22-abac-fbf53efb84a1" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="955c65d8-39bd-4ac5-b4fa-c0b97e813c37">PV ROH XY</string>
+            </items>
+        </part>
+        <part partUuid="d27d8d6d-c638-4add-9430-ca119272e11a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="0ccd9eca-51ce-4799-8c4d-b6f1a6f00490"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_180340" type="ZP_PRIL14_SKTEMAT" uuid="67dba93e-8be9-4252-abfe-68259bf2f927"/>
+                <string type="BRIEF_DESC" uuid="d90d55a8-560e-420d-b9ac-18c525c776c4">místní orgán monopolní organizace zajišťující ochranu práv pracujících</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="dd180db6-4341-4cfd-a0a2-2cd822ad402e">zaměstnanci (např. kovodělníci), případně obor činnosti svazu (např. kovovýroba)</string>
+            </items>
+        </part>
+        <part partUuid="bcb8224f-b0a9-47e1-a390-1d331f24513e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="26e7073c-aeac-414d-a028-9edc8e36aedb">
+                    <entityRef entityUuid="6c876642-6e2e-43df-afff-0ad064da3369"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e2d8cc78-3aba-4ab7-abdc-36d1d028c904" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0d986936-c02c-48a4-b3ba-03315ed4117b">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="cfd0d09f-8d77-4069-bfae-deddad7353d3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6c5b8142-c9ef-4f27-bc7d-4c97ed5925de">
+                    <entityRef entityUuid="9b0a22ee-734f-4254-b283-378609f1b851"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d398d11c-405c-47da-9106-419bd2070e5d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="17f59617-cdb4-4553-96d5-e9de1b94ecb6">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

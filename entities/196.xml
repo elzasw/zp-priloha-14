@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="196" entityType="ARMY" entityUuid="b6c41cd7-df9f-422d-99b4-8146eefd2675" state="ERS_APPROVED">
+    <revision>
+        <rev>ce25536a-c898-47d0-bec0-981b2c447a68</rev>
+        <metadataRev>6679e801-2e1b-4741-bdad-414e7a307ddd</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="c7277013-0c5e-4b0c-9f08-e85b82b1d26a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="79e5bac6-f74b-4417-a7a1-60de503a6e7a">Finanční stráž</string>
+                <string type="NM_MINOR" uuid="e64a9828-2ab1-48f0-8018-0f2094b13222">Oddělení XY</string>
+            </items>
+        </part>
+        <part partUuid="eb0a7362-c6d0-4a50-b811-615cd0cfa279" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="5634ba09-1b11-469c-b1f5-846b3bd20e2f">FS XY</string>
+            </items>
+        </part>
+        <part partUuid="1fff2cb6-0e68-4f65-b8e8-309119ea6a09" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="ee36180f-15bb-4418-a956-4e0727c02900"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_30240" type="ZP_PRIL14_SKTEMAT" uuid="2b8a8a75-9135-43b4-85b5-690a1400a575"/>
+                <string type="BRIEF_DESC" uuid="ec5c9fe2-46cd-4544-8343-a12c0011bac1">ozbrojená složka finanční správy provádějící strážní službu na hranici a další pomocnou službu celní a daňovou</string>
+            </items>
+        </part>
+        <part partUuid="e87b2678-6f64-4d66-9203-8bb222fd7be2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="cd6c65d0-6339-489f-991b-f3ae00579c81">
+                    <entityRef entityUuid="aea2496c-7114-4c84-ab64-27061149dfe8"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="554e84ba-09da-464e-87ad-a1c6acd65082" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5744e2c3-b994-45b2-a1b7-caa0270ba8d5">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c53882ed-12f8-4b67-88d8-1afb02805bf5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="01802843-0969-4f92-9065-f34728332cca">
+                    <entityRef entityUuid="fad16036-19e7-4d8c-a6e1-b8c75c636825"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="bac18f00-db1d-4531-87c2-b749710e1813" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1c8a0b52-c50e-4e28-8f0f-d7de9e77b699">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6f372d55-8ccd-4f72-a59c-3c2e2901d022" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2f0d1643-e740-4bf1-9160-865517017618">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

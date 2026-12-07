@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="18" entityType="PUBLIC_ADMINISTRATION" entityUuid="255f6630-b5c5-4c91-b4f9-0be8287c1d81" state="ERS_APPROVED">
+    <revision>
+        <rev>ea1013e4-185f-485f-83d1-adc07ea10f49</rev>
+        <metadataRev>8d9be5ee-fd7a-4c40-8c09-7201caa176eb</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="a6ff4b59-6e49-4106-b582-a6c244ed3003" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d6c0016b-9a7d-4bae-b898-2a635c388f48">Československo</string>
+                <string type="NM_MINOR" uuid="8523ad61-bd3b-4741-9ee9-0ea9e968b2cb">Meziministerský sbor pro věci obrany státu</string>
+            </items>
+        </part>
+        <part partUuid="a7875429-81f1-48d4-8ac0-250f182bed7f" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="ee755dc3-4168-471f-b293-23c592599cc5"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10200" type="ZP_PRIL14_SKTEMAT" uuid="40336b26-e468-40ca-800e-4aed33b71de1"/>
+                <string type="BRIEF_DESC" uuid="f4eb0b8f-a84d-40c7-9f3f-8acdc10c30c1">ústřední orgán pro koordinaci vojenských záležitostí</string>
+            </items>
+        </part>
+        <part partUuid="c28fb0b8-10bd-44d2-90e2-56931c63d1ae" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ec32f5f2-3012-4b15-a764-15e6db8c9fd5">
+                    <entityRef entityUuid="61c6cdfd-0a5f-4e71-a370-c377f78bb6e9"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e554520f-d362-4bda-8612-7057f01d4f8d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="999c300a-200f-4dfe-b33b-3d44b077dd31">
+                    <entityRef entityUuid="87da92e2-e645-4144-92ce-e3f1860585b8"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e60315d4-9022-4480-b19e-0530dbe6c2c9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a093b98e-18a1-433f-a6d2-2ed94ca18f49">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="87f8aa6c-36c4-4a6d-9ed4-9f2b8a3a6235" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="431cb682-97aa-4dae-8772-170c26280352">
+                    <entityRef entityUuid="f29a3154-5eea-4c19-a632-95f092b9d2a5"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

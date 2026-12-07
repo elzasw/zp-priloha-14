@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="553" entityType="ARMY" entityUuid="eca89dd3-20d4-4c62-84a7-85b4cef92259" state="ERS_APPROVED">
+    <revision>
+        <rev>92f6df9a-a4e6-4255-afd8-8ac8027887fe</rev>
+        <metadataRev>cf42d0be-e580-4e40-9067-6aaa1fb17534</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="4fd6fca4-a2c6-41c6-8ab4-18e797164d3a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ad9db351-12e2-4772-a89c-d55aa9854cd1">Věznice XY</string>
+            </items>
+        </part>
+        <part partUuid="a8a6e2d9-20da-4260-9e09-ef785bd366cf" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="26c74ae5-faf0-4805-a8c4-da209650da93"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_70810" type="ZP_PRIL14_SKTEMAT" uuid="24a7aba7-91b1-4086-b0f1-4a7814cccbb5"/>
+                <string type="BRIEF_DESC" uuid="18fa659f-45ae-4e93-97fe-d8fa2c983953">orgán zajišťující výkon trestu</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="8a88d7a1-fff3-498c-b429-458537d478ae">veřejnoprávní korporace, případně
+samosprávné korporace (veřejnoprávní),
+státní korporace,</string>
+            </items>
+        </part>
+        <part partUuid="96dbc403-b0b0-44d8-a0c3-e0f475c830fc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4ab6ec54-8613-4cb0-9160-ee8ec4491786">
+                    <entityRef entityUuid="72ecc710-6b44-42de-a8af-ace15a14ed2d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4ae35713-7877-4033-97e6-35ecd2fe3502" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ac3b8d9c-5590-41bf-a29c-6b612849f90c">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

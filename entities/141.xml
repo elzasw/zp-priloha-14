@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="141" entityType="ARMY" entityUuid="4917bce5-7aed-46d8-93f6-4d0213971296" state="ERS_APPROVED">
+    <revision>
+        <rev>b0bce07f-a4d6-4855-b9e6-d8fe9470872b</rev>
+        <metadataRev>868e8cb4-5ae8-4bd9-b571-011a18d865e9</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="7c37b3a0-9bf2-4256-a9b4-dc20d21fa414" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0650fd42-fc11-46cc-89ec-2d0a2c4e4246">Československo</string>
+                <string type="NM_MINOR" uuid="07c13729-bd07-463e-b828-5929fa577369">Sbor národní bezpečnosti. Stanice XY</string>
+            </items>
+        </part>
+        <part partUuid="230e72d3-01c7-4f27-94ce-785c44f40a4b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0a7006fa-f58b-4441-92e2-161495bb9b78">SNB XY</string>
+            </items>
+        </part>
+        <part partUuid="56473546-8f71-4a27-b969-7bc7e573acfe" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="3f967a06-78cd-4f41-82a8-1c3ea5db2392"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20320" type="ZP_PRIL14_SKTEMAT" uuid="70895d7e-2973-44d7-a678-651a9676bc68"/>
+                <string type="BRIEF_DESC" uuid="01cb8726-f29b-43b3-ae41-d1340b2d9a51">vojensky organizovaný bezpečnostní sbor k udržování veřejného pořádku a bezpečnosti státu</string>
+            </items>
+        </part>
+        <part partUuid="2190e59f-9aba-45fd-a5b8-037be5b6310d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="63b7cb1d-6674-4b3b-bcf7-7450d1a93c39">
+                    <entityRef entityUuid="9902982a-c76b-43a2-98dd-e7fbfaf38355"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c2c491b3-b72b-4389-bc2e-b4d6ccf6a015" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6eb37b68-3ee8-4d14-bb26-67deacacedba">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="60f92fe7-417e-4a5d-bf1d-1991bf3ef461" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ee97a901-488b-485f-8964-b9db6716ac5f">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="bf979f30-a768-42d8-905a-e4e8332f7e5d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d115d0e9-7cc3-4ca6-8e33-3d81090f28e5">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

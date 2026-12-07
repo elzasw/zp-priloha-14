@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1504" entityType="CHURCH" entityUuid="351e8de0-8aac-42fa-8fa2-e5e00a813345" state="ERS_APPROVED">
+    <revision>
+        <rev>cf163953-7331-415e-8a5e-9c6c01781ec2</rev>
+        <metadataRev>00bf103b-1e23-48f6-bb7c-c67b75efa724</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="6cc83869-b5cd-4b6c-8c38-935b8c1ee610" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="25ae6780-e7bb-424e-aed9-4a74ae5beb88">Proboštství XY</string>
+            </items>
+        </part>
+        <part partUuid="a183e920-ab2b-4c94-b05c-dddf92572c50" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="5bd7367e-f450-4891-9fa4-3e6330319cd7"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250120" type="ZP_PRIL14_SKTEMAT" uuid="f3957ffc-a3a4-47fc-a391-eb1d73913aef"/>
+                <string type="BRIEF_DESC" uuid="993613c7-85df-4c7b-8698-a854a3caaba3">úřad představitele kapituly</string>
+                <string type="ZP_PRIL14_NOTE" uuid="106e30ea-6f76-408e-802d-ed47da28926c">nezaměňovat s farními úřady, které jsou z historických důvodů označeny titulem proboštství (např. Proboštství Poděbrady)!</string>
+            </items>
+        </part>
+        <part partUuid="41d4a301-2271-4038-838f-a1659fe4947f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="17c586fe-20d9-4527-b51b-d60489e29349">
+                    <entityRef entityUuid="94aaf9dd-5cab-4a6f-85f6-3509ae8402b6"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7fc5a479-c16f-42b3-9b9a-ca9838ec6c39" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5e92414b-5103-4c8a-8696-23ed07dfba6b">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="26cdea04-6601-44ab-86ff-08f8261da048" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f2978342-e625-4537-9c29-d0689bc3b595">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="10300df6-59a3-4c9e-9a11-9f2089a2a572" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="cc5ec0ae-90fb-4558-9a88-7e20d9b8a393">
+                    <entityRef entityUuid="724ca7c4-e049-43bd-97ce-49ed422b5370"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

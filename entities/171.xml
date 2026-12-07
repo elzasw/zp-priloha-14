@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="171" entityType="PUBLIC_ADMINISTRATION" entityUuid="e604ec9a-d7a9-496f-b790-c69c6b26d676" state="ERS_APPROVED">
+    <revision>
+        <rev>1cd41a4d-b20e-453b-97aa-ccd65c665013</rev>
+        <metadataRev>bd1f5a37-4ee5-499a-abf3-4db432560515</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="562311d4-527e-447f-a70c-b9c08e2e083d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0d0ddaaf-7450-4e17-b402-e421d90dfa92">Revírní báňský úřad XY</string>
+            </items>
+        </part>
+        <part partUuid="84f6b7e3-361f-4014-a73f-05bb03aebdd9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="17ace0f7-2362-4683-b69e-5b9e65be037c">RBÚ XY</string>
+            </items>
+        </part>
+        <part partUuid="d07d4b19-586d-49a6-bf6d-21a004d00340" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="e1549656-b768-49dc-93d9-7955b7430464"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20610" type="ZP_PRIL14_SKTEMAT" uuid="dd0bf9b9-1700-4cc4-85b1-2f27347dc3fe"/>
+                <string type="BRIEF_DESC" uuid="5646c250-69cc-4f96-965b-1bb58e1bf075">orgán státní správy v oblasti hornictví</string>
+            </items>
+        </part>
+        <part partUuid="62d1763b-9458-43e6-870e-674cb0d0cc8e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b42d8816-6511-43a2-a480-638d63dc348c">
+                    <entityRef entityUuid="1a96d3de-87c2-4011-853e-91486024f93a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8f4cb4f9-ecba-4621-b1fe-a832ca3c287a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2e4b7bb7-ae20-447b-9e66-96c8989e05a5">
+                    <entityRef entityUuid="748ef1f3-01fa-4e49-b4e8-b6a58f979aac"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0cbf596a-2628-413e-864c-2861de8b00c4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="46c3ba07-7d41-4aef-a77d-8d6219b96601">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c8272e67-76c4-4cc8-aae4-044811c1a39a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4237ddc8-aa8e-46f1-91fa-87e0d20aaa4f">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

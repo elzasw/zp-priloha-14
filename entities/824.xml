@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="824" entityType="HEALTH_AND_EDU" entityUuid="292e5a1f-b381-41fa-a008-8d2c38ceef75" state="ERS_APPROVED">
+    <revision>
+        <rev>633b7f31-0639-4209-819a-e36f7ea6123b</rev>
+        <metadataRev>fd2d7bd5-b2fe-40e2-ad3f-f10fc6ae7a0e</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="b8cd2f1c-5473-4334-bf0b-bc16f4b6976d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="19580bcc-a100-4e30-9dd2-a9c47de2f15e">Léčebna XY</string>
+            </items>
+        </part>
+        <part partUuid="dd5610d3-d74a-411a-b74a-ad9534d19b3b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="9faadbbf-d4db-45d8-bd66-da9f2551fe58"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160210" type="ZP_PRIL14_SKTEMAT" uuid="35ac7614-c78f-466e-a8dd-b7b7af2fb120"/>
+                <string type="BRIEF_DESC" uuid="f74346f7-bc73-4ad7-8ba0-1bf9b92b403b">zdravotnické zařízení hospitalizační</string>
+                <string type="ZP_PRIL14_NOTE" uuid="9784c33a-df32-44ee-9d10-7bdfabb752ad">tuberkulózy a respiračních nemocí, pro dlouhodobě nemocné, dětská psychiatrická, oční ad.</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="4d3e4d73-3828-49a2-a356-717ff19aef70">léčebné ústavy (korporace), případně druhy léčebných ústavů
+zemské, krajské, okresní, místní korporace
+veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace
+případně i druhy zdravotních zařízení podle oboru a zaměření - např. oftalmologie (lékařská pracoviště)</string>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="588" entityType="HEALTH_AND_EDU" entityUuid="dcf44999-b7aa-435e-9717-704f70243aa2" state="ERS_APPROVED">
+    <revision>
+        <rev>617e6196-219b-4d91-b146-71c38ae0ef43</rev>
+        <metadataRev>b76280cf-57fc-497b-a4ab-2a79bad7f67d</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="e2e57b02-be9a-4331-a740-77a01b5301a6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="152d8bf4-7152-43d7-8cdf-c9cfd0a3d65c">Volksschule XY</string>
+            </items>
+        </part>
+        <part partUuid="dd5c6d35-b17b-4809-b9ab-5f7044331821" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a49a4905-339f-480d-8d49-ecf9870f872b">Obecná škola XY</string>
+            </items>
+        </part>
+        <part partUuid="6137cc88-ed93-48b1-8059-e5546bd5d1a3" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="a285c922-da95-4455-a726-a444e7197961"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90400" type="ZP_PRIL14_SKTEMAT" uuid="2fb28fd9-ebce-46bb-b535-8470c69bafa0"/>
+                <string type="BRIEF_DESC" uuid="0b6bf7b7-6384-4558-a3c0-0e43399b6aeb">škola základního všeobecného vzdělávání</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="2c1a2c22-f9cf-4a8e-9403-fb7254d1176d">obecné školy (korporace), případně druhy obecných škol
+veřejnoprávní školy (případně jejich druh), soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="1cfb18fb-8293-4901-bf1d-e73017473a65">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+    </parts>
+</entity>

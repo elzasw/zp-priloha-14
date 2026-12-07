@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="968" entityType="COMPANY" entityUuid="5b9d173b-75c5-4306-8958-389e9299124b" state="ERS_APPROVED">
+    <revision>
+        <rev>f200fbad-3b61-4442-829e-8899a0a4ce0c</rev>
+        <metadataRev>8dd92191-23dc-4cc3-9650-cb5748294f18</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="33c7d112-30c1-4e1d-a8fc-1f1d96a379ec" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b8d26328-d8df-4d2e-9165-d045bf752dd9">Hornická zaměstnanecká zdravotní pojišťovna</string>
+            </items>
+        </part>
+        <part partUuid="370d2fbe-52d1-4431-97e0-01f981361a42" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="4e2cb10d-d250-4154-a03c-8d512a6bc189"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_170700" type="ZP_PRIL14_SKTEMAT" uuid="3bbb65e0-a97f-42b9-9538-013725cd3772"/>
+                <string type="BRIEF_DESC" uuid="19493676-3251-46e1-a1b0-cc6e8f794cc4">orgán poskytující veřejné zdravotní pojištění</string>
+            </items>
+        </part>
+        <part partUuid="e4b19eb0-649f-4797-b051-01d41bfcbf45" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5caff13d-cdda-4340-881e-b78e6de715c6">
+                    <entityRef entityUuid="7136aa3c-3612-4977-a5a2-208d1379cd5f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b2cb9eb2-242b-415f-a3de-ed050d4e2217" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e50d2ebb-ea31-49e6-8cc9-5c4fc8216272">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

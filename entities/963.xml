@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="963" entityType="COMPANY" entityUuid="399850b3-2744-42e8-bffe-59bb0e2930ab" state="ERS_APPROVED">
+    <revision>
+        <rev>3a92b807-4bdc-42b2-b8ef-87822e61d513</rev>
+        <metadataRev>55bc3bad-0793-43e1-810a-a886c1a09cc7</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="7442ab4d-f368-4c0c-8371-548114461e17" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c1ba7a5c-48ee-4bff-b6cb-f34ea243b143">Oborová zdravotní pojišťovna</string>
+                <string type="NM_MINOR" uuid="e2d38876-14f0-42c6-b0f2-5832b9317014">Pobočka XY</string>
+            </items>
+        </part>
+        <part partUuid="482daf96-8437-47fa-9f2d-8174a5d37288" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="57c2b452-e571-4f4d-ab98-7b81068ee4a2">OZP</string>
+            </items>
+        </part>
+        <part partUuid="30c1b6ff-bd40-4c9b-b849-f47e7fdf2068" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="16c666ab-2804-4a19-a071-35cfe8eb3f2e">Oborová zdravotní pojišťovna zaměstnanců bank, pojišťoven a stavebnictví</string>
+            </items>
+        </part>
+        <part partUuid="0ab27135-3b4a-4136-97a5-6218c3cfc6ad" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="038309a2-0e6c-49cf-9b37-7d3cbc7baf4b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_170700" type="ZP_PRIL14_SKTEMAT" uuid="42c4552d-c655-4aa1-811e-f45552bc93ab"/>
+                <string type="BRIEF_DESC" uuid="a0130f86-5e33-4e0d-b1f7-a54c1782228e">orgán poskytující veřejné zdravotní pojištění</string>
+            </items>
+        </part>
+        <part partUuid="706ba94b-e96f-4356-9ba6-46605660916f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ad1775a9-9efd-4f72-94e4-0c35d177f4a8">
+                    <entityRef entityUuid="7136aa3c-3612-4977-a5a2-208d1379cd5f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b6c19a2d-0d79-4d31-b147-55b3422989ee" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8041416f-229d-4132-851f-6150b3bfa575">
+                    <entityRef entityUuid="b52b3158-ffa6-4763-bfcd-630a34b14a71"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f6fd3654-40ae-456b-94e0-25e2422838bd" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ae80ffb8-4592-456e-b84d-0b419fa67e6a">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

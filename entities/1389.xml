@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1389" entityType="CLUB" entityUuid="2d1c2492-3121-4041-a24f-4769648c1081" state="ERS_APPROVED">
+    <revision>
+        <rev>32a13320-9e44-452a-8c71-3bc2f4710876</rev>
+        <metadataRev>48fd9589-eb94-4c1b-a0ca-499fbf569c32</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="58cabb7e-b88f-4a68-9964-8f0df8c860b7" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="97904c6a-1f40-4ada-a01f-e2d4b27a20e2">Svaz československých invalidů</string>
+                <string type="NM_MINOR" uuid="3f283dfc-dca7-4326-8ffa-0f39775e17a5">Základní organizace XY</string>
+            </items>
+        </part>
+        <part partUuid="fa5e6636-c1ce-4546-89f7-3637b18157aa" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="bdb7bfbd-fbef-426a-93f0-6e1d81e79ecb">Svaz invalidů</string>
+                <string type="NM_MINOR" uuid="ebefb5a4-42bd-48fb-8e7f-948115d79096">Základní organizace XY</string>
+            </items>
+        </part>
+        <part partUuid="ea641f5a-4b84-4ccf-8438-275093977418" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="0db840e5-2702-49a8-9bb8-9638fd0e538e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_210800" type="ZP_PRIL14_SKTEMAT" uuid="1311ef29-53af-4c1f-9040-e10872818b1b"/>
+                <string type="BRIEF_DESC" uuid="8713a998-3012-4dbe-903f-640b0dbaefae">místní organizace zájmového zdravotnického sdružení</string>
+            </items>
+        </part>
+        <part partUuid="2ad3d032-bbba-4f57-b488-11db1cf709c4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="aea103b7-2a8c-4204-805a-e19b7cfa4a92">
+                    <entityRef entityUuid="83de73bd-eb29-4e13-b7b4-6b206ce6e0fe"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0ece199f-01dd-41a1-8db4-7edc457bfaf4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="94319023-b7d3-4c0d-867d-0d3c617618b0">
+                    <entityRef entityUuid="0edd2e57-0139-4042-aed3-357b86b3f4d7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f911e35e-4f5c-4936-b1c8-7e5de0129fb5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bd7d53fb-61a0-4756-9616-922e70d77beb">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c588113a-e531-4ed6-b868-917a90bf4407" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="40dcaef2-2994-4aec-a052-78d78287159b">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="694dc32d-0f7b-4fa1-93c0-d92c6daf8603" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d1d9126e-fe6d-45c2-b789-9318e2cb150c">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8bb51a2c-3da7-4907-b1fe-9fe91dc50491" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="233d1990-5db5-4344-82c3-2dfbe90e6133">
+                    <entityRef entityUuid="23e17da8-4f62-4074-a2b3-91839f286287"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

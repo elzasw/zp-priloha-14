@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1220" entityType="CLUB" entityUuid="09a126a3-ae5c-48f5-9bca-1fc1bb334186" state="ERS_APPROVED">
+    <revision>
+        <rev>44086694-232e-4a9d-be67-6b06aacb322f</rev>
+        <metadataRev>e5018ff4-a1cd-4336-9b5c-644d46a15a49</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="cd9598f9-68f0-458d-81a7-2d83593c1710" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="848f6887-ff67-4eca-972c-103e3071ba3b">Junák</string>
+                <string type="NM_MINOR" uuid="5ef0c5f2-f590-4f3c-9431-c1f84fa1cd64">Země XY</string>
+            </items>
+        </part>
+        <part partUuid="598df41f-6044-4011-9ab7-be80fb85cd60" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3ad3658f-8e3a-4ef4-9d11-b5d8d850941f">Junák - český skaut; Svaz junáků - skautů Republiky československé; Svaz junáků - skautů a skautek Republiky československé; Junák - ústředí skautské výchovy</string>
+                <string type="NM_MINOR" uuid="054963ea-9732-4f1e-a4a5-9536eeb9e7d7">Země XY</string>
+            </items>
+        </part>
+        <part partUuid="f63c194a-732d-4883-b198-8342ec5c732c" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="f4920f6f-ab91-4ee4-ab1c-bb14487bd7e1"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_200300" type="ZP_PRIL14_SKTEMAT" uuid="c8795d10-d8b3-42af-b696-0e0adbc11e87"/>
+                <string type="BRIEF_DESC" uuid="93682105-02fa-4a43-a4f3-154fa227b42a">regionální řídící orgán zájmového mládežnického sdružení</string>
+                <string type="ZP_PRIL14_CHRO" uuid="5feafa4b-78b1-4def-b69c-a49f16c74864">-1950</string>
+                <string type="ZP_PRIL14_NOTE" uuid="27880fb5-70ab-4cf8-b1cc-0434799f5c00">Junák - český skaut (1914-1919), Svaz junáků - skautů Republiky československé (1919-1934), Svaz junáků - skautů a skautek Republiky československé (1934-1939), Junák - ústředí skautské výchovy (1939-1950)</string>
+            </items>
+        </part>
+        <part partUuid="7ef53d16-ec9c-4967-9504-aad8ee225762" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a13350d7-31fb-44e1-87bb-df78e10ab09b">
+                    <entityRef entityUuid="07264a9b-2a9a-4efb-8564-2ee3e6ba63c9"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3ebfa364-4f16-4742-8dae-6ac369124d4e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="542bfc51-2f83-4c95-a5c7-8b3c4a3ea8fc">
+                    <entityRef entityUuid="6bd3da1a-629f-48a3-94ca-30f4c789451d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="22d4f613-d5b4-474a-a587-798660d34cfa" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8d83bfe2-b450-4903-a005-f6043f520986">
+                    <entityRef entityUuid="0edd2e57-0139-4042-aed3-357b86b3f4d7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="325a6fd4-a1e5-4e91-9d8f-39ced289f5de" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5e1fb5cf-e37f-4544-975b-78ebca1adbdf">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="177d8256-bd57-47f4-8c75-5e8a02a08a3c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5c22920a-7658-4850-b0cc-1adbe209afae">
+                    <entityRef entityUuid="36f3c283-8b16-45f4-980f-53b0a10d9b19"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5e405672-ca7f-4d48-950a-790029b83fc1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="290b93f0-ce7e-47bd-be1d-f21fbe55f238">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="770" entityType="COMPANY" entityUuid="597e6018-d567-4c72-b529-63cbab7083c8" state="ERS_APPROVED">
+    <revision>
+        <rev>a0600d14-e0b1-48eb-9391-01e3cf0c5712</rev>
+        <metadataRev>fe798686-8dc5-4ade-9370-5ed6c9ef74f6</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="7279791c-21c5-4ef2-8117-5ef53849c983" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b739f95a-648b-45c8-8925-84d280d2f47d">P. A. Šlechta a syn</string>
+            </items>
+        </part>
+        <part partUuid="151b6325-7abd-412f-9f49-a059bf9148fd" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="38e3963a-446e-4b1b-af05-dd2e2289911b">Petr August Šlechta a syn</string>
+            </items>
+        </part>
+        <part partUuid="298fab6c-c9a5-41e0-89ce-df1587f7001c" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="a94cb9d1-8eff-4da4-87e1-0e5171efc3a0"/>
+                <string type="BRIEF_DESC" uuid="ea1b0c47-07ca-44fa-90f2-a060d73e2d39">výrobní podnik ‹dopsat zaměření›</string>
+            </items>
+        </part>
+        <part partUuid="3c3b012a-c35f-49e9-952d-2fbe6ae6a8a8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="74f4679e-c5c2-4326-bd7c-6d88183a2d3d">
+                    <entityRef entityUuid="179b668b-32e6-4a0e-8ca4-35fd796fd75b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="16fa5886-5983-4faf-a335-c224b55389bf" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5cd7f3a1-1108-4c6d-a8f8-03fd144908ff">
+                    <entityRef entityUuid="dd986be1-bac0-47c2-937e-d54ed4d2c8cc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4be0ca39-efed-4a44-bd73-f6ff30f5c205" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="db311084-1638-4b6e-88f9-b526be1753cc">
+                    <entityRef entityUuid="8ca1f197-c07a-4134-9efc-943ffe4b2e5e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1048" entityType="GUILD" entityUuid="e06a5219-d2bf-4b2e-a65f-84c1ceed2d8f" state="ERS_APPROVED">
+    <revision>
+        <rev>5b542247-2f32-4896-81bc-6b1fd7274082</rev>
+        <metadataRev>336c278a-3d23-4f47-a407-7f93632282bb</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="ba0c4900-c3fd-45b4-9ee6-82ae648f402c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b422ab47-ff4f-49a2-8969-1f187c2c32da">Revoluční odborové hnutí</string>
+                <string type="NM_MINOR" uuid="2173b55f-d957-41bc-b57f-e06c53b77206">Závodní výbor/organizace/rada název korporace XY</string>
+            </items>
+        </part>
+        <part partUuid="9938a1fd-3881-4110-b15d-7555367a6fb4" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3219fb35-1e71-408c-89df-b32e6d187177">ZV/ZO/ZR ROH XY</string>
+            </items>
+        </part>
+        <part partUuid="59cb058a-3536-48b8-bea3-33a73e4113d9" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="e31ccc42-b7ed-438c-9a08-851392e73ced"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_180340" type="ZP_PRIL14_SKTEMAT" uuid="9a65e378-0a95-458f-8977-98a841a609d8"/>
+                <string type="BRIEF_DESC" uuid="523c46f1-16ad-4fed-99ed-0d1094f74121">místní orgán monopolní organizace zajišťující ochranu práv pracujících</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="ac1e7800-c7bb-48bb-9a05-3ad638e47d55">závodní výbory
+zaměstnanci (např. kovodělníci), případně obor činnosti svazu (např. kovovýroba)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="0c5d497f-3f8b-4359-9d10-c4917ef0e36c">obor činnosti a druh závodu závodu/podniku</string>
+            </items>
+        </part>
+        <part partUuid="721cc9c3-0112-486e-b67f-99339a84ba24" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2187d84f-2e5f-46b3-a65e-f640dba08ce4">
+                    <entityRef entityUuid="6c876642-6e2e-43df-afff-0ad064da3369"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="772724dd-e9fc-44f0-b6f7-0eaaeaaf7445" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c1b35308-1cc9-4c70-84ac-cd701a7eda3d">
+                    <entityRef entityUuid="7fb71135-6900-495c-8eb2-5462908cbb45"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="211b115c-a763-4eac-b9d7-3b6cca75ea4b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c3033d0f-8199-476d-abfb-f604604c532b">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b2841bdb-ddbb-4a67-9d92-45c0daa6d67f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7da006eb-191c-4392-ac7a-147900dedc0a">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="23b9fea4-94af-4bda-850f-481b326d93b9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4cff8667-2439-46dc-9446-76c6af5caed6">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="264" entityType="ORGANIZATION" entityUuid="906b9f1d-7392-45b7-a12b-97018d2c65c2" state="ERS_APPROVED">
+    <revision>
+        <rev>04fa9db0-7bcf-449a-be6c-79490145174d</rev>
+        <metadataRev>7b090064-5e98-4d1e-b090-ecbf6521023f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="d10d4ea2-f956-46e0-84ce-365b36f4498d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2da80202-5409-4d24-b632-2b57900d14a8">Dobrovolný svazek obcí ‹doplnit›</string>
+            </items>
+        </part>
+        <part partUuid="5bc9ff57-ce68-4801-b05d-ef74897a5178" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="cf5c8d2a-7459-40c2-afcc-b0ce699d5aeb"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_40630" type="ZP_PRIL14_SKTEMAT" uuid="e891b7ae-2f05-403f-9d29-7df4cc7ef6fa"/>
+                <string type="BRIEF_DESC" uuid="70c7b363-b504-41d6-8814-d8a4a00dbab5">regionální sdružení obcí a dalších subjektů</string>
+                <string type="ZP_PRIL14_NOTE" uuid="6248437c-e414-4349-90b5-43d7200b3a7d">v konkrétních případech může být preferovaným názvem "mikroregion ‹doplnit›" nebo jiný název dobrovolného svazku</string>
+            </items>
+        </part>
+        <part partUuid="99fb2205-c00f-46fa-a080-41be5e834321" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="efb9b3ff-3264-4a4c-805d-a795446b384b">
+                    <entityRef entityUuid="d1934d3d-be2e-4568-b078-b76f35bb8722"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="77545972-32f2-40f8-89fb-4386d3c7069b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="94bd3af2-798c-49e7-84c4-faed009ae506">
+                    <entityRef entityUuid="12c06327-4bcd-47d6-83ac-aef995aba651"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="cbf5c0b8-d76b-49f5-af61-5578c7b44bf5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="90730b16-ec27-402f-85ca-00afd8fed5be">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

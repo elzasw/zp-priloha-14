@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="127" entityType="ARMY" entityUuid="c226f87a-e11d-481d-be86-93c24590ca4f" state="ERS_APPROVED">
+    <revision>
+        <rev>5fbd83c7-8040-441d-9598-cf5a1d2297e8</rev>
+        <metadataRev>2dfb373c-af90-45da-a1f2-7d442685b2d8</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="8c865272-7fea-4eca-871a-77ca9ca8fc41" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="af77fc67-1ddc-455c-b4c9-a70df8df3c1f">Četnická pohraniční kontrolní stanice XY</string>
+            </items>
+        </part>
+        <part partUuid="55d59ccd-2e2b-41ef-a9e6-9d46b0bfb706" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="595beea3-4bb4-4ffe-8207-1a2d157bac2e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20310" type="ZP_PRIL14_SKTEMAT" uuid="7506f19e-12c2-4d57-b656-d44e09d80f4d"/>
+                <string type="BRIEF_DESC" uuid="d9a9135e-958e-4326-a9ec-159d1d62e2f8">vojensky organizovaný bezpečnostní sbor vykonávající pohraniční pasovou kontrolu po roce 1938</string>
+            </items>
+        </part>
+        <part partUuid="62782189-585a-4159-a3cf-4a7fa5e46a2f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="de796707-0733-4c29-a98c-3dc69be1810c">
+                    <entityRef entityUuid="0bea1b6e-5817-49a7-bfb7-7516d0e00015"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="78a5f0ef-2ff1-4209-b1d0-20b5057761b1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ea91c0c1-79c7-45ff-b848-c25b0b0188b4">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

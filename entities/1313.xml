@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1313" entityType="CLUB" entityUuid="d0168e42-622d-4f2b-aeb9-f5f53fcfa414" state="ERS_APPROVED">
+    <revision>
+        <rev>a8be4fd6-29c8-4b01-8d53-4ecba1a99792</rev>
+        <metadataRev>55f9e072-26ea-433b-bf71-e9491ef0dbd8</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="cb75827d-6547-4740-9b47-bdf245c3a00c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2b4ee375-fcb6-461f-b51f-ce4a0c6db47d">Klub ‹bližší specifikace› XY</string>
+            </items>
+        </part>
+        <part partUuid="e65e5e0f-16e7-4333-9c3c-f3beb8c038a1" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="40bf8c5b-a6c9-4092-bb47-5d95996fb5a7"/>
+                <string type="BRIEF_DESC" uuid="0db20503-d5d0-41e2-8a6d-ad56e9e6ae00">místní zájmové sdružení</string>
+                <string type="ZP_PRIL14_NOTE" uuid="e49311a2-f575-40fd-a2d5-5d781c88ff64">jednotný, resp. sdružený klub pracujících, fotbalový, filatelistů, důchodců, přátel NDR ad.</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="2d98600a-6df5-4932-8bc5-f89da4633e00">korporace podle územní působnosti, např. místní korporace
+v případě potřeby se uvádí obor působení, např. fotbal, filatelie (sběratelství filatelistického materiálu), péče o seniory, mezinárodní spolupráce</string>
+            </items>
+        </part>
+        <part partUuid="a078e829-a6eb-4464-9af7-e5f3241bf5bb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="98614641-69b0-4c0f-b91d-4a946d85b8f9">
+                    <entityRef entityUuid="cc3dd93f-d47d-42ad-a575-23794d5453c6"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c20b8af9-d0a2-4a1d-8b80-4e81b40210fb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="015dde63-a438-411f-8273-f7b413373320">
+                    <entityRef entityUuid="0edd2e57-0139-4042-aed3-357b86b3f4d7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ae4cf6b9-8d7c-4be5-b73d-1e2c16f822d5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c9135f66-6850-449c-940d-5b2cdc4142ca">
+                    <entityRef entityUuid="23e17da8-4f62-4074-a2b3-91839f286287"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1c906f5c-8071-450f-9623-0919791f2ef9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fed3bd5f-659f-472f-bab6-8171e93922ef">
+                    <entityRef entityUuid="24d3b270-0572-417d-82db-57422e421f85"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="54f738b6-7119-4e5b-9691-c68cf54204c9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d08ef282-cb07-4729-8657-04c8e306e8b3">
+                    <entityRef entityUuid="7102794a-bc15-4171-9c82-6ebd731b8d2f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

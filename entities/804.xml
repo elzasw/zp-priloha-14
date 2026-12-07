@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="804" entityType="COMPANY" entityUuid="f6a35f58-3a29-46d3-a99f-b833bd147553" state="ERS_APPROVED">
+    <revision>
+        <rev>3484153d-b48e-4ba2-a753-771ec4fcb191</rev>
+        <metadataRev>a96bdaa9-587e-4af9-96d4-54ea4aa4d74f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="a68d55bd-11fa-4dd3-b8b9-db96c2c926dd" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="df1d3e09-5cd5-4dd7-b3a5-8e53f3718243">Státní spořitelna</string>
+                <string type="NM_MINOR" uuid="fe333c9f-db86-4db9-a944-c948d8c17337">Okresní pobočka XY</string>
+            </items>
+        </part>
+        <part partUuid="1c05f89a-4e34-4f44-a215-ac7be7f19a56" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="a07c442c-95e8-4111-9432-1e37417e9cc6"/>
+                <string type="BRIEF_DESC" uuid="c9d66dd7-3f48-46ed-891b-0fca0598e954">regionální jednotka peněžního ústavu</string>
+                <string type="ZP_PRIL14_CHRO" uuid="fc8f1705-b18e-4438-8e3d-5d8afe1dfedc">1967-1968</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="4a5a0f70-9e36-4037-9e6e-17fb042b5edf">okresní pobočky (organizační útvary)</string>
+            </items>
+        </part>
+        <part partUuid="b309dc65-5a6f-4c8c-b864-278e1525a2d9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="577a6c2d-3f55-4c7a-943f-fd8bfb9f1db7">
+                    <entityRef entityUuid="9a38c5b2-a96f-42d1-b666-2285301ebd34"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4b1ea874-1ec7-45d3-86b8-fa6c7772d570" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="56e33e91-a46d-4db5-8aa6-42b48bfff288">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

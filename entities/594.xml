@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="594" entityType="HEALTH_AND_EDU" entityUuid="fc127068-9164-4c02-8c1a-61102a96b870" state="ERS_APPROVED">
+    <revision>
+        <rev>ae03e0f2-4654-4bd0-a48f-49b4da29c84f</rev>
+        <metadataRev>917f05fe-cb0b-42c2-b338-d7ac1dc29526</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="109ea70c-cf8c-4973-ae69-78d7ee75a245" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="20d9fe49-5e24-4f43-90ad-9ebb5f8561c1">Jednotná devítiletá škola XY</string>
+            </items>
+        </part>
+        <part partUuid="83d2acc7-37c1-42f4-be35-06a2a36de370" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0b40b9d7-1099-494e-956b-d240181484cb">JDŠ XY</string>
+            </items>
+        </part>
+        <part partUuid="ae73e602-d6b0-4361-a069-4d1a5263953b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="23d28d1c-d12e-49e1-bb70-a66c6ffb860a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90500" type="ZP_PRIL14_SKTEMAT" uuid="68c95f0a-e26c-4e70-967b-69dabb9a8724"/>
+                <string type="BRIEF_DESC" uuid="64230603-8f3b-4b03-a189-6fab5bbb9eb1">škola základního všeobecného vzdělávání</string>
+            </items>
+        </part>
+        <part partUuid="56e51e99-938a-4fd2-9163-5ba3c3274d04" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="42446344-41d3-42d2-98cf-1da5fda497f8">
+                    <entityRef entityUuid="67d46bcd-509c-4e4a-93ad-ccd63cdac14e"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="00b2a211-fdb6-499e-b71b-100c0a368ddd" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d0913e6b-2959-446e-964b-069bbc3e9ffc">
+                    <entityRef entityUuid="b8f3b684-d46a-4c0f-b2cc-ad8ef4971a07"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5bd8db4a-1603-4bdf-a1f2-b210e672fd38" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="665930d0-9991-4bdf-803e-43307bfd7079">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

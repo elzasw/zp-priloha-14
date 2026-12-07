@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="350" entityType="PUBLIC_ADMINISTRATION" entityUuid="be476f78-f98f-43d7-857c-510aa59b7116" state="ERS_APPROVED">
+    <revision>
+        <rev>acdf29b8-acf4-4e1e-8179-17b764c0f358</rev>
+        <metadataRev>c728492b-7f4e-477a-aad1-9ad3ab484c03</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="bf98fbce-4878-4995-aea8-ae6a16c9bf85" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="93fd8da5-52ca-4ab9-af68-fc4229381a26">Reichsbahndirektion XY</string>
+            </items>
+        </part>
+        <part partUuid="dc57d9f6-ca6c-4506-b975-530af6363b68" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3551d51e-9a5b-43e8-a02e-90314f8fb81a">Ředitelství Říšské dráhy XY; Ředitelství Říšských drah XY; Říšská dráha; Říšské dráhy</string>
+                <string type="NM_MINOR" uuid="17bbdb78-04cc-4512-b8a2-adc11904abbd">Ředitelství XY (vztahuje se k hlavní části VAR Říšská dráha a Říšské dráhy)</string>
+            </items>
+        </part>
+        <part partUuid="2369f383-ebd5-4e46-8984-de85f6644785" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="8b2a9273-9c4f-4ee5-91d6-4fa6d73a1272"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60100" type="ZP_PRIL14_SKTEMAT" uuid="537a4fa1-eb48-4e8f-93d7-e624999c19d2"/>
+                <string type="BRIEF_DESC" uuid="10d4ca35-d925-488b-a3cb-69aea2dda5d1">instituce zajišťující železniční dopravu</string>
+            </items>
+        </part>
+        <part partUuid="ab4a77e2-e3b8-4794-abf0-8da8c143f018" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ba7b5c51-860c-4c55-bda2-cc8a2787efd9">
+                    <entityRef entityUuid="9c50059d-24f9-49ce-a00f-c56937af9f9b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="705af6a4-7133-4cea-839a-3b3056961071" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b5eaa7c4-e83c-4af6-b5af-0465aa7a55b0">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="786aa421-2c8d-4403-ad27-73f5c699d667" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5692ae7b-c122-4ad1-813c-2d82dc3c4e6c">
+                    <entityRef entityUuid="849e75a9-bbb8-45f1-a8d5-137dacdd4538"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ca18083d-e25c-4913-96b7-4dc367c85dfb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="580de229-572f-4236-a63d-5abe1c99a624">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="de169f97-496c-46be-a547-ef96a12a0ef1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9dca67fa-5939-4aa5-9a80-6644872b7f00">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="edeedb3e-52c2-40eb-b764-8b22af8f8c54" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3f59134e-d84c-457e-8bb6-12ea74285793">
+                    <entityRef entityUuid="a3525d2b-c183-4ebb-ae7e-2ad6c0890c98"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

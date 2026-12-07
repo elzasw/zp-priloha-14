@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="865" entityType="HEALTH_AND_EDU" entityUuid="e3637853-0ec2-41df-bd2e-615697b6197c" state="ERS_APPROVED">
+    <revision>
+        <rev>68f60fb0-8ce4-4bbd-8651-f9f7e7a2b5e5</rev>
+        <metadataRev>33ccd168-0215-4f9b-a95a-676bb58d39df</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="72000b3f-6159-4f64-a014-884886499218" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0c957bbc-9a53-4ecc-b458-eb3316205720">Zdravotnická záchranná služba XY</string>
+            </items>
+        </part>
+        <part partUuid="afd46bdc-218b-4140-b4ec-b96f3c074f70" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d3ca8306-cab4-45f6-9c28-8204803b2bd6">ZZS XY</string>
+            </items>
+        </part>
+        <part partUuid="8a9dec14-3195-4807-b729-80e0fb05d5d3" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="1ccf9383-d618-4917-a43d-986110bca197"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160400" type="ZP_PRIL14_SKTEMAT" uuid="66b4c6c9-aa74-4daf-b22e-55a53e88e64a"/>
+                <string type="BRIEF_DESC" uuid="25f7bae9-c4f8-448b-9a56-35cc87fa7ae9">zdravotnické zařízení první pomoci</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="9c34cb43-c3f4-44b1-bd77-4a1d3390f220">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace
+korporativnost - např. společnosti s ručením omezeným</string>
+            </items>
+        </part>
+        <part partUuid="87f634de-e473-4343-a219-394e780549fa" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9cd113a8-37b8-4ba6-8baf-42ccc2e8ba38">
+                    <entityRef entityUuid="1741cfad-df84-44c4-8597-2c99af8bc4d1"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1539" entityType="CHURCH" entityUuid="b675eaf3-03b7-4f5f-9800-ac3e30d34aa9" state="ERS_APPROVED">
+    <revision>
+        <rev>25c8cbd6-c1c1-4b78-a0ad-6472d92c1603</rev>
+        <metadataRev>45de3375-ef76-4693-b041-bd56ef01f6ef</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="2ab3f4f4-f284-4f8c-9f98-4aae7ad26f65" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b5e5dcb9-ab18-4ee0-a86f-c59c358f74ec">Jednota českobratrská</string>
+                <string type="NM_MINOR" uuid="81ba0bcb-5025-4ecc-b129-ee3b6257c6a7">Sbor XY</string>
+            </items>
+        </part>
+        <part partUuid="140bb5cc-e98d-46d7-91a2-4018a9cd254e" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="917247c9-5039-49b8-99ed-01ed05724c90"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250500" type="ZP_PRIL14_SKTEMAT" uuid="6eb1584c-b602-4e40-87ff-f8054ebfbf35"/>
+                <string type="BRIEF_DESC" uuid="79bc1299-fcd7-4fce-b20a-e8aa3c1afcae">místní organizační jednotka církve</string>
+                <string type="ZP_PRIL14_NOTE" uuid="fae799c3-dc13-4470-9427-e9ba6f0466a0">nezaměňovat s Jednotou bratrskou či Českobratrskou církví evangelickou!</string>
+            </items>
+        </part>
+        <part partUuid="00495b25-2a17-4dfe-b6cd-036bdf4e347a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="552c2ccd-1366-4712-803b-279931a9b9f6">
+                    <entityRef entityUuid="d62a2b98-d3f4-4eb4-a134-8157f44dbbaa"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d210b4df-ecd8-4565-a88f-00deb3bd497b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2c4659b6-aea7-4704-8c40-7fa78079ee66">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d2189cac-7ca0-4030-a81f-e5e7e058b428" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="aff6938d-2748-4e06-911a-300b342787f0">
+                    <entityRef entityUuid="6d83ec05-0549-46aa-8497-3720e8c7ee19"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

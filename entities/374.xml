@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="374" entityType="PUBLIC_ADMINISTRATION" entityUuid="37df1420-b7b8-4699-b631-39bced676c0b" state="ERS_APPROVED">
+    <revision>
+        <rev>d99324f2-c6cb-47c1-bb5f-2e0c40e6444f</rev>
+        <metadataRev>10feb018-8e31-4373-90a3-9c709005711d</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="ae85622e-c9d6-4b40-84d1-1cb4d4c4ff7e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f0176f15-8175-4fec-bbf4-753c31564078">Arbeitserziehungslager XY</string>
+            </items>
+        </part>
+        <part partUuid="33923658-7767-4e53-8f43-8b0ed1b440b4" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ec5ddfa0-14ca-490c-800d-5d71202c13c5">AEL</string>
+            </items>
+        </part>
+        <part partUuid="e25a05a9-8600-4d33-a11c-740cc2ae327b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c6707821-8e01-4490-912e-89847b48aa0a">Pracovně výchovný tábor XY</string>
+            </items>
+        </part>
+        <part partUuid="6b4a6354-94c0-4588-a783-49c7b12b50bf" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="a26b8ddf-ae6e-4c82-af6a-96d70b047e65"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60300" type="ZP_PRIL14_SKTEMAT" uuid="68eae234-a9a7-404a-9caa-b49dae26df08"/>
+                <string type="BRIEF_DESC" uuid="0f4b6c95-867a-4866-872a-67aa4fb0db84">orgán výkonu trestu</string>
+                <string type="ZP_PRIL14_TS_NOTE" uuid="23a58901-ebd9-4642-9555-4732ec00e924">nutno též TS 070820</string>
+            </items>
+        </part>
+        <part partUuid="7162d453-3719-4ec2-90c7-2e3d59fe4899" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="80366447-b736-470c-890b-5c1ed8d26402">
+                    <entityRef entityUuid="c33e679b-990d-4b88-8897-8847b599a912"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5db54c32-582e-4a7d-af81-fcd146f80778" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="708ee888-c7f8-47e8-98c9-00c9e82cd159">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="fc765029-71ed-4349-898b-f313a14c993d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="49ed8df3-6a87-48a2-a12d-5cd89bf4a442">
+                    <entityRef entityUuid="a3525d2b-c183-4ebb-ae7e-2ad6c0890c98"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

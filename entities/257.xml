@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="257" entityType="GUILD" entityUuid="27a246b0-f00f-4971-9f0c-55c04af677de" state="ERS_APPROVED">
+    <revision>
+        <rev>e6ecb27d-4c0f-4327-ab25-66ab319b4c6b</rev>
+        <metadataRev>0f1929ae-c0f0-48ce-b031-cb08b8ae40eb</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="58d83d3a-0245-4365-aa0c-506fd40f43be" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="65cc4ce4-2424-46be-ba3c-fda18ca73c4b">Obchodní a živnostenská komora XY</string>
+            </items>
+        </part>
+        <part partUuid="25d7c037-7df7-4699-80a3-f5006ae88465" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d7eca7f6-b686-4655-8df7-0444b9ecb098">OŽK XY</string>
+            </items>
+        </part>
+        <part partUuid="eccea1fa-690c-4d92-8b94-a4638c55d007" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6531eb12-e162-41f0-88f7-43176a79c2ac">Handels- und Gewerbekammer</string>
+            </items>
+        </part>
+        <part partUuid="892ea4c6-a6de-4a69-81c5-b94ffa6745cb" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="b31907b9-fa41-4c48-9f65-67b6bc314c77"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_40620" type="ZP_PRIL14_SKTEMAT" uuid="f68b1600-f588-49e4-ae00-fafc9c0572b6"/>
+                <string type="BRIEF_DESC" uuid="c9e52b26-8ff2-4f1b-bb8a-30432887c689">profesní sdružení hájící zájmy obchodu, průmyslu a živností, poradní orgán ministerstva</string>
+                <string type="ZP_PRIL14_CHRO" uuid="358783e3-c478-4d5e-ab68-e3006a1ceff3">1850-1948</string>
+                <string type="ZP_PRIL14_NOTE" uuid="0c30a80c-a8a2-494b-a49e-5ee368730abf">pro komoru působící nepřetržitě</string>
+            </items>
+        </part>
+        <part partUuid="6b422ff7-f8c2-4c29-bc1a-f854a00f42dd" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c2619c79-f31d-4bb7-bb69-63929e50fb75">
+                    <entityRef entityUuid="a41a40a6-3b33-4cc3-be92-4db9337fdf41"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="21b9a97a-2090-409d-bfc4-361905d18ba1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fe7f43f6-1340-4237-81c4-c9f24b799cf1">
+                    <entityRef entityUuid="ce1a6480-2d76-4b67-b011-11588ccd9ba0"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="26abae7c-11b7-42f5-95e2-644d8a413bea" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2c871ca8-39c9-49e1-aad7-d4a501052128">
+                    <entityRef entityUuid="748ef1f3-01fa-4e49-b4e8-b6a58f979aac"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="179c5b2c-46db-4077-9400-44a507c56ba0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a2d45ac5-b297-4dd5-87df-f4afdc8ca631">
+                    <entityRef entityUuid="4e7cdef2-757c-4248-8752-c0623f79f728"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e6f0176e-474a-4e84-8649-3a3a64499bdd" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7272dd98-9370-4e97-b7df-fd68123b9f52">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

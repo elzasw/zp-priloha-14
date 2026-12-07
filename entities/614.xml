@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="614" entityType="HEALTH_AND_EDU" entityUuid="298495d9-e041-4a24-b6de-5fc8dcb47243" state="ERS_APPROVED">
+    <revision>
+        <rev>7b3ee6a4-ec02-4a93-84d0-901255dc8500</rev>
+        <metadataRev>0fa36638-a557-43ef-8016-3e89639d7037</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="4341b3fe-664b-4f1e-8390-9494f3c42bfe" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ed905c50-3de8-410c-8ade-02b8cedc133e">Reálka XY</string>
+            </items>
+        </part>
+        <part partUuid="c5a6ad67-f32a-4f6a-a168-ff2796312792" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="18c6dbfb-a560-4b16-9934-951b47b270c5">Realschule XY</string>
+            </items>
+        </part>
+        <part partUuid="216cf351-916b-40e7-86ea-45e84b148ab7" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="4b68e049-4532-460f-8eba-b076452a0381"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90700" type="ZP_PRIL14_SKTEMAT" uuid="f358db19-a008-4a57-9494-7eb8badc96c0"/>
+                <string type="BRIEF_DESC" uuid="8e3cc5f8-4dcf-4e5b-b729-3cc44305a9bd">škola středního vzdělávání</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="917efbcc-9d2f-4d30-b0f0-d4176e40b8da">obecní reálná škola</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="4c43a851-198a-4c32-beaf-2d71475f7811">veřejnoprávní školy (případně jejich druh), soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="c520730d-18cb-4afa-8c70-58cd71e5ca9d">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="cb382860-a85d-4244-822e-8463af834d00" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="80918ed2-34c9-40df-b489-7e45e16c71f4">
+                    <entityRef entityUuid="c98086f7-2667-40c9-a33d-96396bd074a5"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

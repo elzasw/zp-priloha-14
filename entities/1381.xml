@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1381" entityType="CLUB" entityUuid="a9d01d43-725e-4267-a16c-5726894e2027" state="ERS_APPROVED">
+    <revision>
+        <rev>5c82dff3-b560-48b0-89b6-6e6919eae0d7</rev>
+        <metadataRev>1cb8fb05-4291-4dd3-bdd2-08d723045103</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="d05031f8-f986-45e1-99e5-82090483bc49" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c744fcf1-b826-4e83-9771-1a80aab7dd83">Český svaz protifašistických bojovníků</string>
+                <string type="NM_MINOR" uuid="9661c63a-e708-4f80-a341-1570a20ef700">Městský výbor XY</string>
+            </items>
+        </part>
+        <part partUuid="81ec15d0-d9d4-4a39-a751-4ad256ed3946" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="459924f4-4ea6-4241-bc99-511444654250">MěstV ČSPB XY</string>
+            </items>
+        </part>
+        <part partUuid="f18d9f6a-8413-4e84-8c9d-7a531e1e2cf3" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="1d1cd846-9df8-4850-bb7c-c08cf072b892">MěV ČSPB XY</string>
+            </items>
+        </part>
+        <part partUuid="8445dec8-f1e0-4c47-87d0-3358be8c1076" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="c258522f-8fb4-4f77-8744-9397e327e4c3"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_210600" type="ZP_PRIL14_SKTEMAT" uuid="ed43d16f-bad2-4a1b-b017-cdd9fc2226a9"/>
+                <string type="BRIEF_DESC" uuid="ea9fbfc4-9638-4cd0-a679-7f388ef31e5a">městský řídící orgán sdružení vojenských veteránů, odbojářů, politických vězňů a nuceně nasazených</string>
+                <string type="ZP_PRIL14_CHRO" uuid="f49d691f-cc85-4d34-9061-832691d6e7cd">1969-1990</string>
+            </items>
+        </part>
+        <part partUuid="316a2d76-a267-4273-a035-7d300468f8dc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="156433b6-528f-4be0-8a40-c45c386aebd3">
+                    <entityRef entityUuid="e6836a38-eba1-4ef5-a21d-1dd58ec3cc2b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="132a586c-6c9a-4095-b77f-98d5f872e69b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="06279b8d-29f1-449b-867b-e1575aa13cf0">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="27f53e19-af4f-4bff-ac17-f7e59f84744f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="baf17029-4f54-446a-884e-cc385f0e0d08">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d7263ec7-0b62-494b-984d-a1d78e590b8f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="73f642f5-49b2-4caa-8793-a941214b4822">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4cc34cec-b2a9-43a6-a358-dbeecb5a2e5d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8ea7454a-7bfd-4898-b053-9497c06f60cb">
+                    <entityRef entityUuid="23e17da8-4f62-4074-a2b3-91839f286287"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

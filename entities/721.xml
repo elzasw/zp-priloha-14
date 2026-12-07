@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="721" entityType="COMPANY" entityUuid="a46a4e98-171c-48aa-a149-530e22b7035a" state="ERS_APPROVED">
+    <revision>
+        <rev>03c18515-b8b0-462a-aa58-91ca7d2eb68a</rev>
+        <metadataRev>26e20f90-f641-4b3b-b299-36d1dcfa21e1</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="16f5e2f7-b68a-4d81-9482-ea2cbec8ec74" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c57e0e64-6589-466c-a346-936af2657496">DD TRAVEL, s.r.o.</string>
+            </items>
+        </part>
+        <part partUuid="0dc46801-ebfb-4648-87bc-ccfe3998b11a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2161d3e3-b808-43e0-b798-7ab6e031f9f8">DD TRAVEL, s.r.o. "v likvidaci"</string>
+            </items>
+        </part>
+        <part partUuid="9d7e728c-2b75-47e2-a31d-f5b4b6677700" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="8a4f2ceb-ed0b-4459-8572-29eb868abc79"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_100220" type="ZP_PRIL14_SKTEMAT" uuid="3774332e-009c-493a-a791-b8eec59ff495"/>
+                <string type="BRIEF_DESC" uuid="a197f395-4f11-4c2b-9bc0-99fe2a4cdf06">obchodní a zasilatelský podnik</string>
+            </items>
+        </part>
+        <part partUuid="f77703c7-3de2-4c50-aa28-74cb7b30a678" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="39908615-bf28-474c-9f76-34878e63629e">
+                    <entityRef entityUuid="e451c718-e517-4de7-abab-f474c1e93d7b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="29272b76-af5a-41a2-ac2f-37e7d24c0c97" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="db40a84f-4fc6-4acc-90d5-86e443a74a05">
+                    <entityRef entityUuid="dd986be1-bac0-47c2-937e-d54ed4d2c8cc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="12286346-769c-4534-b262-52b2ade67d5e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="dcec5992-428e-45ba-8cfd-fd193ece9d0f">
+                    <entityRef entityUuid="f67740bf-8a8e-41c0-9dd5-5467f809f845"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c1c4b769-d42d-4d41-8380-e795e5354dd3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a8d8b812-0c2c-47c2-a5a3-54e75a6803d0">
+                    <entityRef entityUuid="fc24cedc-403e-4253-82de-6dcec9d35822"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="94856564-d599-427c-873e-398b67ad8a92" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8f84ceb9-6f25-4ad6-b9f8-f2bb05f619e2">
+                    <entityRef entityUuid="1fd0d4b8-97b1-4e96-8972-b256c26af611"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

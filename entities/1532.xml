@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1532" entityType="CHURCH" entityUuid="1409776a-7603-4000-8b9f-af4844d15863" state="ERS_APPROVED">
+    <revision>
+        <rev>df474168-c45f-47b6-b549-b17b56a9c1d2</rev>
+        <metadataRev>f7269939-bf01-42a7-9ceb-efe9a5c534e0</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="094266ad-3aba-491c-bf77-ed2fd31df4ef" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="daad318f-6a16-41b4-a60b-35d885a67b00">Židovská náboženská obec XY</string>
+            </items>
+        </part>
+        <part partUuid="dcfb17eb-b865-43d0-857c-c6b055889b0c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="020ae19a-1560-47d6-9869-48bba4136472">Israelitische Kultusgemeinde XY</string>
+            </items>
+        </part>
+        <part partUuid="68afa09e-a163-427d-b1bc-38bd53fc76fb" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="ffb955be-044b-4e89-bc1f-2bc031f276ac"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250200" type="ZP_PRIL14_SKTEMAT" uuid="34e4ff9d-7b90-4e55-ab9c-d3ca05550f39"/>
+                <string type="BRIEF_DESC" uuid="22e3cff6-ef29-482f-ab99-168865b756f4">organizační jednotka židovské náboženské komunity</string>
+            </items>
+        </part>
+        <part partUuid="c0ae8ade-91b8-455a-b7f7-b94f8395dba8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4e17721d-b0ba-4d64-a363-600323cd82fa">
+                    <entityRef entityUuid="8e29ed26-0cb7-46c7-9434-e0651d23130d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8861ebbb-f082-48ac-8c48-36d1c9de7991" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ed47957e-a110-4f72-8de8-e42491a9e2aa">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2293e487-3c55-4a09-baa6-93ef23c1e2aa" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="05a52789-1d42-419d-babd-6fcb0e2c9c4e">
+                    <entityRef entityUuid="c08e170c-0507-49fb-9243-c7e78a51ea07"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

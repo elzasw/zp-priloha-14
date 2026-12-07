@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="831" entityType="HEALTH_AND_EDU" entityUuid="dd8b147e-ecc4-4a78-b439-4524c9f63cd4" state="ERS_APPROVED">
+    <revision>
+        <rev>e5ae2511-829a-4152-9f5e-9252979f661f</rev>
+        <metadataRev>7a0d2daf-5914-4c8e-ab44-8c36ad308df2</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="2aff9f67-247e-41ba-a091-7109f81eef5c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6456c5ff-92c0-41ed-9b8a-8b1b59ebbd7a">Hospitál XY</string>
+            </items>
+        </part>
+        <part partUuid="0a55e459-5d39-4aef-9ab6-44dee5839f65" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7dc8e9a1-0c0b-47b7-a7fc-f9e5dc27d77e">Špitál XY</string>
+            </items>
+        </part>
+        <part partUuid="3f20e9ab-342a-47ea-ba7b-eb6b3a0f6d5c" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="d8835c9d-85ce-420f-8e5e-7cfb846bee14"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160210" type="ZP_PRIL14_SKTEMAT" uuid="258b013c-9a3b-4ff1-9ebf-c9d824a3efe8"/>
+                <string type="BRIEF_DESC" uuid="4a531d64-052e-4c6e-80d0-4e0b8e97e31b">zdravotnické zařízení hospitalizační</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="087c5fa4-af72-40f9-9e69-8f25a5d84b53">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="044ad1b2-6fad-49e7-bbc3-10486889dbea" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e5f6868d-d7bc-475d-acb1-dddec23e56d0">
+                    <entityRef entityUuid="8573560b-d08f-4004-98fa-7bdb44f9b6f7"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

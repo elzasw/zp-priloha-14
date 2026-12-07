@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="827" entityType="HEALTH_AND_EDU" entityUuid="2f245e7f-2c23-48e4-b2a5-d8f0aa2b9b85" state="ERS_APPROVED">
+    <revision>
+        <rev>68850e00-95dc-4aef-bf41-75bbacd86aaf</rev>
+        <metadataRev>fa4e3b8a-9802-4e4d-a9a3-e80975d5c8ef</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="26808c14-0005-47fb-a3ad-32d601536f8d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="369fdb46-5731-4823-ae71-bcb2f2d2320e">Nemocnice XY</string>
+            </items>
+        </part>
+        <part partUuid="5a4c9f36-cdcd-4aeb-bc57-e5ce658d2e95" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a8a263dd-b3df-4bdf-92d4-b587d010d621">Krankenhaus XY</string>
+            </items>
+        </part>
+        <part partUuid="65ba7754-036b-4863-b0ec-d8d41e37383a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="15a2ecf8-c027-4a9b-a832-6ef0760e4464"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160210" type="ZP_PRIL14_SKTEMAT" uuid="9a93d5b7-7cae-4a6b-8928-74ca021d64e8"/>
+                <string type="BRIEF_DESC" uuid="a70fb451-3dfe-415c-b531-460d06d5b3dc">zdravotnické zařízení hospitalizační</string>
+                <string type="ZP_PRIL14_NOTE" uuid="e34c2a18-c1ff-4f4d-bf60-2db8d2f91f8e">městská, zemská, okresní, krajská, úrazová, všeobecná, státní a veřejná, s poliklinikou, soukromá, akciová společnost, následné péče, spolková rezervní, červeného kříže, záložní, epidemiologická, vojenská, oblastní, pomocná ad.</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="7b0f841e-8825-4fca-9582-24dbf7a04720">nemocnice (korporace), případně druhy nemocnic a
+polikliniky (korporace) či zařízení následné zdravotní péče (korporace)
+zemské, krajské, okresní, místní korporace
+veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace
+korporativnost - např. akciové společnosti</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="ad6db2f7-f120-4591-9aa5-c75f4a942047">fakultní nemocnice (korporace)</string>
+            </items>
+        </part>
+    </parts>
+</entity>

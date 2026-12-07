@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="52" entityType="PUBLIC_ADMINISTRATION" entityUuid="697530c1-d287-461c-b914-c3eb7c16913d" state="ERS_APPROVED">
+    <revision>
+        <rev>3784540e-7e71-4138-ba7c-ac2059244586</rev>
+        <metadataRev>809ed0a4-0f35-4a9d-b389-c56a932ca599</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="d94de53b-b4fa-4f74-ab0c-f1f645b1580d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b677cac1-df99-4bbf-9b9f-18854edb7e23">Česko</string>
+                <string type="NM_MINOR" uuid="a7546af1-d5cb-456c-ad4a-bdc3ec9d5dde">Státní zemědělská a potravinářská inspekce. Inspektorát XY</string>
+            </items>
+        </part>
+        <part partUuid="bd8e9d8a-f1d0-4049-964c-b75a67225057" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="ca7f6086-d7e8-46ae-8e18-86ff2e57b4ef"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10300" type="ZP_PRIL14_SKTEMAT" uuid="85337832-e566-46db-9255-e78d750ba997"/>
+                <string type="BRIEF_DESC" uuid="44d3450d-f0a3-414e-917b-c1cc337cbc51">orgán státního dozoru nad bezpečností, jakostí a řádným označováním potravin</string>
+            </items>
+        </part>
+        <part partUuid="55beefa3-b744-4a1b-98c5-0e25e665b406" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0a4d521c-d0a5-4d5e-b6e5-92c2cdc15872">
+                    <entityRef entityUuid="71f6fe34-a6c3-48a5-ad1e-9334401bd38d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ee2f8837-74d5-48b1-a755-b111dbfbf56c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c8b62c1d-db20-4093-bcb5-97b61765d979">
+                    <entityRef entityUuid="04a1ffb6-769e-44e0-889c-df8770eb00f3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="93bef13e-16fc-4ff1-ac89-5fefa1338ab2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d5b9b321-b029-4171-848d-af31172221fd">
+                    <entityRef entityUuid="4605fbf4-81cc-4108-a532-38b74cf264fd"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="bcbf7577-1fe3-4a9a-b337-6ab48350ca27" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4bee26fe-485e-4711-bfd7-f3a13bc436ef">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0b961d34-ee69-4e00-b1ab-ba8b90d83fcb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f77cafde-3c0c-4086-8f15-132089c962a5">
+                    <entityRef entityUuid="748ef1f3-01fa-4e49-b4e8-b6a58f979aac"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="93b39a2d-16d9-4cc2-af46-0f21b9eee5cd" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d567c9dc-c69b-4bb6-85a3-65207786d312">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="da1c6bea-c560-4a74-9b3b-48ef15528dfe" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2bcc32ca-e826-4385-bf4d-c8abcb298e6d">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="53e558dc-3f67-46d4-b802-7bdbf415d8f5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d3b381ba-d9a2-4140-bc97-0e33089ee62e">
+                    <entityRef entityUuid="9ace7b96-ba43-4575-91f6-f9f0c91a0234"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="55d8e581-f114-4244-804a-597f4a4f47ac" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="894afa02-7fc6-493e-8c27-e144c3223db7">
+                    <entityRef entityUuid="89b1fc6f-21b6-487f-839c-fbd3c236bfbd"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

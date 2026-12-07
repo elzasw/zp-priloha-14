@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1486" entityType="HEALTH_AND_EDU" entityUuid="82875d01-2dd3-4327-b7a4-3466f8177322" state="ERS_APPROVED">
+    <revision>
+        <rev>92e81c02-187b-47fa-8e88-b4c3168a1948</rev>
+        <metadataRev>bdad4154-1dc4-4650-8c10-91af9b375cab</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="e4b37b30-7274-4eca-959e-b559e9d536ef" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="65c39908-e092-47d0-96ed-e094416a2aaf">Památník XY</string>
+            </items>
+        </part>
+        <part partUuid="df83a294-98cd-41b4-aedb-49a2bb4ea562" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="b6c185dd-a64e-47ab-9a1c-5aec0ff09299"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_240700" type="ZP_PRIL14_SKTEMAT" uuid="1a067e44-42a1-4cee-844b-01185647c806"/>
+                <string type="BRIEF_DESC" uuid="f0f25d80-3fba-43f4-996e-950237ca8c12">instituce zajišťující sběratelskou, výstavní a vědeckou činnost</string>
+                <string type="ZP_PRIL14_NOTE" uuid="35e0e422-15df-437c-8758-3c563538d177">Lidice, Terezín</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="2dfc2d55-ae87-476b-8ca5-97d99a9a10fe">pamětní síň</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="843f39bf-06f7-42ec-944d-10dd3e7ffb3d">veřejnoprávní korporace, případně jejich druhy
+příspěvkové organizace, případně jejich druhy
+obor nebo entita zaměření - např. odboj, zaniklá sídla, spisovatelé</string>
+            </items>
+        </part>
+        <part partUuid="33c99569-7182-4cd2-b5aa-c7c79cf5d458" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="632eb0b2-6ae4-4760-b978-c779f13484fe">
+                    <entityRef entityUuid="473ba429-86b7-4bab-866d-6ede71117f90"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d1098580-4bae-4046-b2f6-620343d7e290" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="02e6a667-6335-4c6c-ae91-ed280463b080">
+                    <entityRef entityUuid="b648e05a-1c84-4f46-abd1-a31883aee40f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8f2989ea-230e-46c2-8234-f0c06fb055fe" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="168c53b8-a769-4536-b36f-08044f8880c3">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1588" entityType="PUBLIC_ADMINISTRATION" entityUuid="74a497d8-2c99-41a1-afc4-a25ef339e686" state="ERS_APPROVED">
+    <revision>
+        <rev>2f573126-66ef-4c87-992e-0074faf8752d</rev>
+        <metadataRev>b9014eef-d229-42fd-93d9-ccfae348bb8b</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="9c316699-4aae-4273-b968-1664d2075687" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ba678abb-8348-4f50-8368-e53263287173">Slezský zemský archiv v Opavě</string>
+            </items>
+        </part>
+        <part partUuid="eabea24d-5f61-4b4e-ba2a-3a83927c414d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0d643573-e6c6-44a2-a07f-b56f92e7d0f3">Schlesisches Landesarchiv in Troppau</string>
+            </items>
+        </part>
+        <part partUuid="3a7bb88c-da04-4f4d-87d3-6da1743a6263" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d7096bac-f378-46bf-bdc4-b071d2d37d83">Zemský archiv v Opavě</string>
+            </items>
+        </part>
+        <part partUuid="39123c09-bba9-42da-94a3-453eed3c1279" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9036d52b-23b1-4ac8-8812-b6391797b154">Landesarchiv in Troppau</string>
+            </items>
+        </part>
+        <part partUuid="c8ffe33e-8d50-4ff4-bf73-2cea0c4f03fd" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="a98ba83b-ec05-4cfb-b85d-359e550d4b6e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_280300" type="ZP_PRIL14_SKTEMAT" uuid="48786719-532b-4c71-a5c2-905fd9461761"/>
+                <string type="BRIEF_DESC" uuid="2c6e50c5-65f8-4e2b-86a4-567a8bb02382">zemský archiv s regionální působností</string>
+                <string type="ZP_PRIL14_CHRO" uuid="55a6d6a5-a493-43e2-a02a-1feb66a71da8">1901-1938</string>
+            </items>
+        </part>
+        <part partUuid="6eb62199-bf24-4afa-9140-68988d7670a1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f4b02ff8-a8eb-4973-85a3-1b7b5c9945bc">
+                    <entityRef entityUuid="6b0d5047-ad2c-46d4-8d47-b37a36332397"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="26967761-eace-48b3-a2b8-5ef7d9e9596c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="55a07ce7-2b80-4b17-86a9-b156ea19dacc">
+                    <entityRef entityUuid="36f3c283-8b16-45f4-980f-53b0a10d9b19"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b11203de-bd3c-4364-bdf6-188f85ad047d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="000ed19d-a10f-47ed-ba38-6f32b5e063b8">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0835b0a1-22da-41ab-9b33-712d223e1ba7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="09e4bc07-7b94-45b1-ab67-37edf0f879bc">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f4fb2a43-7c37-4339-9894-067f24652bed" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="921655d9-b145-491c-a049-aa247dddba67">
+                    <entityRef entityUuid="e8769cae-c19b-4b30-a367-df80c6bc6ba5"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

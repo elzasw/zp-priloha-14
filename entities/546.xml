@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="546" entityType="COMPANY" entityUuid="39a9135d-8e3a-4f2a-b105-8cded7f883c1" state="ERS_APPROVED">
+    <revision>
+        <rev>4dedf0f9-b3ee-4585-a4a9-f1ba6072311c</rev>
+        <metadataRev>2ec9fd58-b031-4cfe-939f-708a9c0b1c14</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="5d00613a-4cbd-4c16-8a36-8b9a487d45be" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="250fa2ed-32fd-4fc8-be45-2c0cbd950328">Advokátní kancelář AB XY</string>
+            </items>
+        </part>
+        <part partUuid="9f559869-6155-4562-9a47-b979ed8abf62" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="402c2234-9a2e-443f-b2f2-7c4c56720341">AK AB XY</string>
+            </items>
+        </part>
+        <part partUuid="0de003ed-4f6c-4690-8b7b-4a4e184dd64b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="28e5aac5-197c-4fbe-9593-f91037aae2a8"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_70610" type="ZP_PRIL14_SKTEMAT" uuid="904dfaf1-04fa-42c9-975a-f60a7c5048b5"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_70630" type="ZP_PRIL14_SKTEMAT" uuid="22773c1f-7132-4bd3-a362-9e3a88297a56"/>
+                <string type="BRIEF_DESC" uuid="c82c6d77-6243-4f15-9b46-27756a90ab64">poskytovatel právních služeb</string>
+                <string type="ZP_PRIL14_NOTE" uuid="8b8a96af-3ec2-4ce3-849e-fe033b132131">určeno pro kancelář s právní subjektivitou</string>
+            </items>
+        </part>
+        <part partUuid="bbe97ccc-0d05-44e6-bad2-253868848b8e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fa0cae2b-dd09-440a-baca-f563d39370e8">
+                    <entityRef entityUuid="c6df6a57-e9c5-4e05-9014-250daa8990cc"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

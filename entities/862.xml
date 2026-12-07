@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="862" entityType="HEALTH_AND_EDU" entityUuid="9fdaf953-e377-4591-b737-a0e00bbb1ab4" state="ERS_APPROVED">
+    <revision>
+        <rev>6833ee26-94d5-4117-9a48-631e78792f55</rev>
+        <metadataRev>3706b87d-5eeb-4207-908c-40dcac382fe2</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="ae0f2133-1a8a-484a-9dcc-ec2d683c73cf" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4a582abf-fc93-4ed8-bbe7-5fae8e79f1dd">Zdravotnická prodejna XY</string>
+            </items>
+        </part>
+        <part partUuid="c0498439-d4b3-4709-816c-50d24a0b237b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="51e01e67-9733-45b7-ad65-016e0c8657ce"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160300" type="ZP_PRIL14_SKTEMAT" uuid="1e4b1980-b2ca-4443-9ef1-08e523e733f7"/>
+                <string type="BRIEF_DESC" uuid="cfd45b19-8dd5-4f1f-9cf1-3e542dd82ff7">prodej léčiv a zdravotnického materiálu</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="c5e77784-b55b-4668-8a02-a0e954bb9f97">prodejny (korporace)
+veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace
+korporativnost - např. společnosti s ručením omezeným</string>
+            </items>
+        </part>
+        <part partUuid="f825c20e-574d-48f5-8a86-353f9490e038" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5cda6313-f14e-4c34-8e53-7bfa78140220">
+                    <entityRef entityUuid="2bee137c-8f30-4f6e-83d9-67825666aa09"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

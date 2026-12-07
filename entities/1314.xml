@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1314" entityType="CLUB" entityUuid="a1746978-fd2e-41a6-ac81-c3381eac5355" state="ERS_APPROVED">
+    <revision>
+        <rev>6cd8fef3-84f5-4c56-a954-8834f8fa63b0</rev>
+        <metadataRev>562d4b57-9816-4900-b639-b27270d64f71</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="0e8a799a-487c-4f68-8bf1-1d06cc006bdd" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="55b8f1d8-3b10-4921-ae00-848ba947cfa6">Československý svaz mládeže</string>
+                <string type="NM_MINOR" uuid="a9ff92ed-2e83-4317-b4b2-39c3eb81e6df">Krajský výbor XY</string>
+            </items>
+        </part>
+        <part partUuid="a59a8acb-2a65-4fc1-aedb-f8a2e640cf31" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b409a6b1-2291-4514-8ee2-a9b6eaf27684">KV ČSM XY</string>
+            </items>
+        </part>
+        <part partUuid="0417d439-1aa1-4cc1-81a7-62bfa1040e05" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="dd8b325d-10fb-4fba-a4a9-092fcf8b3975"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_210100" type="ZP_PRIL14_SKTEMAT" uuid="5ea75749-d4ba-4a87-81cd-c4888cf22f07"/>
+                <string type="BRIEF_DESC" uuid="ac056558-3b8e-4146-a8fe-db12a0f71337">regionální řídící orgán zájmového mládežnického sdružení</string>
+                <string type="ZP_PRIL14_CHRO" uuid="4b678547-7dce-44f6-9d54-a541e9c84f56">-1968</string>
+            </items>
+        </part>
+        <part partUuid="49c81e81-bc0c-45a2-b25a-438acc20be5d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7f572305-af04-4437-898d-64c82ae3e440">
+                    <entityRef entityUuid="07264a9b-2a9a-4efb-8564-2ee3e6ba63c9"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="bfe80a6d-e872-4e3e-8736-48d0e191c88e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="aefb3009-8a1c-4cb1-8d63-7e09431ab52c">
+                    <entityRef entityUuid="0edd2e57-0139-4042-aed3-357b86b3f4d7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f9078e66-cf20-427f-bfc6-5a41452a686c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="65910818-1417-4470-aaee-bf61833ae290">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b3eb06d1-ac14-4c91-b833-ed9d3147aad3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bd05dda6-d2b7-475c-b795-eddaeafe5a36">
+                    <entityRef entityUuid="cdcf07e8-97fd-4840-9e05-9f80962823e3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="01611629-9e0c-49df-a050-533b4f1e0d3e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="126cc2ff-f9dd-4b01-b5ed-f2d1c223fe47">
+                    <entityRef entityUuid="62018d77-1238-48ee-b32e-66662ba6e4ab"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ad3e45ff-8b62-419b-a3cd-bc0676a7d02c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a14b97d4-23bd-4a07-a70e-2f98dd209933">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7e283ee8-75e3-4544-a4d6-47fe8c7f89c2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ebcf1f92-c7e3-4662-9e68-1d0209bf8071">
+                    <entityRef entityUuid="23e17da8-4f62-4074-a2b3-91839f286287"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

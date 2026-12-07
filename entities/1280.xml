@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1280" entityType="CLUB" entityUuid="b68ae0cc-b686-4d38-9c9e-81332dd2fb8a" state="ERS_APPROVED">
+    <revision>
+        <rev>6982bb78-2cac-4ff8-b032-a05767616641</rev>
+        <metadataRev>f982e9f8-1556-47c9-aca9-686498bde24d</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="91259a5d-203f-4a50-93da-e109089e3648" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="39fe9913-72f5-42a7-ab94-f9c49f8c10b1">Národní garda XY</string>
+            </items>
+        </part>
+        <part partUuid="3eb62113-03e1-4099-b59a-db27223eacfd" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="640cd667-fcc8-40e2-887e-e617cafe78f6"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_200800" type="ZP_PRIL14_SKTEMAT" uuid="d8b48918-c8a5-425e-bcda-9e7f04758395"/>
+                <string type="BRIEF_DESC" uuid="459bd104-7695-4de0-963e-3d88d0e8d573">místní organizace domobrany</string>
+                <string type="ZP_PRIL14_CHRO" uuid="ad22d422-8dc6-4317-b7d0-b9b1f73b7795">1935-1939</string>
+                <string type="ZP_PRIL14_NOTE" uuid="2ccd75b4-8ed2-41ca-93d9-14c2577a15d1">národní střelecká garda</string>
+            </items>
+        </part>
+        <part partUuid="7a2fd6fc-9c96-4c43-a9c5-e5ef87edff03" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bd62688b-b958-4531-84c0-e7d2eafffe72">
+                    <entityRef entityUuid="9a218b41-b83b-4135-a46d-0a8201a7be4a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a8fb26b0-299c-4ba9-a775-b2b227a53dbe" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a1d31763-7427-4ab8-af15-8d9efe744466">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

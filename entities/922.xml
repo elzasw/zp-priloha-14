@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="922" entityType="PUBLIC_ADMINISTRATION" entityUuid="79b01666-bf3a-42e5-92fd-7ec4be0a3b72" state="ERS_APPROVED">
+    <revision>
+        <rev>106b2831-3c6f-4045-99e4-f9f75cda5f40</rev>
+        <metadataRev>959ba05a-d57c-43a5-b290-e5dffdd1604f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="1302cc11-bdb8-433c-b1f2-b7c934e3020e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a81e4fd5-9e78-4661-9208-e2b417509bf4">Zemský pojišťovací fond Praha</string>
+            </items>
+        </part>
+        <part partUuid="afccd50d-132e-441b-b3e8-364545740ec4" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="2df8ac78-cf2a-435a-bfd0-b9ac23a38c7b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_170100" type="ZP_PRIL14_SKTEMAT" uuid="378ed064-f6e1-4e57-be32-b72375edd646"/>
+                <string type="BRIEF_DESC" uuid="3dc7e745-989b-44c0-9632-3e5ba0f7a8ea">zemská instituce poskytující starobní pojištění nemajetných, živnostenský fond</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="db98f471-b25c-4a56-ab5b-1ee59c423d0e">veřejnoprávní korporace (případně jejich druhy)</string>
+            </items>
+        </part>
+        <part partUuid="7cf0173e-9bca-49c1-8241-3ac2687f660b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c1932a22-ae18-4588-8198-e488e47edb8e">
+                    <entityRef entityUuid="1a847266-c93a-46ff-ad81-19c82c88223a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="eb9ee189-df3e-49b6-947a-c4071f635c46" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="13f21ff7-13e1-4470-8eea-e1c92f466341">
+                    <entityRef entityUuid="36f3c283-8b16-45f4-980f-53b0a10d9b19"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="258b527c-583f-4fa7-88a9-d8db69b5d788" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9292762b-100b-40cc-aead-25eca2b7e98a">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

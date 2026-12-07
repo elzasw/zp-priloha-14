@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="853" entityType="HEALTH_AND_EDU" entityUuid="240bbb93-6c94-4fa3-a75c-baac79210c30" state="ERS_APPROVED">
+    <revision>
+        <rev>e47038fe-45c3-4495-976f-07fd20982691</rev>
+        <metadataRev>b44aecb8-eabf-4124-a9ff-6a09d69d3adc</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="cafd3eec-460b-4c72-9cd9-7e7b1b32f05a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a2cd5130-a849-4021-a471-f8ef36b234eb">Diagnostické centrum XY</string>
+            </items>
+        </part>
+        <part partUuid="a0b735ad-d9e4-4600-a3dd-d462c70ce661" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="a21175f3-9f29-427f-ba81-f239805aec66"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160250" type="ZP_PRIL14_SKTEMAT" uuid="811f2773-7568-4cdc-8e10-8dbceb32766d"/>
+                <string type="BRIEF_DESC" uuid="6344a8c6-ffbf-4d92-80ef-428aa46d17b5">zdravotnické zařízení pro specializovanou diagnostiku</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="57f06284-02d8-4612-8da0-190c7020929e">diagnostika (lékařská pracoviště), případně druh diagnostického pracoviště
+veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace
+korporativnost - např. společnosti s ručením omezeným
+případně i druhy zdravotních zařízení podle oboru a zaměření - např. pneumologie (lékařská pracoviště)</string>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="201" entityType="PUBLIC_ADMINISTRATION" entityUuid="717775cb-8561-40c6-a970-7080bd9550b9" state="ERS_APPROVED">
+    <revision>
+        <rev>6e5f4186-1970-43ff-9395-18de78c79cbf</rev>
+        <metadataRev>1767a114-1c20-480e-bfee-e376636fa60f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="4027dbec-8d8a-46cb-85cc-04f230e7b67a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="52742626-31be-4841-81a1-d09cb59f074e">České království</string>
+                <string type="NM_MINOR" uuid="277cf95f-1bf8-4249-a35c-96dbd487df91">Vrchní komise pro regulaci berně</string>
+            </items>
+        </part>
+        <part partUuid="750fe28e-4370-427f-afc8-dfb6e13066f9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b612418c-7e07-41e9-af1c-650eb66caa3c">Vrchní komise pro úpravu berně</string>
+            </items>
+        </part>
+        <part partUuid="4c360020-533c-4c19-8ac5-69f9d13fdd43" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9ba82059-0f62-4a21-98ae-feef47391009">Steuerregulierungs-Oberkommission</string>
+            </items>
+        </part>
+        <part partUuid="1b159b09-87b7-417b-aef0-b054db0e8494" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="3703be12-8226-4a35-8669-9a9a77794b5f"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_30300" type="ZP_PRIL14_SKTEMAT" uuid="49deb53a-2cbd-4bd1-9da8-47c323e777e5"/>
+                <string type="BRIEF_DESC" uuid="038a8577-c57d-4e34-bd88-0b8cb21b150d">orgán pro správu katastru pozemkové daně</string>
+                <string type="ZP_PRIL14_NOTE" uuid="af52e36a-c0f2-4e9a-9bed-0b88b271c3f8">josefský katastr</string>
+            </items>
+        </part>
+        <part partUuid="f634fd0a-781b-4340-9a0e-e17c4cc439d5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1e1f8e1a-664e-4163-892b-280dd055cadd">
+                    <entityRef entityUuid="ba07967d-3f17-4432-8974-14b71d55c6c9"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="07e7ec1a-0231-4a9e-9cdb-5f690f9b3b51" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="15b7035d-d7cf-46c0-b609-5deb456a995e">
+                    <entityRef entityUuid="87da92e2-e645-4144-92ce-e3f1860585b8"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6bcf3b5e-ea15-4c09-b3a6-1dc0ea439a4f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7f5c03fe-5a4c-4b7e-b71c-000335e3c119">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="76cd4717-1336-4dfc-80bd-37efb2a0e427" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="713f3f65-3a87-4404-b2b4-0dac555ee3b5">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

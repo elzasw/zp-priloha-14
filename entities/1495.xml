@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1495" entityType="HEALTH_AND_EDU" entityUuid="44c1fc50-22c4-4ec2-be6e-0c45d9fae0e5" state="ERS_APPROVED">
+    <revision>
+        <rev>bdee3c6a-fb45-463d-b5e2-3a593201053a</rev>
+        <metadataRev>2727faa0-7bf5-4165-be6b-3738858b517b</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="46b7f238-2198-43a8-a8fb-12e4e375bb71" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="5982db6d-604d-4708-848c-12da090f49e6">Hvězdárna XY</string>
+            </items>
+        </part>
+        <part partUuid="869a99ac-382b-4c8f-8e56-b55a53ede752" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="46399f69-2738-49eb-969a-4ab97499bf69"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_241100" type="ZP_PRIL14_SKTEMAT" uuid="36bf016a-ac75-41ac-b867-44dc6764bf39"/>
+                <string type="BRIEF_DESC" uuid="46534c43-0300-4db2-bb34-ce28c11a1389">instituce provozující osvětovou a vědeckou činnost</string>
+                <string type="ZP_PRIL14_NOTE" uuid="b37a397d-ae06-4e2b-8348-c84533d6e2f6">státní, lidová, hvězdárna a planetárium</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="98d8c784-0e86-4c6f-a9ec-d6e866f833da">veřejnoprávní korporace, případně jejich druhy
+příspěvkové organizace, případně jejich druhy</string>
+            </items>
+        </part>
+        <part partUuid="d4c250e5-8ffa-49f6-91dd-38a93bb5dae7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0c55a19f-f83f-4ead-83d9-04bbe09baaf0">
+                    <entityRef entityUuid="704ba38c-bab6-419b-8e7e-960b5ef18bd9"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0ca7652a-bed6-455d-960c-ec900adb4b9c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="50b20c52-ffd4-4834-967d-882b7f12fb2d">
+                    <entityRef entityUuid="8795de88-8c2a-4b3c-ba26-130801029b43"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b956c988-b405-416d-9927-248c17d21a48" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ac019eb9-3b1c-4682-a145-7d42d2bb2eed">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

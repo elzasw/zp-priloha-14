@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="87" entityType="PUBLIC_ADMINISTRATION" entityUuid="ac65edf1-43fe-4edc-8a64-7b0aec349a20" state="ERS_APPROVED">
+    <revision>
+        <rev>2843f15d-20e1-4561-ba8c-647f9135e2f8</rev>
+        <metadataRev>c69a64ec-58ba-413c-b097-7eb906e4b033</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="3573184b-677b-4e0c-8e3a-3acbc01da9b0" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="83faad38-e5c5-4300-b71f-8d47815a7c9e">Pozemkový fond České republiky</string>
+                <string type="NM_MINOR" uuid="d3d88bce-bf9a-460a-a11d-49df4e4babef">Odloučené pracoviště XY</string>
+            </items>
+        </part>
+        <part partUuid="fbf1de1e-f49f-4fe1-a631-1b22bfc3fd3d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="37949322-16c9-4761-a570-a691b560e5cb">PF ČR XY; Pozemkový fond České republiky</string>
+                <string type="NM_MINOR" uuid="28b669e5-a07c-482a-8a5b-aeb54ee622b7">Územní pracoviště XY</string>
+            </items>
+        </part>
+        <part partUuid="5e18486a-c228-4552-b86e-5309b75f075d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="2c22ac06-3a41-4c91-8f7e-ee71dc7e12b2"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10350" type="ZP_PRIL14_SKTEMAT" uuid="0347ca86-0119-44d0-bc42-956b88876da2"/>
+                <string type="BRIEF_DESC" uuid="c578a450-605e-418b-9085-3d187e029e7c">regionální orgán pro správu zemědělského majetku a jeho převod na soukromé a právnické osoby a vydávání restituentům</string>
+                <string type="ZP_PRIL14_CHRO" uuid="ce5d5739-ad08-4fa8-8d7c-9bb468a59672">1991-2012</string>
+            </items>
+        </part>
+        <part partUuid="cb7c31d6-d420-4574-8f41-dcff95e166d9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="68137d69-398e-4dac-8184-2de3d4348acf">
+                    <entityRef entityUuid="299c067a-8b37-4fe9-99b5-088841a6a111"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c1ae1ff7-e0d8-45d0-99e2-e29e8c58f033" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fb34bf75-5aea-493f-bcbc-41513af14e0d">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7615d66c-df46-47ae-881a-8adf9487aed1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="81ab3c57-5e38-423e-be12-d2500cb7bd27">
+                    <entityRef entityUuid="6b872951-4050-4dc5-b9df-565dc3a3ee87"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="31875f84-49d1-4fa5-824f-78fc890e5d03" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1eb97226-e2f5-493c-97bd-e6561c8f4889">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b4252bcb-544d-4382-80c5-2679cb7f0a42" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="05fdb99a-9771-4f04-a537-f37d88d2d9aa">
+                    <entityRef entityUuid="9efa1281-3ef7-4d34-b7dd-bd8ab312f52b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e5697b87-4927-4348-9319-1915625aba97" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="190b331b-479d-49ca-ae11-7f8a5fbbc2bd">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

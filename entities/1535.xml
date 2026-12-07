@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1535" entityType="CHURCH" entityUuid="7882ea21-9906-4c09-a29a-f9f34a24a874" state="ERS_APPROVED">
+    <revision>
+        <rev>7d4227d3-9e57-478c-b5e1-c24425be5cba</rev>
+        <metadataRev>5683e211-21c7-44d5-9785-8d97acc41ee1</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="d4c8e06c-df33-4552-b4cd-6716440bbf65" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="cfb498d9-38ef-4fd8-a6e8-0f77b28466b5">Církev adventistů sedmého dne</string>
+                <string type="NM_MINOR" uuid="c8a97eb2-8321-4f08-a64c-618f8a885f78">Sbor XY</string>
+            </items>
+        </part>
+        <part partUuid="6a9c6a95-a5b0-41bc-811b-1467f82a3e57" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="bf144d5f-6c4c-4266-8887-1287e1141f94">adventisté; CASD</string>
+                <string type="NM_MINOR" uuid="66fd3778-16ed-40c5-9a14-3147c8ba983a">Sbor XY</string>
+            </items>
+        </part>
+        <part partUuid="5164c282-7313-459c-9db0-f5a6cef96bea" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="cb886ad3-dd60-42f7-802c-fbb9b3f85143"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250400" type="ZP_PRIL14_SKTEMAT" uuid="4d096dfb-7bde-4bef-a2dd-14f0efb0e516"/>
+                <string type="BRIEF_DESC" uuid="d36bd540-51b0-4051-9aac-10e7f0911851">místní organizační jednotka církve</string>
+            </items>
+        </part>
+        <part partUuid="391a6aeb-18ea-4716-ac41-4b7309d34b14" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5034e6eb-40d4-492b-83f7-97078eb1f60d">
+                    <entityRef entityUuid="d62a2b98-d3f4-4eb4-a134-8157f44dbbaa"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="722efab4-6fd2-4e1d-96a1-45c99b195ef8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="542002de-d354-41bd-aaf2-0825401974c9">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f6c49937-4411-49f1-a85d-5840b03c0135" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1b9d2e7a-6ea0-46a7-b7a7-d93d1aaedcf3">
+                    <entityRef entityUuid="e815735b-ddbd-42a4-a6fa-79ec865d0d5d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="edef0804-8608-4236-b5ef-435cb0e46a7f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="83e41a7b-85d9-4fb1-ad1a-39ce37a0dc8d">
+                    <entityRef entityUuid="fbaaad15-cb33-4541-9305-5865a79ecdf0"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="909" entityType="HEALTH_AND_EDU" entityUuid="795cc731-c911-4a87-a7f3-c5f2a843e5df" state="ERS_APPROVED">
+    <revision>
+        <rev>c838f476-3fd0-4f68-932a-6f31741a3892</rev>
+        <metadataRev>7b66d6eb-f405-4a25-8c4e-8feb4d7535cc</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="98b3a104-b217-44be-a6dd-570b3d3f1ba4" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="93e9a57b-91f3-429f-82ae-cbcdcbac3307">Česká zemská komise pro péči o mládež</string>
+                <string type="NM_MINOR" uuid="9c90eb56-9744-4c6b-b936-73b4b483d999">‹specifikace organizační jednotky›</string>
+            </items>
+        </part>
+        <part partUuid="536a15f5-b4f8-4dcc-82a9-b02a79040fe0" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="d756aa4a-19da-451f-bdbc-59ba17b7b054"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160700" type="ZP_PRIL14_SKTEMAT" uuid="a928e9ec-b2a8-4936-8160-1b6cdeb99e42"/>
+                <string type="BRIEF_DESC" uuid="27c8836f-31a6-4f4c-b7b6-d61a96b9d3ec">korporace pro sociální a právní péči o děti</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="d9fb6a6c-5c64-4a85-a46e-6c6a950ba221">druh organizačního útvaru
+veřejnoprávní korporace (případně jejich druhy)</string>
+            </items>
+        </part>
+        <part partUuid="9f2cd46b-1ba7-4546-af68-40e779239426" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6ced586a-33cc-4df0-8cd5-b3bb91cd0522">
+                    <entityRef entityUuid="b65956d6-d241-417e-b01c-6549a879a95e"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a4860ed8-897f-4049-bf68-ce5dab419bf7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ad4dcc53-0b4b-4836-93c0-691b4edf69c4">
+                    <entityRef entityUuid="39845c86-9e40-4f09-b678-7f11447e6355"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3cdf768b-ce60-4673-bd6e-6538c172b0e3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5222c023-b177-4d72-bbff-52667a1deb14">
+                    <entityRef entityUuid="36f3c283-8b16-45f4-980f-53b0a10d9b19"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="27" entityType="PUBLIC_ADMINISTRATION" entityUuid="6adbd786-89a5-4092-8752-571fd15e7eb9" state="ERS_APPROVED">
+    <revision>
+        <rev>e9f410b8-f0d4-48e9-8258-a32f5c73f9a5</rev>
+        <metadataRev>d6013296-b621-42e0-81c2-45fcb039b373</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="603145f1-2749-4418-abe2-18c929128698" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3d843b34-d555-45d4-a932-e28e6b04d157">Obvodní zkušebna měr a vah pro AB kraj XY</string>
+            </items>
+        </part>
+        <part partUuid="89fb3842-3731-4fd7-85ba-d6a40e139d02" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="27186981-1a9c-46f7-a14a-e65212b24805"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10200" type="ZP_PRIL14_SKTEMAT" uuid="3865261e-332e-4660-b8cc-c7189b4f5aae"/>
+                <string type="BRIEF_DESC" uuid="05b41735-0603-46cc-8dcf-f193960dbf40">orgán zajišťující jednotnost a správnost měr, vah a měřicích zařízení a jejich správné používání</string>
+            </items>
+        </part>
+        <part partUuid="7f6c186c-2f92-44f8-bfdf-8cf1a32fe2cd" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f61b3c80-e9b1-4b40-8c4f-469d0828cc74">
+                    <entityRef entityUuid="e55027d7-0d97-4d99-bc6f-4d5e77034168"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="898af2de-c114-4ad0-8b72-9ab55cb631b5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="02f079ef-e352-4374-9571-02c2e610a1f0">
+                    <entityRef entityUuid="cdcf07e8-97fd-4840-9e05-9f80962823e3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="316303d1-9c99-4b0e-99f3-d44b03317d15" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3540ed15-41f0-4b8b-a332-dd977c3e7d4f">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="726baaa0-dafd-45dc-9973-f72daac045bc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="87423ee3-5ada-487e-a7db-94f7eb110a96">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

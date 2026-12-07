@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="891" entityType="HEALTH_AND_EDU" entityUuid="963c53d7-d032-451a-9d44-968990b26c26" state="ERS_APPROVED">
+    <revision>
+        <rev>dc443da2-8b91-44f9-a05d-0ec1e32310a0</rev>
+        <metadataRev>668e440c-6d32-4f40-b454-e931899f43a0</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="a8eb24a1-d3ad-469c-9168-e226d3dfe47b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="15380fe9-547f-4bcb-94aa-aaa24e63c033">Ochrana matek a dětí XY</string>
+            </items>
+        </part>
+        <part partUuid="f6cb8025-e312-4b75-8c0a-0aec2ed0cefc" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="690292e4-e55b-4c2b-b740-41e9f79e75aa"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160500" type="ZP_PRIL14_SKTEMAT" uuid="0646c9ec-d5ae-4b8f-89cb-0b332e82a21a"/>
+                <string type="BRIEF_DESC" uuid="d774bf4e-d1aa-4373-9be9-f7077bb8625a">zařízení pro sociální a právní péči o děti</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="a9fe61b2-23f3-4ab5-ba7f-4493282f562b">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="c42ffab5-f578-4c91-a10a-5d1b8d4ea630" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bf049a9b-9d34-481e-943b-ffe1564e52f0">
+                    <entityRef entityUuid="b65956d6-d241-417e-b01c-6549a879a95e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

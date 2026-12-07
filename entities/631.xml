@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="631" entityType="HEALTH_AND_EDU" entityUuid="5f01138d-9617-419a-9c85-602262328ed0" state="ERS_APPROVED">
+    <revision>
+        <rev>3f6a370f-5ecd-4cb6-a6cb-dd517de26f16</rev>
+        <metadataRev>bebe08ee-edef-4808-9409-ef313de09d10</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="ece6731d-c672-49f2-ac81-b060d519ec88" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="569d7612-ae4b-4167-b874-d72cb888b607">Střední odborné učiliště zemědělské XY</string>
+            </items>
+        </part>
+        <part partUuid="b5aca5cf-8215-486c-97b7-a57ce344e3af" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0085fe73-0b25-4c42-980d-0f7883d3cedd">SOU XY</string>
+            </items>
+        </part>
+        <part partUuid="8b0facc7-64f0-4bed-9fed-670d0ce85c35" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="b44ba051-41e5-4dc1-acfb-c381da05f3ce"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90830" type="ZP_PRIL14_SKTEMAT" uuid="e419ce1b-6c7e-48f0-91b5-602b18a70b02"/>
+                <string type="BRIEF_DESC" uuid="e9f06a8c-df0d-493a-94f9-57c307d833d8">učiliště středního a odborného vzdělávání</string>
+                <string type="ZP_PRIL14_NOTE" uuid="c5ec3429-29ce-4e1c-ac9c-39794844fae4">učiliště včetně oborů s maturitní zkouškou</string>
+                <string type="ZP_PRIL14_TS_NOTE" uuid="16ff7254-8f1c-42a1-ba79-7b3bfe52dccf">nutno též TS 091100</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="9bbe8ddd-fa00-43ce-8d80-30f9fda55461">veřejnoprávní školy (případně jejich druh), podnikové školy, soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace
+příspěvkové organizace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="3ab02085-87c2-44e4-93d0-34bdf80e5e26">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="af4eb51d-e878-46fb-9df1-4be6d016f49a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2b032e54-6168-40e3-bb44-e708bb334e1c">
+                    <entityRef entityUuid="237911cb-1f86-4a57-a067-e06ed71f5090"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a9aa077e-0d98-4c86-85f2-6d726ddbad70" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d7654982-b284-4c17-a1e0-af6921abc53d">
+                    <entityRef entityUuid="5718b11b-b625-43fb-8a26-3ac3f5bb2fea"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b7539aee-73ee-41fe-8d3c-259343cd4030" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ac9e6219-9778-4f88-82fa-24b7a9e079ac">
+                    <entityRef entityUuid="fa55e13a-21b4-4217-b92d-e21b347aaac2"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f88756b6-1868-4f43-9589-562a986beb25" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1858cd54-771e-4aee-addd-88d9f3a39783">
+                    <entityRef entityUuid="91c3446f-f8d2-4b4a-be51-fb2400932b4f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

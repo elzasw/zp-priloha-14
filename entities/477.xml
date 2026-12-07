@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="477" entityType="GUILD" entityUuid="f2745ac8-a183-4581-ae4c-7fc24f1158e7" state="ERS_APPROVED">
+    <revision>
+        <rev>61ddbfc0-6c58-4750-aab0-a26ef2fd672f</rev>
+        <metadataRev>1a5a636a-afd2-4dd8-a61b-980b8ba8be1a</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="a564c60c-7e3b-48d9-944d-c666bff8c920" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="1c6e3321-61b6-4e05-9787-e9184c980c1a">Gauwirtschaftskammer AB</string>
+                <string type="NM_MINOR" uuid="ce5528a7-a913-40fc-9d25-8d947534ad40">Zweigstelle XY</string>
+            </items>
+        </part>
+        <part partUuid="1ac5b6c5-8d2f-4e33-b60f-b1f4ceede4e8" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b3eb7565-68eb-48db-a656-a2ad99cb9ea8">Župní hospodářská komora AB</string>
+                <string type="NM_MINOR" uuid="93c802a6-fd06-44d0-9cb4-88eb77b4778c">Pobočka XY</string>
+            </items>
+        </part>
+        <part partUuid="873ed2e5-be80-4329-854f-ae7385c184c7" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="7e9c6f95-8d2f-4af6-9d74-0f69f68c850f"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60700" type="ZP_PRIL14_SKTEMAT" uuid="fdc1e8d4-8e7c-4887-b8f2-512d5a6cd2f8"/>
+                <string type="BRIEF_DESC" uuid="5c46de58-087e-4043-aff2-ed2c041bcff5">profesní sdružení podnikatelů</string>
+                <string type="ZP_PRIL14_CHRO" uuid="60b505ed-c4e2-4a50-bc3b-0846985a4a2b">1943-1945</string>
+                <string type="ZP_PRIL14_NOTE" uuid="dacd333b-3c15-4424-a28a-023000839ba0">chronologický doplněk se vztahuje ke sdružením na území Říšské župy Sudety</string>
+            </items>
+        </part>
+        <part partUuid="caa93cf5-53d8-4ff1-b2ae-d49192e198a9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8af6e97f-beb6-4c2a-bb81-b71620cc9577">
+                    <entityRef entityUuid="1e73b3e4-2cf8-4b89-996f-a14a8ad93160"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2d6bba99-c617-4129-bc81-df06f2485e94" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3995d224-697b-4bd4-bc50-99ba16e6f901">
+                    <entityRef entityUuid="32c1d7b5-d679-4cb3-aa0e-c1f556de2f7b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4b79c882-6815-4fdc-ae35-d3a19d2eddba" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5c102bf2-e78c-42a0-bf6d-d7f44a2abaa9">
+                    <entityRef entityUuid="4e7cdef2-757c-4248-8752-c0623f79f728"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="89ce08b2-e0c1-47ee-a28f-8de5cfda3063" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="70c713da-c24b-45d5-8193-202f3169f30b">
+                    <entityRef entityUuid="b52b3158-ffa6-4763-bfcd-630a34b14a71"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e1a30b60-699a-4bcf-ae61-de338e42e620" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e389970a-6103-4075-afbc-cfd94511c4fd">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

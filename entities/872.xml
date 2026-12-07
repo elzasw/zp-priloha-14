@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="872" entityType="HEALTH_AND_EDU" entityUuid="49a51565-b063-4ef0-a200-e9fbfd7dca5a" state="ERS_APPROVED">
+    <revision>
+        <rev>bc057553-e133-4e88-8ac3-71bbddc8d542</rev>
+        <metadataRev>5480b177-b11c-490d-849f-38886473e179</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="1913b3b8-4fb0-4cb3-8adb-53559f1fee3f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="897716e5-ad26-4c87-9a24-cf5cc021c76a">Chudobinec XY</string>
+            </items>
+        </part>
+        <part partUuid="614cb0cf-5ae6-44a9-be8a-702c36a70341" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="043040d7-aa5b-4992-aa12-5fa6d8097ee7"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160500" type="ZP_PRIL14_SKTEMAT" uuid="258adf34-c042-471f-ac3f-6d5a128582c3"/>
+                <string type="BRIEF_DESC" uuid="956a73c5-d07a-458a-8987-bf8fa6269d40">zařízení denní sociální péče</string>
+                <string type="ZP_PRIL14_NOTE" uuid="b7b32a7c-7eb9-4c6f-9d90-dcbc912e8d9e">městský, obecní</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="3cbdeefe-ae4b-416d-9b25-52388a16c387">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="08f9b282-2800-43ed-8162-89b0127e05af" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f9f2d68c-e080-46c2-a2c6-1f2218169d41">
+                    <entityRef entityUuid="a761abbf-a5a9-4bed-a409-7c49ef097842"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ef967ac5-5071-4a16-a82f-8c8b05f8515e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a630b86e-e5e4-43ad-b88f-63f9b92a0feb">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

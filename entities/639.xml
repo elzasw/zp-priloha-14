@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="639" entityType="HEALTH_AND_EDU" entityUuid="acd0fdd4-bf5d-4b70-92cf-f5c9088a5443" state="ERS_APPROVED">
+    <revision>
+        <rev>f91c6edc-4c76-4989-8775-0f2114a39ab4</rev>
+        <metadataRev>4b2473fa-5f13-4a1d-afc2-ac3a826b651b</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="3d0bb890-563c-4133-a7ba-ac589b91e371" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6f33aed0-172f-4961-83a4-dc35e1e4f0c9">Vyšší hospodářská škola XY</string>
+            </items>
+        </part>
+        <part partUuid="f17ed291-49ca-4790-a63a-350fd8d80f81" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="b41fddff-587c-4c6c-acd1-41bf68591428"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90840" type="ZP_PRIL14_SKTEMAT" uuid="d37cc018-26b5-46d3-9c7a-33a5733f4784"/>
+                <string type="BRIEF_DESC" uuid="612ff330-2be5-47f4-a313-80b4410cec1f">škola středního vzdělávání</string>
+                <string type="ZP_PRIL14_NOTE" uuid="35662124-faa6-4b5a-81d1-68aa4a2522e9">hospodářská škola</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="88e0d16b-82f8-4db0-bbdf-34f7ac7c7418">veřejnoprávní školy (případně jejich druh), podnikové školy, soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace
+příspěvkové organizace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="9612922d-f70b-478a-905f-e541ce3f4cf1">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="e8288a19-c78e-4e8a-9f6c-04e90f80a842" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="988e6ddd-6a12-48dc-83c9-c606e17048b0">
+                    <entityRef entityUuid="1dd48612-4873-42a7-855c-94350941d621"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f8187740-5e40-4c39-8e99-f1f6d5b7a674" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="92c6bf67-fc36-43ad-8ced-5541db829872">
+                    <entityRef entityUuid="5718b11b-b625-43fb-8a26-3ac3f5bb2fea"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5e55f244-587a-4324-8ebd-b686ce37da78" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="511ecc09-2754-4ced-b198-b2a45997b236">
+                    <entityRef entityUuid="b1a01a66-6036-40af-8f1b-fb63f14aa56a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

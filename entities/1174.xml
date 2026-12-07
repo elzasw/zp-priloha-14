@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1174" entityType="COMPANY" entityUuid="ba378cb4-939b-45be-9f0a-e4bb1df14b05" state="ERS_APPROVED">
+    <revision>
+        <rev>7dcd2c1e-f1b8-42d1-9470-a72e8ddc2f51</rev>
+        <metadataRev>cc91bdd9-bf57-4e84-80ac-0e764a70d885</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="a54faa3f-611f-44fb-ab18-570a4e05c073" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3403b303-b7da-49d3-923d-d0fd440fc404">Družstevní podniky XY</string>
+            </items>
+        </part>
+        <part partUuid="14d7a9d9-d067-42e2-83b1-ebe0974d3a5b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="97e79198-d76e-4126-ad22-04686317cdd7"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_190200" type="ZP_PRIL14_SKTEMAT" uuid="3a1fff75-50c2-416e-8650-47ba17488cb1"/>
+                <string type="BRIEF_DESC" uuid="29f8f700-6e57-4ff8-a4ec-d581e6860af0">společenstvo založené za účelem podnikání</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="8f1c7712-fea9-46c0-8787-ea0e9d62727e">družstevní podniky (korporace), případně jejich druhy
+obor a zaměření</string>
+            </items>
+        </part>
+        <part partUuid="ad0e6fe1-1fd9-4209-833d-4f16eabd59b0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5760fcdb-6e23-44b3-aa60-e8c4cd2001d9">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

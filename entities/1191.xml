@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1191" entityType="COMPANY" entityUuid="14259c7e-5cac-470b-b4fa-986a312f7531" state="ERS_APPROVED">
+    <revision>
+        <rev>dafe6fdd-9e41-427b-b492-328baddf99f9</rev>
+        <metadataRev>495fd7fa-4004-4b02-aa10-b5601ffc73f8</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="0a4f85e8-8cfe-4aec-ae57-c8a6c454dc05" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8a44259b-6204-4770-aaf1-7390170eac1b">Družstvo XY</string>
+            </items>
+        </part>
+        <part partUuid="f97e1ff1-dc41-45d9-99d9-366fe8122d9e" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="4bee6356-bd96-4400-af07-3464cf28b08a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_190800" type="ZP_PRIL14_SKTEMAT" uuid="db1193c7-cd5c-4d24-ba0d-3e6bdd90f91e"/>
+                <string type="BRIEF_DESC" uuid="67073c00-ca52-4663-9b13-1685fbdf5934">společenstvo osob založené za účelem uspokojování bytových potřeb svých členů</string>
+                <string type="ZP_PRIL14_NOTE" uuid="f0f20a1b-c442-4832-b6e3-5301a099f6de">bytové, stavební, nájemníků, lidové apod.</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="a6a7551c-52ae-47ab-96e2-c1dce17a772e">stavební družstva</string>
+            </items>
+        </part>
+        <part partUuid="e892fde3-c08c-446c-8445-fd55e9f69747" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f459e464-74a9-4d94-828c-8acfcb97be4d">
+                    <entityRef entityUuid="a1b86d91-2e28-42b9-9c4a-6110895ec64f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7340b7e8-c323-4d7e-8f2c-6e9fc540e820" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e03b630a-0fd7-4dbb-bb80-734b1e7cdabd">
+                    <entityRef entityUuid="c7f05da5-06eb-4e8a-81b8-31c20a0c1263"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="cb0d35ba-dc3e-4256-bc18-21474c6e628e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ec10d15b-d310-47fb-86ff-5cd68c6d16e3">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c4aac9a5-87df-4f06-a4e1-83c82828c08d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="89121918-e627-466f-8c62-22b3179dfc0f">
+                    <entityRef entityUuid="f27a11b7-ad92-403b-a0ba-9171d580fd9a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

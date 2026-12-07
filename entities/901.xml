@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="901" entityType="HEALTH_AND_EDU" entityUuid="0e914ffa-04b8-4173-a470-347abc28d052" state="ERS_APPROVED">
+    <revision>
+        <rev>b5ef4dde-4d84-4571-8dea-7435ca6daf39</rev>
+        <metadataRev>eaaa4ba2-63ef-413a-a2c0-436848c20350</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="fa40f094-c4f0-4ddc-99a6-b65ba72d71a8" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="adeb8972-320e-4d18-93a9-9cad0896da76">Okresní ústav pro přestárlé a práce neschopné XY</string>
+            </items>
+        </part>
+        <part partUuid="d9270099-eb8d-4980-a040-4b124ca01bab" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="7bcf70bd-1607-4910-a858-02220eca1d3c"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160600" type="ZP_PRIL14_SKTEMAT" uuid="9d2ebd3b-f24a-4bed-828a-ee266fe0c839"/>
+                <string type="BRIEF_DESC" uuid="8401c1a6-4647-4b8f-bd63-47dd6d8df879">zařízení denní sociální péče</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="64f8ef4f-9ffd-4ef2-8fbf-38dc4bb38361">ústavy sociálních služeb (korporace), případně starobince (korporace) a invalidovny (korporace)
+veřejnoprávní korporace (případně jejich druhy)</string>
+            </items>
+        </part>
+        <part partUuid="40aa293c-dcba-4d3c-ba8e-f585caaf3752" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="088c26eb-97cc-4168-9664-1a5e2d8b9760">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

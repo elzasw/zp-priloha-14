@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="856" entityType="HEALTH_AND_EDU" entityUuid="d6f535b1-9d88-4b73-90e7-1a7779f11b11" state="ERS_APPROVED">
+    <revision>
+        <rev>2dbad4fb-2535-44e7-b318-6993983e902f</rev>
+        <metadataRev>6d050e89-ca78-4712-a147-c0451a06e3ff</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="025553bb-946b-4850-8e26-b8a8907d779b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e7c640ba-d0af-4684-a87f-1fc6b9cba0b2">Městský lékař XY</string>
+            </items>
+        </part>
+        <part partUuid="d5d8eb05-991f-425b-81a4-cc42c180d3ec" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="8441b4bc-10c6-4830-ab5e-664d7fff7649"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160250" type="ZP_PRIL14_SKTEMAT" uuid="a2e0650e-7c30-4a72-b3f1-78fdba99713f"/>
+                <string type="BRIEF_DESC" uuid="0f583cee-49ac-4b3c-b97c-1446c36f7b79">orgán zdravotního a epidemiologického dohledu</string>
+                <string type="ZP_PRIL14_NOTE" uuid="9fd17495-445c-4295-aea4-8e4396bafd08">neuvádí se jméno fyzické osoby, nýbrž obec působení</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="f8968f15-af33-4843-8bfc-848461efb757">veřejnoprávní korporace (případně jejich druhy)</string>
+            </items>
+        </part>
+        <part partUuid="9307d262-fc5b-4d7c-9eb2-c2d6017fd124" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0e40f7e0-91f1-4452-a562-c37bcdf16379">
+                    <entityRef entityUuid="8fea5198-b4f9-4210-9ff8-be5e0c8ae935"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="599435b2-820f-4571-9088-0403384939e1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0ad590e2-66e0-497a-9a0b-85e0657ab6f3">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

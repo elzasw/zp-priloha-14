@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1278" entityType="CLUB" entityUuid="4c37f63c-f33d-4eb8-b8ba-8a15b2350b7f" state="ERS_APPROVED">
+    <revision>
+        <rev>7e0ed4bb-4b20-4ca3-8f30-2dd892a63900</rev>
+        <metadataRev>1d147296-87ef-4ad5-b237-531c3964a319</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="2fd584a0-398d-4d78-9aec-6f7977ef7fb2" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="1d1ed153-4d61-40b8-992a-8fb2ef578e62">Československá obec legionářská</string>
+                <string type="NM_MINOR" uuid="c5502ed7-cb01-47fe-b1b4-adc1bfd98f30">Župa XY</string>
+            </items>
+        </part>
+        <part partUuid="2fbda96c-0356-408f-8acb-99eb64239468" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4d30f7fa-f600-4990-9391-abe79eed8a76">ČSOL</string>
+                <string type="NM_MINOR" uuid="9d6807da-7405-42ac-b082-a56fa1e15863">Župa XY</string>
+            </items>
+        </part>
+        <part partUuid="385147a6-35dc-4d7e-8d90-7f9b88f71048" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="9356cbc5-42e2-4e3b-afc2-8387f9b916aa"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_200800" type="ZP_PRIL14_SKTEMAT" uuid="30184f14-7b66-47e9-afd6-8f8e48d3b24d"/>
+                <string type="BRIEF_DESC" uuid="36a06b5e-9e03-46ab-8b48-b4eec401fb82">regionální řídící orgán zájmového sdružení vojenských veteránů</string>
+                <string type="ZP_PRIL14_CHRO" uuid="9f73837b-8e83-4fa5-b054-ac65688c4a3c">-1949</string>
+            </items>
+        </part>
+        <part partUuid="44c533ab-8999-44cf-9ce2-39134e35a545" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="42ebc5ff-9ffd-4a5d-bc5e-f4b15ac050d3">
+                    <entityRef entityUuid="491d19ad-b655-46a7-9ed2-57fd4e674c56"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c5a8a03c-a53a-4f14-9f49-4642716bfcc4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1c5876bd-c413-47cd-bc20-82ddd4120400">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="bf420d55-a55b-4eae-812b-8c1f9ea91610" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6e82e47e-837a-4f21-94f4-bea4ea753fab">
+                    <entityRef entityUuid="32c1d7b5-d679-4cb3-aa0e-c1f556de2f7b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1bde9b40-eaf9-4494-8007-72befc50c1a4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7d844039-9f67-4f86-bcb6-4c037297ec8f">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

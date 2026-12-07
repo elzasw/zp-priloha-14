@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1144" entityType="POLITICAL_PARTY" entityUuid="b718be65-ef06-4f36-9c93-f8581f984ca3" state="ERS_APPROVED">
+    <revision>
+        <rev>6ebf832e-04a8-4378-8986-24f29ca0c55a</rev>
+        <metadataRev>51eccba3-24e4-4a81-8e12-ac86c64d3ecd</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="e15f0d58-4d1b-44eb-991d-d47fcf8e9f04" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="25d6df61-1108-4c9c-aeba-15f0a219b69d">Československá živnostensko-obchodnická strana středostavovská</string>
+            </items>
+        </part>
+        <part partUuid="c8258124-3e7e-4f9c-9956-eeac4369a6d4" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="9ec80078-3a08-40fe-b6f8-ecc2b34cf46a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_180600" type="ZP_PRIL14_SKTEMAT" uuid="c0e8c15d-93a7-4d63-b512-8d91f44e6b50"/>
+                <string type="BRIEF_DESC" uuid="83886866-999d-4eb6-9080-bcbb51d78889">parlamentní politická strana působící před rokem 1938</string>
+            </items>
+        </part>
+        <part partUuid="7edf1813-2baa-48cf-97c1-c27dcb558ae4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d98063f1-8b1a-4d4f-bd30-9bcf6b840150">
+                    <entityRef entityUuid="422f3d52-9dfa-4d1a-b9fa-9e0c13e779d6"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="710a767c-9ec5-4886-9e57-7abe5a1046a9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d2472b05-7ec7-43a7-bbcb-ee031638a010">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="638ba31c-3a5e-476a-a7bb-2d4c968ba3a4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7e7f783b-dee9-425c-a2ea-941d1fcb0bc7">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

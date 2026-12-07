@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1178" entityType="COMPANY" entityUuid="01934483-c74a-4e31-a149-cc3740f5536b" state="ERS_APPROVED">
+    <revision>
+        <rev>501a3e1d-b19a-4db9-a773-c4032cb606ab</rev>
+        <metadataRev>3c3433d6-170d-4827-a309-012fdd561e43</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="d2fbe828-fa42-457a-aa89-c41105b89591" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="bd469b69-fd9d-42ce-aea6-10ca6f61a2bc">Družstevní podniky XY</string>
+            </items>
+        </part>
+        <part partUuid="1d2f16ea-6b5f-49ce-871c-639ee010fe27" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="92e14a5f-6218-4487-88c4-530b80083822"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_190300" type="ZP_PRIL14_SKTEMAT" uuid="70868a2b-afa9-4bb9-9f12-ee1996c92e29"/>
+                <string type="BRIEF_DESC" uuid="bb20f016-8915-4963-b560-d6b1237165b4">společenstvo založené za účelem zajištění hospodářských a sociálních potřeb členů</string>
+                <string type="ZP_PRIL14_NOTE" uuid="1b6b2a4f-76b5-40f5-8c6d-a41ab4215c0f">velkonákupní ad.</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="315f3cd7-800b-4eea-b81f-5318319bb1ea">konzumní, nákupní, obchodní, spotřební, velkoobchodní družstva (korporace)</string>
+            </items>
+        </part>
+        <part partUuid="29522dd0-536e-4f11-b4de-593b66f9b9be" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4104b276-0d22-4fb8-84a3-4dcaa76c3f3a">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="648ebc9e-d57f-44a3-b65f-da5ce1c82c11" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="544bdf77-3a70-4a8f-bb09-74ab99dbbfbf">
+                    <entityRef entityUuid="f27a11b7-ad92-403b-a0ba-9171d580fd9a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

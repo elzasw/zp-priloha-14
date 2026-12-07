@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="10" entityType="EVENT_EVENT" entityUuid="c8dc0978-dfb9-4487-9381-9887022924af" state="ERS_APPROVED">
+    <revision>
+        <rev>55e62e57-c06e-40fd-b67f-a8ddd045a213</rev>
+        <metadataRev>ad754b79-a237-4797-b17f-35c4d0837a16</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="e68b3247-fe8d-4eb1-b3e3-b71ed051d05f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0be3d104-e2ec-4097-bf86-8fd249a54660">funkční období AB vlády ‹název státu›</string>
+            </items>
+        </part>
+        <part partUuid="fb1fd95f-7cba-4a93-9f51-a6f4a2a29ae0" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="64005cf3-6bce-40e1-9e4f-f564979e9956">AB vláda</string>
+            </items>
+        </part>
+        <part partUuid="eba2bbf3-0fde-4d10-be35-2d1ed799bd5c" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="aadddf7f-239c-4bbf-a8e8-e9e46590d776"/>
+                <string type="BRIEF_DESC" uuid="c517c7c6-f94a-4979-840b-99329702638b">funkční období vlády státu</string>
+                <string type="ZP_PRIL14_NOTE" uuid="ff66dd0e-8613-4e1c-9a2e-c4d6438d6f47">pořadové číslo vlády se v PREF uvádí, pokud je třeba rozlišit více vlád v jednom roce; ve VAR se může uvést pořadové číslo, jméno premiéra či další obecně vžitý název vlády;
+jednotlivé záznamy funkčních období se se záznamem vlády jako korporace propojují vztahem "organizátor, svolavatel" - např. s AAZ "Vláda Československé republiky (1945-1968 : Praha, Česko)"</string>
+            </items>
+        </part>
+        <part partUuid="7503fc17-1daa-4bb6-a32d-6ee6ae3516bd" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="11c53d99-53c5-4528-ae1c-52e04d262018">
+                    <entityRef entityUuid="ad1cb1f4-a36b-4b5d-9422-d7bfef868e5e"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="fb263329-2362-429b-b8d8-c62967c5287f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c1a148b6-416b-4f2e-9daa-a9a9530ae426">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="da28deed-2334-4c37-803b-d4fe10707a72" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b6e5bc09-33a9-467f-97cc-c5e10f98bda7">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

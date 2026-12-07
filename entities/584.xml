@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="584" entityType="HEALTH_AND_EDU" entityUuid="9ad3a67a-06ca-4abd-a4ea-f4007fdb37fa" state="ERS_APPROVED">
+    <revision>
+        <rev>0b20bb52-6157-4520-90cd-dfe7257ae54f</rev>
+        <metadataRev>9f3047ec-d3b1-4bae-8c2e-5ba2d5632297</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="b4e12ab9-7d89-4907-88d5-7a5a13640d2e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f009ea94-9485-4508-b221-fc5a31a839a3">Normalschule XY</string>
+            </items>
+        </part>
+        <part partUuid="4579b12a-cae3-463a-827f-d5eaa1304f80" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d95c8e06-7aa3-4a35-9cc8-9e4ec9aa8746">Normální škola XY</string>
+            </items>
+        </part>
+        <part partUuid="71ec099f-50e2-4274-b771-e1c162046b8c" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="eb56a6e8-cb12-4700-abd5-9bef8e9c2bc2"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90300" type="ZP_PRIL14_SKTEMAT" uuid="ad8898a0-a603-4b44-a59f-11b2e2395d6d"/>
+                <string type="BRIEF_DESC" uuid="6446b230-b741-4bec-8c91-5aef671c068f">škola základního všeobecného vzdělávání</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="c72c11d1-2a67-4456-8e33-47742089be4e">normální školy (korporace), případně evangelické, židovské
+veřejnoprávní školy (případně jejich druh), soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="2fee966f-cce2-482f-974f-d221b5e1c8a4">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="700" entityType="HEALTH_AND_EDU" entityUuid="e208a0c9-cc0d-49c0-b925-e0059b8ca935" state="ERS_APPROVED">
+    <revision>
+        <rev>3a3b2fce-717f-4eed-b785-db9c27a44586</rev>
+        <metadataRev>bc849108-dc44-46c8-b61d-dfa663a69fff</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="0e83669c-b258-45bf-a5b7-477490cece4c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="44b23c7f-c069-4cc5-819b-d0838a758354">Kněžský seminář XY</string>
+            </items>
+        </part>
+        <part partUuid="02e792bd-ebe3-4022-80ad-17fa79a907ed" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="057e49c3-7d0a-471d-bbf9-665edee93cb4">Clericorum seminarium</string>
+            </items>
+        </part>
+        <part partUuid="cdc27efe-8feb-49c5-ae21-43e1851792ee" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="e90b67bb-e7f1-4923-a46a-d547780079c1"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_91300" type="ZP_PRIL14_SKTEMAT" uuid="4c05a929-77ca-4b70-b4e9-fe14d1b1ce22"/>
+                <string type="BRIEF_DESC" uuid="88c792e9-a91d-4ec2-ab35-0bd4234207cb">instituce pro náboženské vzdělávání</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="606de241-29d1-4262-aea0-6059334808b7">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="fb9598ae-cc96-4799-b38b-ab9543f50a35" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="03422f74-4ef7-425c-ac64-39c156e3bd58">
+                    <entityRef entityUuid="7b9daf37-c997-4598-82e2-2d8f1cf86adf"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="828e6c78-62c5-4848-92cb-b6c4e607a6a1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fabe8356-6874-41fd-ac81-ffb1936230d3">
+                    <entityRef entityUuid="4df71967-e36f-4ebd-bc7b-901ff937274a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6a079394-f14b-4fe7-9691-6c3adfc7db5a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d79e3bd0-09d4-44eb-b359-66984dea8471">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="53ecf301-5dbb-4c7d-928b-e88a85aecea8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a2761591-a6e0-43ea-a1a7-de944fab7390">
+                    <entityRef entityUuid="82b8e59d-49a2-48a0-a9ec-d7b0e5348450"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

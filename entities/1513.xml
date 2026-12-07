@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1513" entityType="CHURCH" entityUuid="76a31088-9aac-41e9-bb54-fcb2f7f16294" state="ERS_APPROVED">
+    <revision>
+        <rev>ba0f2237-9466-47d0-8285-a6219b816991</rev>
+        <metadataRev>d7768c51-78d4-416a-9cc1-bec788c267f4</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="5d945059-9f4f-4661-9861-c061e5884923" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6dca61ab-4b2c-45b9-a54d-ffd88de14c10">Lokální kaplanství XY</string>
+            </items>
+        </part>
+        <part partUuid="5bf8f1ac-5ec9-4610-91be-e2dc8239127f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="01865514-7a20-4d74-81fd-da4ccf0fe7ff">Lokálie XY</string>
+            </items>
+        </part>
+        <part partUuid="365974d7-fd97-49a4-be5b-70d37308f1db" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b90e1857-fd82-440b-afef-c7d2a140947e">Lokalkaplanei XY</string>
+            </items>
+        </part>
+        <part partUuid="8b9db17b-6336-4fd3-9a84-824a514a77a3" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="405d6a96-417d-43e7-b6d1-37f2421246ae"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250140" type="ZP_PRIL14_SKTEMAT" uuid="0d50ce28-0387-4f4c-94e4-298919a81be1"/>
+                <string type="BRIEF_DESC" uuid="2dea2faa-6af8-44ef-9916-76eb3f8be0eb">místní organizační jednotka římskokatolické církve</string>
+                <string type="ZP_PRIL14_NOTE" uuid="ba4ddcf5-43d4-4d82-87a3-c75c94699782">lokální kuracie; VAR se používá dle období existence</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="3016605b-d979-49dd-a9b5-2205963c8b58">soukromoprávní korporace
+veřejnoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="7f275dff-40af-42d0-b2f4-84429d5ab550" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="149e136e-03f4-4070-a884-b6ecdbd6168d">
+                    <entityRef entityUuid="56ba3cf3-464e-4853-a79d-adc4cdac77d4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0fe2042b-bf35-4000-922b-aab3e532b366" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="59993b33-420e-46f5-8fea-2a78c173f724">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="858c901b-4fc0-4810-8f3f-f9bf2599320d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f64fcd17-d53c-4295-8e8b-1771f6b71270">
+                    <entityRef entityUuid="724ca7c4-e049-43bd-97ce-49ed422b5370"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

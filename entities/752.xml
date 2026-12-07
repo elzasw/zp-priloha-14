@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="752" entityType="PUBLIC_ADMINISTRATION" entityUuid="1b89cd3d-9962-4291-be34-96c736ac25ac" state="ERS_APPROVED">
+    <revision>
+        <rev>a205c8cc-457a-424e-b17e-fb5865517043</rev>
+        <metadataRev>36412783-f2b0-441a-a8b0-8be4b3312223</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="697fa66c-c038-44ea-bc0a-56a9a9d7351b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3af98e4f-f01c-4d5f-9098-947dd7a25856">Forstamt XY</string>
+            </items>
+        </part>
+        <part partUuid="d0473c1a-5b5a-483e-9f32-43d4501f6da0" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="332747c1-d116-43d4-8f5d-d262fe53ebc4">Lesní úřad XY</string>
+            </items>
+        </part>
+        <part partUuid="3e78421b-0b8b-484f-8c72-16509d05554b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="a6a74c8f-1460-49b4-af7f-2d58a734be0f"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_140500" type="ZP_PRIL14_SKTEMAT" uuid="d434668a-0b8f-4e5c-923c-25b6e576398b"/>
+                <string type="BRIEF_DESC" uuid="4fc2d448-98a7-4ed1-8c9a-0ca76890ca45">regionální úřad lesní správy</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="54a5e6f9-a51f-4d93-9607-8e91c06461aa">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="512f6037-7f3e-4d62-9fd8-34cb21761776" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="60fe64c8-6b10-4192-be2e-4eac7915a530">
+                    <entityRef entityUuid="e20323d3-285e-4497-9d00-989270927f5c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="313b333e-661a-4657-ba52-d6b243c58362" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="675ed0fd-1b2b-4128-8ba6-a08de6455445">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="953" entityType="CLUB" entityUuid="396da95c-bc18-478c-aa3d-c3305efd98eb" state="ERS_APPROVED">
+    <revision>
+        <rev>27ca358b-6532-4a6c-9fa6-d11a3006cc23</rev>
+        <metadataRev>d05d42fa-4a6b-4298-8f49-e94a5d21773c</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="8eef5776-8897-4d8c-9eaf-c732b23f5485" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f53f38bc-9c55-4302-a812-f4cf13869b0c">Léčebný fond veřejných zaměstnanců XY</string>
+                <string type="NM_MINOR" uuid="df5ba1bd-bc3e-458d-a9c0-87c0261ad5b9">Okresní sbor XY</string>
+            </items>
+        </part>
+        <part partUuid="acd8fdaf-47a7-4bc6-9a05-a27bcb94c9e6" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="49e7a3bd-ed2a-44e3-ae9f-f79a7c2f561b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_170500" type="ZP_PRIL14_SKTEMAT" uuid="5ee238c9-0aff-47e2-8daa-b5b7a53700e7"/>
+                <string type="BRIEF_DESC" uuid="b60ef65f-57fd-43c7-8a9a-2823c6ca2415">korporace poskytující nemocenské a úrazové pojištění</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="199cc105-4cbe-4e81-a1bd-aaa64adb8f13">veřejnoprávní korporace (případně jejich druhy)</string>
+            </items>
+        </part>
+        <part partUuid="f20c5c29-0733-4bb2-9815-7e13d2efcd64" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5837c323-db86-449e-bcd2-3ce46a20eb62">
+                    <entityRef entityUuid="20dde75f-9adc-4bec-97f3-fc1f4c9ee5a6"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e9266e76-3a9f-4b4f-b228-a9c3f40bbe70" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="315444d4-0d45-4703-9335-a1f3f7e143af">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

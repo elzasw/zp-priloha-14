@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="457" entityType="CLUB" entityUuid="1eb3f4b4-39c9-47a5-b669-f83f38011d8a" state="ERS_APPROVED">
+    <revision>
+        <rev>3eae3dbe-518b-4692-98d3-1aa74d0022ee</rev>
+        <metadataRev>770718bb-fddc-4f07-b3ea-0abdf182d7da</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="d6248298-09b0-41da-a963-5c9d4f226ac4" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="54ca581c-867a-475f-8ac5-e1cfc37a225b">Winterhilfswerk des Deutschen Volkes</string>
+                <string type="NM_MINOR" uuid="1ecfa73f-5c3e-4147-ba94-eba0d9520466">Der Ortsbeaufragte XY</string>
+            </items>
+        </part>
+        <part partUuid="2b00ec80-26bb-4e94-a3bd-95b3d7e5abeb" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="98ee47c2-f075-4979-8ac5-c9c179aaff61">WHW; Winterhilfe; Dílo zimní pomoci; Zimní pomoc</string>
+                <string type="NM_MINOR" uuid="33b47c4d-8c6e-4ffb-8d8c-e13daf099db9">Ortsführung XY; Místní pověřenec XY</string>
+            </items>
+        </part>
+        <part partUuid="bd89c83c-f65e-444e-8121-8969431d6a2c" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="7a25fce9-785b-4117-9552-5728729c27a0"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60620" type="ZP_PRIL14_SKTEMAT" uuid="ccdb86a1-0486-4e40-af9b-c15e1e637a89"/>
+                <string type="BRIEF_DESC" uuid="e3ab4b73-4185-4232-9994-7c033415a5d5">nadace v nacistickém Německu</string>
+            </items>
+        </part>
+        <part partUuid="c8ca7ee0-0352-4202-bbaa-580fae89f787" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fd26ab4c-ff65-4fc6-997f-66c55c4ca139">
+                    <entityRef entityUuid="289d587b-9bd0-485f-aeef-aebc2ec4ccfa"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1d537991-f9b4-4304-9e65-58cd120c53e0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b42a5b69-a5c7-4ba4-8958-ad22339b30f2">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4dccd1c5-1e0c-4b4c-b544-fa3541ef6b3b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3f96588c-08f1-4a26-be8e-56e2b3d2adbd">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c8504a6b-abce-435e-94e0-eaf72e7cf2f6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1d2d77ce-6450-42c6-82ac-8a00f4c3b390">
+                    <entityRef entityUuid="d2810fcc-68dd-4335-9054-540e73924d5d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e029641d-504e-44bd-bf45-a6e94f00850e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8c1e776e-37af-447c-9a5a-9813446b8d79">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

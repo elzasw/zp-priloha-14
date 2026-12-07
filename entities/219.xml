@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="219" entityType="REGION" entityUuid="c978ca00-733c-429a-be96-4848b5bef981" state="ERS_APPROVED">
+    <revision>
+        <rev>f327d634-a5a2-4934-88a6-ba3376cfe56c</rev>
+        <metadataRev>82150228-b2b6-40a8-a93a-f728173d2388</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="392db9b1-113b-4f5d-a11e-532f9633c052" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e456bd80-834c-49d7-87bc-8ac9235c79bc">XY</string>
+                <string type="NM_SUP_GEN" uuid="84c936c4-1e13-4806-94a0-38ef4ceacbc9">obec</string>
+            </items>
+        </part>
+        <part partUuid="39014d30-d7f1-4dba-81c6-081bac902886" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3cba50f3-4d57-4de4-8212-2bc11e8c51d1">Stadt XY</string>
+            </items>
+        </part>
+        <part partUuid="6c7de32b-2dfd-4ded-9fe3-2d1e1b243a4d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a17db0be-c87f-4662-bbff-728b56a0ab85">Städtchen XY</string>
+            </items>
+        </part>
+        <part partUuid="24f1c827-facb-4554-ace1-8ceb548ee300" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6baa1c76-cc20-4e0c-ab99-54a6c0ebc4a7">Städtlein XY</string>
+            </items>
+        </part>
+        <part partUuid="8e30732c-bdaa-432e-89ab-ab1ef4f2ff80" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="30c30c1f-954a-49f5-b6b9-4279d4d833cb">Markt XY</string>
+            </items>
+        </part>
+        <part partUuid="6f10e29b-1c40-40e4-b5e8-0190d9b07e42" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="764242c0-cfe0-4f45-9a6c-8657426c739e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_40300" type="ZP_PRIL14_SKTEMAT" uuid="ba96d681-6526-4d7e-914c-25fb01118420"/>
+                <string type="BRIEF_DESC" uuid="b86b2a8e-8aed-4b01-aefd-dd5207f1b2de">úřad městské správy s nevyhraněným názvem</string>
+                <string type="ZP_PRIL14_NOTE" uuid="cddbe70e-9892-47c2-a4ad-f3320d6b7d9f">od první písemné zmínky do regulace magistrátu; u měst, kde nebyl zřízen regulovaný magistrát, do roku 1850; fáze obce, města a městečka rozlišovat jen v případě, že je lze snadno zjistit</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="0732424d-4c79-4864-a6db-00193a6664dd">městská rychta</string>
+            </items>
+        </part>
+        <part partUuid="941673df-23c0-46d5-a752-e45cc91a5db5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="902dc5e6-59d2-4efd-82c1-a3a6c40f517c">
+                    <entityRef entityUuid="f11d8f4d-fb36-41a4-af79-c60ca6ab27cd"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="07ed7e47-19f6-4d31-a968-1f4a9c8c6e15" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e5818fc3-f3b7-4fd2-83be-a687b65df973">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9b72666e-ee2f-462b-8b0a-31a1fe58d029" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1c140ead-8889-42ef-a608-44d93fde2008">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="93f81369-a41d-441f-9b31-574da427d956" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b13a5fb6-c397-40df-9e1f-aef6ae709a9d">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

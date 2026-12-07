@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="452" entityType="POLITICAL_PARTY" entityUuid="fa12153f-fcc8-4197-a9d2-e38fb347877b" state="ERS_APPROVED">
+    <revision>
+        <rev>c301cf76-2323-417c-b992-2a933bfe158d</rev>
+        <metadataRev>b766ee7c-e3ab-406d-b214-9ed42965f70f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="37f9fc2d-e916-47d7-9cc9-35b1b3e9dc7a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="272dcadd-d999-44a4-8de9-918b572f5835">Nationalsozialistische Volkswohlfahrt</string>
+                <string type="NM_MINOR" uuid="143026ec-0749-4527-922b-0b6d848dfbb8">Gauwalltung XY</string>
+            </items>
+        </part>
+        <part partUuid="35ff435e-be55-4102-91dc-7f010b5d42d8" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3acd8961-2857-4d71-abf0-4d79260e6451">NSV; Nacionálně socialistická péče o blaho lidu; Národně socialistická péče o blaho lidu</string>
+                <string type="NM_MINOR" uuid="45f27e40-873b-42e8-b731-499dc3d99282">Gauwalltung XY; Župní správa XY</string>
+            </items>
+        </part>
+        <part partUuid="30cf9e9c-6eaf-403d-996b-98010c493f5f" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="29ae42f7-f87f-4fe8-8afc-f74c95627361"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60620" type="ZP_PRIL14_SKTEMAT" uuid="5a9f5616-1809-438e-a444-2e3aff650e94"/>
+            </items>
+        </part>
+        <part partUuid="00569af4-fcad-4f8d-b10f-6748529eceb3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fcb4a9aa-2a18-442d-88bb-51ca85007a6e">
+                    <entityRef entityUuid="b5dc1e0d-0b9a-49c0-8f38-e118b3ddde8d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2c8e283e-f18f-41c3-9b0c-2f8b8f110f6c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d9904f50-c027-407a-a08d-1c4007b4736a">
+                    <entityRef entityUuid="0b79e04c-72f9-4f56-9741-abacda87cce7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="bf56c836-dfba-48b2-9280-ad76dac455b7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="073fadef-b007-430f-a392-df05f0a757c1">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6a7865f3-263b-4f09-ba64-967cc81bc184" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="289b8e5e-4138-4185-9f59-36a07070eed4">
+                    <entityRef entityUuid="32c1d7b5-d679-4cb3-aa0e-c1f556de2f7b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="73141315-1442-4930-9d00-6694b202006c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="dc40da12-b293-46c7-8bc5-d15ba980d5b6">
+                    <entityRef entityUuid="59df2644-31d1-4b08-8182-387962c77bb6"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2be82e1f-0863-420e-bc37-7a7c6e43b387" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c2c9350c-88c5-47b7-b374-3512b3f9c918">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="86a0ee31-be36-49fc-b4ba-74cb82935dbe" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fa4b20c8-bfe1-4336-8413-1cf64ebe5593">
+                    <entityRef entityUuid="422f3d52-9dfa-4d1a-b9fa-9e0c13e779d6"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

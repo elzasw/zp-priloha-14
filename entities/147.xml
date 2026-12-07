@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="147" entityType="ARMY" entityUuid="78faa1f2-b95b-403a-9b58-f215a7238ff5" state="ERS_APPROVED">
+    <revision>
+        <rev>84edf678-eed1-4da0-be8a-397c6ae57549</rev>
+        <metadataRev>ec07a105-9f57-4212-a9dc-06639d77e90f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="749e8206-6257-4b5b-9fe7-f560d6078ecd" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e8aee813-084f-416e-955e-5178c9c6bcc5">Hasičský záchranný sbor AB kraje</string>
+            </items>
+        </part>
+        <part partUuid="335ec900-78d8-4465-9dd6-4f722785ce85" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2e33c201-0903-4dc7-9ccf-5e1e7624a995">HZS AB kraje</string>
+            </items>
+        </part>
+        <part partUuid="bfe137fd-1ee5-4cd2-b052-416fa630e120" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="56165fd3-da7b-4935-895c-c95d439604c8"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20350" type="ZP_PRIL14_SKTEMAT" uuid="a362b4bf-4583-4bf5-abaf-4dc720c1bf13"/>
+                <string type="BRIEF_DESC" uuid="14632b15-4f57-45ff-89fa-d0c3beb2601e">bezpečnostní sbor k ochraně před požáry a krizovými situacemi</string>
+            </items>
+        </part>
+        <part partUuid="7f225465-3064-4694-8078-840a348c8bba" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="91a5ed53-1531-421d-bd59-dcb2536cb211">
+                    <entityRef entityUuid="d9b11726-add1-48aa-8c7c-c0fba5c2a1fb"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2e6574c6-d451-4cf3-bece-b9e300793456" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="563f30fa-9278-4b14-8ac5-22a242ee1b52">
+                    <entityRef entityUuid="cdcf07e8-97fd-4840-9e05-9f80962823e3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="62c8eaf3-fcb8-4606-ac2d-e8a27c646ac3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="26427a73-59df-4eec-b1e1-d11f8a52bbea">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4fe0bcb5-bfe0-424d-adc9-563723c50e49" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="74c60b7f-f9fb-4d10-96b4-df492a91803b">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="cc284e7f-0f55-4d79-8be7-df8ccec71ee7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0a43e4ef-9519-4e1e-833d-f8e741a3ea61">
+                    <entityRef entityUuid="89b1fc6f-21b6-487f-839c-fbd3c236bfbd"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="97719d8d-444a-4c15-9d84-d295aea267fd" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="68bcb6c7-fc7f-4a79-b7ab-b8022dd7df1a">
+                    <entityRef entityUuid="9a0a65e0-52bc-491e-a453-a7a249ed7bd2"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

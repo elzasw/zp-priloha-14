@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="48" entityType="PUBLIC_ADMINISTRATION" entityUuid="11b63318-c868-4e40-abb2-5be4c639f25d" state="ERS_APPROVED">
+    <revision>
+        <rev>476f8341-d531-4f51-b996-928fe01da13b</rev>
+        <metadataRev>45094c6e-f938-4471-9b5f-46dff981cb83</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="599c3e1e-70c7-4e49-bdd7-e3d316e7ba53" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="62b18838-6de9-4c6c-9e7e-2b0e8308fbdc">Československo</string>
+                <string type="NM_MINOR" uuid="6198a7cf-6ce7-4d81-b8cf-e9be7c26e145">Fond národní obnovy. Oblastní pobočka XY</string>
+            </items>
+        </part>
+        <part partUuid="13a3ae87-248e-4318-b130-f97fb8c92229" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7a7df546-66dd-4f88-9858-82ee55dfb639">Československo</string>
+                <string type="NM_MINOR" uuid="78db4800-2d4d-41dd-914f-57c7756d9c4f">FNO. Oblastní pobočka XY</string>
+            </items>
+        </part>
+        <part partUuid="95c3faca-0276-47d8-88bc-780bde26e152" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="05f298cc-67ab-4509-a3d4-2745e0f997b8">Československo</string>
+                <string type="NM_MINOR" uuid="11154a48-5548-4ec4-9fd1-14b004367133">Oblastní pobočka FNO XY</string>
+            </items>
+        </part>
+        <part partUuid="8a1bcb7e-341a-451f-9bda-882c75d6adb2" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="7038ccb3-d52c-47fa-a199-57281aeffd3e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10300" type="ZP_PRIL14_SKTEMAT" uuid="923410d2-b550-4ed7-ba2a-03ebfd4218b9"/>
+                <string type="BRIEF_DESC" uuid="373ab105-379f-4837-8ba2-3826ed4f2b86">regionální orgán pro správu konfiskovaného majetku a jeho přidělování</string>
+                <string type="ZP_PRIL14_CHRO" uuid="c413e0d4-7619-4fe8-b81e-c72300bc22c2">1945-1946</string>
+            </items>
+        </part>
+        <part partUuid="4f010545-7707-4083-982f-be9f7d84eb68" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="16298dd9-4fb2-4341-bd84-49f746a79899">
+                    <entityRef entityUuid="2a9dcda5-2866-4054-8d75-114401df36fc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="570d87b1-776f-4471-8298-292d8ac8a9e8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ca5499f3-c4f5-4dca-a872-2fd5e49e240d">
+                    <entityRef entityUuid="d69c7d67-636d-4ee8-8998-3ad91050aa2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ac637494-d409-4573-a5bf-0ddba4789224" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d735c9f0-e71d-458b-a689-df0fc385928f">
+                    <entityRef entityUuid="748ef1f3-01fa-4e49-b4e8-b6a58f979aac"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="072f79d3-21db-4125-9b4a-816b18e04416" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a76ff1f0-3a8e-4f67-b118-50d2c7fa2c3c">
+                    <entityRef entityUuid="b52b3158-ffa6-4763-bfcd-630a34b14a71"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="de722f75-ff20-49b9-88b0-8edafc117fb7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="517195eb-1814-4b08-a3bd-ac9f0ff3f3d8">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="08dab610-8de6-4e61-a73d-e41cb0b2693a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3a274b86-3f29-4063-b137-00773ec96ae3">
+                    <entityRef entityUuid="9efa1281-3ef7-4d34-b7dd-bd8ab312f52b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c7b11dcd-5f50-4cf2-96c2-e72f83716e45" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7ba23933-8f9c-46c0-aba7-0785c7bcd90d">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

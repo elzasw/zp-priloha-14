@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="157" entityType="PUBLIC_ADMINISTRATION" entityUuid="439511a3-1c1a-4c3f-b637-babdd3e10674" state="ERS_APPROVED">
+    <revision>
+        <rev>d4cca5cc-769a-4cce-b58b-bc496d009dea</rev>
+        <metadataRev>aac9667d-a45d-46f0-91e2-7e3d44831e55</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="ee95d153-cc1e-4454-b1bd-df440790e459" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="1812d4ea-2075-4e7b-9c3b-553765ee95f9">Zkušební komise pro učitelství na obecných a měšťanských školách XY</string>
+            </items>
+        </part>
+        <part partUuid="a37e1bce-7897-40d0-8192-991cd2d03b5c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ff64648c-5c27-4ea3-8f7a-e0baeb60707e">Státní zkušební komise pro obecné a měšťanské školy XY</string>
+            </items>
+        </part>
+        <part partUuid="5d670b32-40a4-42a2-8660-da890b6cd760" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4efd6f88-6e58-4562-97aa-d6d00245726f">Prüfungskommission für Volks- und Bürgerschulen XY</string>
+            </items>
+        </part>
+        <part partUuid="5edc7b60-b24d-4918-b803-9a7f91aa657b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2047d880-59fc-409c-b1da-2b71e41650ef">Prüfungs-Kommission für Volks- und Bürgerschulen XY</string>
+            </items>
+        </part>
+        <part partUuid="ec071afd-5017-4c33-87b4-b8ee66a4a9b1" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2a8ac523-1401-45a0-8b90-ad0507018ee6">Staatsprüfungskommission für Volks- und Bürgerschulen XY</string>
+            </items>
+        </part>
+        <part partUuid="f7dd3e77-d1b2-4837-b730-256807e4c0d2" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6b56335e-b0db-4675-9a58-010d81bc7f5d">Staats-Prüfungskommission für Volks- und Bürgerschulen XY</string>
+            </items>
+        </part>
+        <part partUuid="9e42b831-9d20-4d8e-866f-5bb62f1d9939" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="7c2172fe-0a59-4ec1-8357-33479a648dcc"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20400" type="ZP_PRIL14_SKTEMAT" uuid="458da0a1-de47-4470-8da0-a6b7f257e8d7"/>
+                <string type="BRIEF_DESC" uuid="5bd5c3a8-f1da-4921-a5ff-dc1140280540">orgán pro vedení zkoušek učitelské způsobilosti</string>
+            </items>
+        </part>
+        <part partUuid="148b4e23-a41d-492c-a837-62f960931ce4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b08d0129-41bd-4d5f-ac75-e5eadc4ee866">
+                    <entityRef entityUuid="64aa8b88-1c03-4d0a-b4db-ce0a3c1904fe"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b76d0bf7-9950-4eb4-ab69-665498995244" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2158254d-c553-42cf-a3ea-eecd8fde1c19">
+                    <entityRef entityUuid="67ec3f46-61aa-4dee-8b4f-2bf3a1a5244f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7b873b8c-7bef-4da4-a9f5-8083aadd115f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a8689b5b-15a1-4368-a16a-8c25aa3d95a0">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

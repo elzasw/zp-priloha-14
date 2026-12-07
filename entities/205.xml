@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="205" entityType="PUBLIC_ADMINISTRATION" entityUuid="81b4094c-b68c-4b63-84b1-5356be88205e" state="ERS_APPROVED">
+    <revision>
+        <rev>4a5ac3b2-a0da-4884-9320-bc654b3c44fc</rev>
+        <metadataRev>573b44e3-751b-41c6-8006-e6c44aaa224c</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="a1995695-1e75-4494-be2c-a2331e89915e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="1725daa1-b28b-4348-b6cc-b6bc4b990021">Finanční ředitelství XY</string>
+            </items>
+        </part>
+        <part partUuid="d82b64b3-699a-48f1-bdf0-781d64c40f4d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="58b6e6ef-6048-4f5d-ac3e-3c49280f639d">FŘ XY</string>
+            </items>
+        </part>
+        <part partUuid="fa166f7b-2fae-4e55-932d-d606d949274b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="e43217bc-398d-4052-ac71-e71d3775c577"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_30510" type="ZP_PRIL14_SKTEMAT" uuid="d62561c0-eb77-4f32-96ab-13e6acbee0de"/>
+                <string type="BRIEF_DESC" uuid="532ffc81-ed3f-4961-9731-63948007d4c4">finanční orgán pro správu daní</string>
+                <string type="ZP_PRIL14_CHRO" uuid="5eac380c-a1d6-4fde-916d-e74f046c35c2">1991-2012</string>
+            </items>
+        </part>
+        <part partUuid="cab0ad1e-2b50-4d74-87bb-dd479cbc7e7f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="44d6293f-2510-44d2-9677-f89001123902">
+                    <entityRef entityUuid="ba07967d-3f17-4432-8974-14b71d55c6c9"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="11d66b6e-39db-46e1-bb0b-9ed7717a089f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2bb80ed0-a80d-48ac-90ba-060a0cd17c6a">
+                    <entityRef entityUuid="59d49dec-0e23-4127-bafa-c39c580d89e5"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2810c86c-5ddc-4d5a-b737-1330eb77ade4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ec9d3b54-8834-4a1e-a065-dabf5332dc76">
+                    <entityRef entityUuid="748ef1f3-01fa-4e49-b4e8-b6a58f979aac"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3e348e99-4f70-4c0b-99bd-ea942557deeb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f620bfa7-9a3b-462b-8f28-6e80aa1c9c50">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ede3c849-4cf2-49b8-8519-07608f991d63" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7f3a269f-d94a-42e0-a163-ced32dca4e4e">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3ecbe3b1-0386-44f4-b5b1-911d13af9b55" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="25fcc8b7-87b3-4961-8d49-90ec3ecb6fb9">
+                    <entityRef entityUuid="9ace7b96-ba43-4575-91f6-f9f0c91a0234"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c55c4add-49b5-488c-8bdf-d158466695c3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a744eaf7-a699-48e9-99cb-1550cf2178c1">
+                    <entityRef entityUuid="89b1fc6f-21b6-487f-839c-fbd3c236bfbd"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

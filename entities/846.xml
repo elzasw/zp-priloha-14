@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="846" entityType="HEALTH_AND_EDU" entityUuid="bf21a531-1b41-43ec-bea7-3f909e543055" state="ERS_APPROVED">
+    <revision>
+        <rev>cba628df-bdfa-4513-be63-c01a195175ba</rev>
+        <metadataRev>2202ea26-cfeb-4ef2-9d58-2ec8d17b2948</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="a43246f7-e8ed-4248-9de1-749bf2580170" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="978d9c41-ba61-4d68-801f-ccb9fc6bb4fb">Ústav pro choromyslné XY</string>
+            </items>
+        </part>
+        <part partUuid="399ea1cf-f59c-4ed5-8959-7cc5291828b8" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="0e1dc366-3e9c-4bb1-84e3-383efbacacf0"/>
+                <string type="BRIEF_DESC" uuid="c22e5fca-a1ad-4ef1-b205-ee50387b0bb9">zdravotnické zařízení hospitalizační</string>
+                <string type="ZP_PRIL14_NOTE" uuid="1e98f1e4-20e8-4571-96ea-66d1fbe8fb16">zemský, pro léčení chorob nervových, léčebný, pro mentálně postiženou mládež</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="48c13fb9-4b8c-41e6-bef7-4032b05cc74e">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="5fbac31b-ccf6-41c0-b136-e6a96f08becf">psychiatrické nemocnice (korporace)
+psychiatrické léčebny (korporace)</string>
+            </items>
+        </part>
+        <part partUuid="d8e0564a-f0d3-4040-a8d3-768d12728e12" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="10f5c42e-d927-4e9a-a2c1-89618ad242b5">
+                    <entityRef entityUuid="8965c7d9-7932-4dff-9ec9-44f18ff6b970"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

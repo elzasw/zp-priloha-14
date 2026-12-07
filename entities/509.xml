@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="509" entityType="PUBLIC_ADMINISTRATION" entityUuid="c2ed2c84-0170-4a4b-809d-6635c51e2720" state="ERS_APPROVED">
+    <revision>
+        <rev>6ad381e6-f417-4d84-83fd-09f172468eb1</rev>
+        <metadataRev>981c72b6-8868-4115-94f0-e9f23f07190a</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="eb6c16a9-2aa4-423b-8a0d-ea60da283b1d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7d62b4ab-e09b-448c-b1b5-65ff6baa5ccd">Zemský soud XY</string>
+            </items>
+        </part>
+        <part partUuid="1c293561-3471-4bbc-9b25-61e2e2f0fe94" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="cc5fdcdf-e569-49d3-a57a-1f1026a734f5">Krajinský soud XY</string>
+            </items>
+        </part>
+        <part partUuid="80b91817-74b5-47d5-a236-02fc8164e188" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="610c5eb1-102a-411f-aec5-5318b6030daa">Landesgericht XY</string>
+            </items>
+        </part>
+        <part partUuid="5de5768c-64b2-4d45-810f-87b39c4c1a12" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="f178d79f-064e-4d4f-9f30-f1bc5bf3fcce"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_70230" type="ZP_PRIL14_SKTEMAT" uuid="79597522-bdac-4364-ae3c-32c2546b5927"/>
+                <string type="BRIEF_DESC" uuid="8b35883b-428f-4441-bd24-166807dc70c1">justiční orgán; obecný soud druhé instance, ve specializovaných případech rovněž první instance</string>
+                <string type="ZP_PRIL14_CHRO" uuid="e3ca2c27-727a-4943-a6be-725ca0915e2c">1850-1855</string>
+                <string type="ZP_PRIL14_NOTE" uuid="551e57c9-3bab-4e98-9e8a-61624ac96a5b">neplatí pro Zemský soud Brno, Opava, Praha (1850-1929)</string>
+            </items>
+        </part>
+        <part partUuid="5baaf220-74b0-4af7-a015-7c4a39b6707c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="57396d70-a379-4067-9c4d-952f087f8e8f">
+                    <entityRef entityUuid="90f79ef3-829e-4e89-a6a7-e33e5ea5d65d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="786adc09-509d-44a2-82ea-523a904ea149" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="045595cc-0539-40e7-85d3-d004d2097d3a">
+                    <entityRef entityUuid="36f3c283-8b16-45f4-980f-53b0a10d9b19"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1d5894a2-9ec8-46b8-9149-8a9a48ce8ffb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f285ab03-5117-4abf-90bb-e29c8bb050a9">
+                    <entityRef entityUuid="718c7013-4d4c-48e8-ae8f-86b5a41ca65c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8631ff52-7739-46ff-95fc-93b74fc6d9c1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0bc65599-0abe-4286-b280-33c84298b592">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8a02fe9d-2c64-4533-87c8-b0af6da6bc75" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="83692a82-29aa-4446-a48a-53e70b1fd09b">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

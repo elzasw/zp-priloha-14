@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="55" entityType="PUBLIC_ADMINISTRATION" entityUuid="42ee5d37-0346-440b-a2d1-108932827976" state="ERS_APPROVED">
+    <revision>
+        <rev>48695988-3edb-46d0-adda-043908268381</rev>
+        <metadataRev>ce69d9e7-1547-4611-a521-e7b7342eac7e</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="40f0021f-9f9b-4852-b849-cfdd459f67dc" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="98c18aa3-7661-4e6b-bd5b-8f41910588ed">Československo</string>
+                <string type="NM_MINOR" uuid="43e2bc5c-9707-4580-bae0-048250de02fb">Ministerstvo financí. Kontrolní a revizní správa. Hlavní revizor při Krajském národním výboru XY</string>
+            </items>
+        </part>
+        <part partUuid="8e654027-9d82-4b52-b9b5-33238fa8370a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="ec3428ee-eef3-446e-94a3-e87f013a3442"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10300" type="ZP_PRIL14_SKTEMAT" uuid="d492e793-e7c9-4e48-bef5-0ae9a1594226"/>
+                <string type="BRIEF_DESC" uuid="833cc06f-6baa-410d-8e74-e62f85ee377a">regionální orgán dozírající na hospodaření orgánů státní a lidové správy a jimi řízených organizací</string>
+            </items>
+        </part>
+        <part partUuid="3d991d92-a909-40d6-bad5-bd8bf7078588" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5f82448b-8ab2-4056-9eb5-4011861eb311">
+                    <entityRef entityUuid="163d5d47-fe4e-4fee-afa2-9fcd20dcc039"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e06e5dfe-92c2-428f-86da-ed5d0da3f13f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="56fc640a-9d8c-4673-93d8-068b7dd69000">
+                    <entityRef entityUuid="d69c7d67-636d-4ee8-8998-3ad91050aa2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="440fc9d3-b4c3-416e-b526-e6b23cb6ab29" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0b7e7f82-7193-45fb-bb7e-f8815fd002ab">
+                    <entityRef entityUuid="59df2644-31d1-4b08-8182-387962c77bb6"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9d669ddd-5366-4e55-b026-6b5a5bd1a913" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6103112a-8620-4bc5-bcd2-6339e9f36c78">
+                    <entityRef entityUuid="cdcf07e8-97fd-4840-9e05-9f80962823e3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d81924a4-7bca-4423-b9a7-8a1d3f29d1e2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c3ebc285-1cb1-4185-a90c-dbc39189c189">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="43840b72-6d7f-484b-a443-fe3c98082e74" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f62a17b8-0b64-405b-b053-26d01ea2cffd">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f5d1cc36-6406-4894-9fd4-6c3b3c0a521b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2b9f78fb-cc62-4a89-943e-51602dd8e6ac">
+                    <entityRef entityUuid="ba1a7827-fb33-42e3-9c1d-76070585aad0"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

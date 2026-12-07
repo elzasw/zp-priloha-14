@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="777" entityType="COMPANY" entityUuid="f5a40280-2171-4cdb-a202-0b4d460af348" state="ERS_APPROVED">
+    <revision>
+        <rev>8c44edba-0efc-4084-9344-03fabd65ad79</rev>
+        <metadataRev>aafde922-2dc7-4126-bbe5-48e5738674bd</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="c0dab808-da13-4f03-acca-77f47a5737a2" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4bf27c84-7a11-4e7e-9d3a-da08e23a6a9e">Mototechna, národní podnik</string>
+            </items>
+        </part>
+        <part partUuid="8ef95fe0-471b-4ef8-b18b-14322fd60cad" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="4c64d248-b1fb-4d18-adcd-b2966ff2070b"/>
+                <string type="BRIEF_DESC" uuid="6518f0fa-f851-42c0-ac20-a23230536748">výrobní podnik ‹dopsat zaměření›</string>
+            </items>
+        </part>
+        <part partUuid="17671116-5065-4811-a0ce-12e11ffb83eb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="75807e49-60a9-46cc-b9bb-8c6a0386f628">
+                    <entityRef entityUuid="4167f519-c7f3-40d5-8970-869984c8d611"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7daca3da-2044-4c70-902e-e551d453307d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2805fe7a-2ce1-43c3-8f09-cd009ab134eb">
+                    <entityRef entityUuid="85cb79ff-c27a-495c-805d-a3486a881a25"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="04dd0322-3c62-4401-914c-b2b459fa5977" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="caae2d4e-b9f9-434d-abeb-a7f207a784dc">
+                    <entityRef entityUuid="cb0c1a7c-2146-4b4a-9925-dccb98b8444f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

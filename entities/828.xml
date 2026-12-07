@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="828" entityType="HEALTH_AND_EDU" entityUuid="ca516808-47ff-4916-8163-544e2f100c14" state="ERS_APPROVED">
+    <revision>
+        <rev>ee5b352e-6cdc-4d13-be4a-6faca9c5b75f</rev>
+        <metadataRev>2a632ee4-5a90-4428-9bcc-77541eacbd68</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="ba11548e-caf4-4dc7-a7cd-354fe3d7c4a4" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="bd0c9409-40d5-46fc-932e-fe4110dc7358">Krankenhaus XY</string>
+            </items>
+        </part>
+        <part partUuid="c9817461-bb3c-4e5f-9770-d9336a899623" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4bfb1c92-0506-45ba-b9db-3a898a48af48">Nemocnice XY</string>
+            </items>
+        </part>
+        <part partUuid="40ffb64c-f0ec-4531-a852-3cdd9a7eee9f" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="1703b282-2ccd-4399-a0e7-1306349c8be6"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160210" type="ZP_PRIL14_SKTEMAT" uuid="fc8edad5-f184-46f0-bb2a-3b9578b4b412"/>
+                <string type="BRIEF_DESC" uuid="ebe9c372-447f-4eb1-9060-362e56e0dea8">zdravotnické zařízení hospitalizační</string>
+                <string type="ZP_PRIL14_NOTE" uuid="5b6bc602-ff20-4343-9b0f-274bbb1b54b8">Kreis-, Bezirks-, Allgemeines-, Öffentliches-</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="7e88b9bc-9d6f-4f3a-8377-868d6ca6bf0f">nemocnice (korporace), případně druhy nemocnic
+zemské, krajské, okresní, místní korporace
+veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="e3e8ca9d-ebe0-4819-ab98-87f019bb4fd7">fakultní nemocnice (korporace)</string>
+            </items>
+        </part>
+    </parts>
+</entity>

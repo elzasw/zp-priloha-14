@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="239" entityType="GUILD" entityUuid="5ff73455-1d5a-44d3-a731-fc89175f243e" state="ERS_APPROVED">
+    <revision>
+        <rev>568a55d2-9951-44fd-9495-f4d9fdb61738</rev>
+        <metadataRev>eebdab5d-6e72-487f-8ac5-d130f7eb8773</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="7cdb8f78-4641-482f-b3b1-3118fe05af3b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4d163f5a-a2d5-43f5-be40-153da9aa5624">Cech ‹označení řemesla› XY</string>
+            </items>
+        </part>
+        <part partUuid="2db9db68-7c44-4435-9f9b-6308be015679" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ba8b95be-c866-48e9-b6d7-51c4c2ba75a6">‹Označení řemesla v němčině› zunft XY</string>
+            </items>
+        </part>
+        <part partUuid="ac85bb25-c33c-472b-87d7-fe6521b97a4b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="86f3e97f-166d-478f-aec0-1aff3c43949b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_40610" type="ZP_PRIL14_SKTEMAT" uuid="a8cd5a6e-3879-486b-92a9-e39d795b2c12"/>
+                <string type="BRIEF_DESC" uuid="b2d81a0c-9b18-4314-a3e7-47f081c0fc9e">sdružení řemeslníků a obchodníků</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="e8f7ea92-0936-4e4f-a461-3e484f0f925a">cechy, případně rajcechy
+obor činnosti</string>
+            </items>
+        </part>
+        <part partUuid="df47388d-17c9-465e-9fbb-654b6928e6d3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="578675e1-4ad3-443b-8dbb-79d22c34ea05">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

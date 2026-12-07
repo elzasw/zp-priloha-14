@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="317" entityType="COMPANY" entityUuid="b34c99bf-bd88-4d00-a092-e4adcfcd67be" state="ERS_APPROVED">
+    <revision>
+        <rev>0472acfc-db13-4c7a-bf50-b0eea0e9b915</rev>
+        <metadataRev>e4ba9290-e16e-4de7-9ff5-0596021e286d</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="fc50ce02-daa0-492c-b7ab-7ba4618c9e80" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a6c5c334-9154-45bb-b5ef-d79856103ec2">Drobná provozovna XY</string>
+            </items>
+        </part>
+        <part partUuid="6f025b73-6688-485d-8283-806bf46cafab" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="19a5fc49-c6f9-4d57-aea4-87cd75a664fd">DP XY</string>
+            </items>
+        </part>
+        <part partUuid="4a4ce162-39fa-40dc-ba34-7d3aee8894e4" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="b0e277c9-f94a-49af-a636-a46f25016e1c"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_50640" type="ZP_PRIL14_SKTEMAT" uuid="02890bdd-4bea-4271-bf1f-67cf16c4d017"/>
+                <string type="BRIEF_DESC" uuid="08c7e74e-a4fc-47e6-92a4-62e449e9e968">zařízení zajišťující drobné služby, ‹popř. specifikace›</string>
+                <string type="ZP_PRIL14_NOTE" uuid="88ebf8d8-f06d-4d29-b539-80e6d2fa0066">do charakteristiky popř. doplnit konkrétní zaměření</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="6c504203-e7a7-4801-bb8e-5419e819fb5f">Drobné opravy a služby, DOS</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="0e0a9df3-b44a-4e65-844a-46ef8f06fad1">drobné provozovny služeb (korporace) u komunálních podniků
+provozovny (korporace) u soukromých
+podniky zřizované územní samosprávou + případně lidosprávné korporace
+opravny (korporace), případně jiné podniky podle oboru</string>
+            </items>
+        </part>
+        <part partUuid="06469ed9-02e3-4d49-8db7-94e89686c9b1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="dfcde5d0-32a1-4f89-b1e7-93f90db888ed">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5079dd22-192a-48fd-ae4e-cbb437fddd60" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4c0b28fc-2317-4282-885d-58969aa5c97b">
+                    <entityRef entityUuid="00587091-b4ba-4de0-99a0-f27130ab9545"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c8dca08c-5ca1-4b5d-a3d2-a8d6a33a4be0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="58eb6b3f-655b-4d21-9424-1794bd2bc078">
+                    <entityRef entityUuid="dd986be1-bac0-47c2-937e-d54ed4d2c8cc"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

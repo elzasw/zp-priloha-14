@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="306" entityType="PUBLIC_ADMINISTRATION" entityUuid="bbaa0e33-c7db-4280-bd18-b00835aa2598" state="ERS_APPROVED">
+    <revision>
+        <rev>e27f0c29-8a5a-482f-abbf-6aa2a4d3f165</rev>
+        <metadataRev>ca8550e8-ffe3-4142-a9db-98d9539d4940</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="71928b88-be63-4d07-a7b8-a2297349d193" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="5b282020-ca63-4c2f-8345-0667b8c96de4">Internační a sběrné středisko XY</string>
+            </items>
+        </part>
+        <part partUuid="13dee094-6dc3-4ee7-8200-a04d3542fed1" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="0a1a85ea-1847-4c7c-bcc1-7792bfb46d8f"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_50500" type="ZP_PRIL14_SKTEMAT" uuid="f07b1b78-e463-4f1e-a486-479d6ea085a0"/>
+                <string type="BRIEF_DESC" uuid="6e059560-b43b-4b6f-9124-4b39c1bda6c0">zařízení sloužící k zajištění a odsunu Němců</string>
+                <string type="ZP_PRIL14_NOTE" uuid="8ef225c5-4e0d-481c-8e2a-88e960adafd3">nejedná se o samostatný fond</string>
+            </items>
+        </part>
+        <part partUuid="9f432e8d-5843-470a-9c1d-2e121db2b24f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b69c26cd-a669-482e-830b-92b0ab79050d">
+                    <entityRef entityUuid="a1bec878-b922-4c3d-8352-5244c567bf9c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="18b30af0-ed1d-48b0-bef1-4fc9ca892120" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="22fde272-391e-40df-8970-142ac992c25b">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

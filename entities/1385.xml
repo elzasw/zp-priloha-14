@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1385" entityType="CLUB" entityUuid="fb69c333-8e3b-4234-8854-84242f0e889e" state="ERS_APPROVED">
+    <revision>
+        <rev>a3530349-3479-45f6-853f-90c6fe87b5b7</rev>
+        <metadataRev>fd7cea05-3b93-4d10-9859-b93e81ccd43d</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="e2457c92-1650-4916-8781-4eba7a3a03ca" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="fe6914dd-f045-44f3-854b-1f3f5ea50f63">Československý červený kříž</string>
+                <string type="NM_MINOR" uuid="3b126622-9459-45de-a0e7-85c7ff561a9e">Základní organizace XY</string>
+            </items>
+        </part>
+        <part partUuid="542c4a30-6f0c-47a6-9372-168d3911326d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6c1f569a-a5b2-443d-b4ad-9496ae39a78a">ZO ČsČK XY; Československý červený kříž</string>
+                <string type="NM_MINOR" uuid="e3d05b3d-507a-4600-bbe1-aeda55233c22">Místní spolek; Okresní spolek. Místní skupina XY; Místní skupina XY</string>
+            </items>
+        </part>
+        <part partUuid="2d31cb40-b607-4332-9878-1a128102e85d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="fec90dbf-aa5a-47ed-b358-1fdfe17f2b06"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_210800" type="ZP_PRIL14_SKTEMAT" uuid="bf8df690-d62b-4112-9499-ca9ab2be8f27"/>
+                <string type="BRIEF_DESC" uuid="185b6cb1-66b9-4a22-a4cc-6110d64fcd41">místní organizace zájmového zdravotnického sdružení</string>
+                <string type="ZP_PRIL14_CHRO" uuid="76bf40c3-c132-4aa8-8d07-696780ae8821">1945-1992</string>
+                <string type="ZP_PRIL14_NOTE" uuid="97e1702b-12cb-456c-af62-6d8af3bfac6e">místní skupina 1949-1953 tvořila část entity "Československý červený kříž. Okresní spolek";
+Místní spolek - datace použití jména: 1945-1949];
+Okresní spolek. Místní skupina XY - datace použití jména: 1949-1953;
+Místní skupina XY - datace použití jména: 1953-1974</string>
+            </items>
+        </part>
+        <part partUuid="2f66eb06-4445-4925-b9a3-f0d6f2a4c4f0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="10104057-c627-4150-a6bb-994c6b611dff">
+                    <entityRef entityUuid="83de73bd-eb29-4e13-b7b4-6b206ce6e0fe"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="625dd6db-e4a0-40d9-be38-763d48078910" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="cdd4fa98-490d-4cfe-b305-8a6f9b14869c">
+                    <entityRef entityUuid="0edd2e57-0139-4042-aed3-357b86b3f4d7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5b4305c8-35cd-485e-8ec7-d7458608be73" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="57c55e36-f57a-4fee-bcc9-feaf6439a317">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="aa90ff5a-3f9e-4005-9728-70fb8cd15a6d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="67015836-e98c-45d0-9809-28edab650c4a">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d43808ea-0689-41d2-b78a-16f9affd743b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5cd382ee-279a-4001-9e9a-09f266574335">
+                    <entityRef entityUuid="a490f901-bb8a-45ba-93ce-292a0976f48a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ddc46f5a-7559-4ba2-9f80-02b5368dc0eb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3989ba48-2d1e-45a1-b7e1-ff13df640845">
+                    <entityRef entityUuid="23e17da8-4f62-4074-a2b3-91839f286287"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

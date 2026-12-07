@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1478" entityType="HEALTH_AND_EDU" entityUuid="fd9543ad-e564-4b71-9ee5-7aa1209dea78" state="ERS_APPROVED">
+    <revision>
+        <rev>35404672-010a-4542-bbb9-4fbc4043e9d8</rev>
+        <metadataRev>c28b2a75-005c-48cf-8839-19abb277eb01</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="8c4ec18e-8d80-4c32-aa52-7f6579a1dde5" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="65d7e2cb-7000-4e21-b1b6-b9aaa0a17f11">Akademie věd České republiky</string>
+                <string type="NM_MINOR" uuid="fd57471b-6374-4c1d-976a-a33468d9143b">Historický ústav. Pobočka Brno</string>
+            </items>
+        </part>
+        <part partUuid="37be4738-dae2-4c7d-b40c-02f6f080a4c0" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="1306abf3-f85a-4f69-91bd-6b76f31b0051">Historický ústav Akademie věd České republiky</string>
+            </items>
+        </part>
+        <part partUuid="676781b9-0758-4352-a32e-ebf759f39935" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9ec10f6a-341d-4e74-9a41-f66ad5cb3592">Historický ústav AV ČR</string>
+            </items>
+        </part>
+        <part partUuid="5ab44eb5-4955-4a5b-8c41-f2cee192ad45" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d9650925-8ee1-4910-82fa-6c5ce92fc18d">HiÚ AV ČR</string>
+            </items>
+        </part>
+        <part partUuid="6b8de629-248d-4a9d-9c15-25f875586cac" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="37e72307-77f9-4dcf-b0c7-d3109e06c3c7"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_240100" type="ZP_PRIL14_SKTEMAT" uuid="8e03062a-6f4f-47bc-9ac7-ec27767d2963"/>
+                <string type="BRIEF_DESC" uuid="24e3f1a2-566e-4a50-b335-1ed648ca0330">vědecká instituce v oblasti historie</string>
+            </items>
+        </part>
+        <part partUuid="13408067-d056-4910-b3d9-272268f83927" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="53eefe0a-383a-410a-83c6-800fa7db7ffa">
+                    <entityRef entityUuid="c2365411-f994-4e78-9a0d-58db1a24839a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="917c87cd-1ff0-4f17-a34b-22fe17dea79b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="090c9792-8334-4b9b-9390-b60447f34fad">
+                    <entityRef entityUuid="569583e8-58e8-402b-bd5c-af9213562b2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="52512b69-9a5b-45a6-9d52-02fddc72a83c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5be47b81-6c88-4d8f-8289-fbe94dc4ec3a">
+                    <entityRef entityUuid="b52b3158-ffa6-4763-bfcd-630a34b14a71"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="294be267-398e-4f2e-a206-aab4c4c542f9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="330e9db4-383c-4364-a908-213121229089">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="cf96ccd6-a8a2-47ae-b91d-94094127a623" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="50539def-cc2a-4b66-89f9-5840cccc3a11">
+                    <entityRef entityUuid="f562fbbe-3b97-44f4-93c2-6f77bb99679c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1bf661c9-972f-4638-93d9-d83a017a6987" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a07515ac-ff11-4db2-823e-92670b249db7">
+                    <entityRef entityUuid="34b6a01f-8c1d-4fde-bc95-7a20fb457f4b"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

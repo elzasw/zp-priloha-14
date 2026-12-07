@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="785" entityType="COMPANY" entityUuid="83b61079-0a33-473b-8055-cb364c277d56" state="ERS_APPROVED">
+    <revision>
+        <rev>9fdad816-5fb9-438b-baa9-abb9d8810da6</rev>
+        <metadataRev>8db34665-5c63-48a6-932f-ef50ba209c36</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="37190f01-0ac4-4e49-aefe-390cb6b1ad8f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9ec534df-3b5c-4b82-8f81-037cd8607fb4">Cihelna XY</string>
+            </items>
+        </part>
+        <part partUuid="3518730b-1284-4366-b098-2ca6a01ed71e" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="8f262470-d58e-497c-b0d1-5248b8a0ad0b"/>
+                <string type="BRIEF_DESC" uuid="85c161b0-067f-4740-88a0-09f504463f4d">výrobní podnik v oblasti stavebnictví</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="ca4ba6a2-6c6e-494e-8d1b-47ce125439ef">cihlářský podnik, cihlářský závod</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="1aebc0e7-6876-4ee3-bacd-d5ddc034a308">soukromé podniky, případně další druhy podniků (státní ad.)</string>
+            </items>
+        </part>
+        <part partUuid="a02cbe72-64b7-4895-8804-4c971a15eb10" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="964676ab-baa7-478d-8c16-43c01680051e">
+                    <entityRef entityUuid="ebe77a5d-10b2-43c0-90ab-1be6d2fa5af3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d297c35d-db1a-42d3-ab7f-24c224abcf96" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fe71d551-c642-447d-9c4e-1795a595c601">
+                    <entityRef entityUuid="8ca1f197-c07a-4134-9efc-943ffe4b2e5e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

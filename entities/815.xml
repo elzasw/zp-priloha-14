@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="815" entityType="COMPANY" entityUuid="dd16afeb-1a88-49aa-85f7-7de41a4b4f22" state="ERS_APPROVED">
+    <revision>
+        <rev>7a751097-2e76-4af1-ab81-615bc38be0ca</rev>
+        <metadataRev>20a046ca-ba49-40c7-b617-7e5952231b11</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="f8980026-7b55-4edc-bb5b-0194e457592a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a8aaef6a-54b6-4ac1-9a82-0522269cf5f8">Banka AB XY</string>
+            </items>
+        </part>
+        <part partUuid="0f5e9364-39db-41fe-92bf-a3f9edad208a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="5393d6e3-8851-4501-ad01-388586b1e02a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_152010" type="ZP_PRIL14_SKTEMAT" uuid="29b2c34d-ef66-48b5-8c78-f038647bf1e8"/>
+                <string type="BRIEF_DESC" uuid="a20f7e8f-6246-4433-af93-1b7ef41fa3bc">peněžní ústav</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="13577327-fe4f-46c7-9408-c585ebdbab7e">banky (korporace), případně druhy bank</string>
+            </items>
+        </part>
+        <part partUuid="9406bde2-4808-484f-a2cb-6872e4d0ed95" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9b58008d-5fbe-4e25-91f9-d501793f40e0">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5ae5790a-a30c-4885-aeb0-258a2c2f8c1b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7099dbcf-0f1d-40ae-9bf7-741f68d5c8d2">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

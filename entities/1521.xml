@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1521" entityType="CHURCH" entityUuid="623c3f51-0a17-4798-ab24-f28f1436185c" state="ERS_APPROVED">
+    <revision>
+        <rev>f42c92c2-b68f-4068-af0f-d80dc9b855ef</rev>
+        <metadataRev>edc4612e-47e2-425b-9dda-340e4e999341</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="9a3ca2ad-be61-4a93-855c-fe3e3dfd9822" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0dd535ca-284c-4a15-85b3-57690df6cd56">Benediktini</string>
+                <string type="NM_MINOR" uuid="da7bb09c-c5ba-4c91-a250-62d065f2e8c1">Konvent XY</string>
+            </items>
+        </part>
+        <part partUuid="2780c02d-8398-4a72-88ee-c8b66db70d84" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="98fde0e0-eb10-4c4b-bb57-0383ac794474">Řád benediktinů; Ordo sancti Benedicti; OSB</string>
+                <string type="NM_MINOR" uuid="986a518b-031f-4ab3-b135-6cca9f35940d">Konvent XY</string>
+            </items>
+        </part>
+        <part partUuid="674dcef4-95a3-4a78-b21f-fa3cbc537731" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="9fd5d1ae-abb6-472e-b813-00b989b0b6b0"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250150" type="ZP_PRIL14_SKTEMAT" uuid="780ded28-a267-46de-8143-5c22a42a783e"/>
+                <string type="BRIEF_DESC" uuid="44e11ed1-57f4-4ae1-9c04-011b675499c4">organizační jednotka řeholního institutu</string>
+            </items>
+        </part>
+        <part partUuid="00fd25d7-0f95-40f5-806f-5586792b0f65" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7c7aa9ba-3da2-4fc5-9718-b9f4d5eb4c54">
+                    <entityRef entityUuid="f5438816-123b-47c5-8a30-4c0aeee0415a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="003516b4-f4b9-4f8d-81d3-3caa609771d6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fb2c85b4-808f-45de-bbf6-37aad9b35aab">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ddea5359-2e91-4410-8049-025a707091ff" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ad7a6ed4-1384-46e6-a756-908ef300921c">
+                    <entityRef entityUuid="724ca7c4-e049-43bd-97ce-49ed422b5370"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

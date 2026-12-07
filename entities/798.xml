@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="798" entityType="COMPANY" entityUuid="b9bf728e-5f27-4f88-888b-7ef83527377e" state="ERS_APPROVED">
+    <revision>
+        <rev>9fe3082e-3fc4-4193-a26f-76f8cbd3e049</rev>
+        <metadataRev>49b57c41-bb0a-4a87-834f-e4c54b1c0cad</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="4e737a59-1601-427f-9d97-ac10980fe4ee" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="76868d2a-3413-4c1c-bdda-2e466d0def2f">Okresní spořitelna a záložna XY</string>
+            </items>
+        </part>
+        <part partUuid="daab3c2e-4580-44bd-8eb1-f0fc3a49afd8" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="092b8188-f43b-4d89-a468-e9bb6d12d880"/>
+                <string type="BRIEF_DESC" uuid="826c1d47-0419-4291-91e1-f1f363cc198e">peněžní ústav</string>
+                <string type="ZP_PRIL14_CHRO" uuid="35f3921b-043f-4303-824c-45352e62fc9c">1948-1952</string>
+            </items>
+        </part>
+        <part partUuid="74b1fb08-7c42-4d94-90a4-398e01d22e92" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8ac0d171-ff67-43cd-a3ee-7fbc60a2b098">
+                    <entityRef entityUuid="9a38c5b2-a96f-42d1-b666-2285301ebd34"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2b2dbb14-d14c-45bb-b3aa-c5f82c39a7e0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e04bafdb-5276-4162-bd6d-496123d1e472">
+                    <entityRef entityUuid="82b787d3-2ee3-4eec-9d14-bd5228a34169"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="857af299-a6ba-43de-9e6d-c22c3c9b37d3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="732a6cdb-2425-41c2-a0a4-b8c951364434">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a3d65480-1ac1-4eb7-89c7-ba6c2ab513da" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="dceb2f3e-6620-433e-9332-763499b30e30">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3529a10b-378f-4064-a1d1-ee730f01abce" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e2758068-c748-4b63-9700-04fadc11ae0f">
+                    <entityRef entityUuid="bcb6c3ec-714b-449b-adf4-637246946266"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

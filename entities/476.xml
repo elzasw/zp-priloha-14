@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="476" entityType="GUILD" entityUuid="78058cb3-aeb9-4c5b-978f-2d91e01ce27a" state="ERS_APPROVED">
+    <revision>
+        <rev>a782ef18-d163-4852-8a09-15102f7f831a</rev>
+        <metadataRev>05885290-e38e-4572-b68d-d62c5ffc3f74</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="de39157d-7ec2-46f2-b811-08a0c33c62c9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7ea43a79-66d9-4cc7-83b3-0bb1918fee10">Gauwirtschaftskammer AB</string>
+                <string type="NM_MINOR" uuid="c094d4b3-25aa-4c88-b9d1-e3ee1c3d176e">Abteilung ‹doplnit podle oboru›</string>
+            </items>
+        </part>
+        <part partUuid="bb4a8dd0-ce97-412f-a8ad-7839214926da" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0067bc82-2a29-4d97-a602-1fcd9bdc587e">Župní hospodářská komora AB</string>
+                <string type="NM_MINOR" uuid="979595a8-0e2f-4376-beea-044b499aecdf">Oddělení ‹doplnit podle oboru›</string>
+            </items>
+        </part>
+        <part partUuid="b2b50585-8e23-407a-ba74-c9aaace923b1" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="0f6e79c0-6649-4355-99dc-8d367d4e2a98"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60700" type="ZP_PRIL14_SKTEMAT" uuid="060c12a2-74f9-4f10-8b33-1d456666db9e"/>
+                <string type="BRIEF_DESC" uuid="ef3d0ca2-800c-4c6d-9dca-0352b1d7b790">profesní sdružení podnikatelů</string>
+                <string type="ZP_PRIL14_CHRO" uuid="172b79a4-927e-4b9f-ac00-2f464732c573">1943-1945</string>
+                <string type="ZP_PRIL14_NOTE" uuid="faff5c52-cdc8-4f8d-8709-10326e1dc80b">chronologický doplněk se vztahuje ke sdružením na území Říšské župy Sudety</string>
+            </items>
+        </part>
+        <part partUuid="6899234b-3460-4e7c-95b9-cc297ede78de" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="03adac1e-aeee-4893-9a62-b2ba04b72b74">
+                    <entityRef entityUuid="1e73b3e4-2cf8-4b89-996f-a14a8ad93160"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9291901b-a821-4375-a670-f82948039c9c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="85a6c954-e304-4ef2-abdc-22f23849cc3d">
+                    <entityRef entityUuid="32c1d7b5-d679-4cb3-aa0e-c1f556de2f7b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d6939ac7-5d3a-4d4f-87f9-79f06c5df172" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="38194915-a4d3-4efb-b821-bfa7c4dc051e">
+                    <entityRef entityUuid="4e7cdef2-757c-4248-8752-c0623f79f728"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="791a1ec4-460c-440f-85f3-0451f08374fa" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="21137a06-731f-4bb6-bff6-c9fb7f49c827">
+                    <entityRef entityUuid="fad16036-19e7-4d8c-a6e1-b8c75c636825"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a343025c-d4f3-445a-a52e-d87ed7d4941f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1376fd2e-440e-4948-b20a-7370e2e815f6">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

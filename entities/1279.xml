@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1279" entityType="CLUB" entityUuid="6a811278-2702-4061-b783-f1ad3a386c60" state="ERS_APPROVED">
+    <revision>
+        <rev>8707d300-ced0-43d7-b043-284a17772619</rev>
+        <metadataRev>819dc76e-dbe8-437f-931d-502d02710ed7</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="11d2a8a1-8a3c-43d7-9abf-18304124cf4a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6234c8dd-1a06-4438-87e2-71df7adeb93a">Národní garda XY</string>
+            </items>
+        </part>
+        <part partUuid="66ac235b-44b1-49a5-842a-4ba2c4edfe6e" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="96e29eea-8a4e-49ba-a9b9-2f2bb51af725"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_200800" type="ZP_PRIL14_SKTEMAT" uuid="2ea3ccf4-095a-48e8-9434-1a4ca1d1e407"/>
+                <string type="BRIEF_DESC" uuid="9c765592-af22-4df5-a640-cd892d76dad1">místní organizace domobrany</string>
+                <string type="ZP_PRIL14_CHRO" uuid="76bad2b4-4fc1-4c01-b8cd-5ff21944974c">1848-1851</string>
+            </items>
+        </part>
+        <part partUuid="f2b4023f-9ea2-479d-b54a-f120f541f8e8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="48c98c45-2cc3-4c10-a723-3e6b1ea7a49b">
+                    <entityRef entityUuid="aee43976-cdf9-4c2b-a7a7-4913dc5013a4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0be7ee68-b745-4a49-984e-08da8987caad" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="62da6294-4a4c-49f4-8b28-e28cac1db454">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="db57b5ff-cad7-45bd-be6b-16b847bffeb8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="89a08ca0-96e3-4eae-9ef7-19b419eb289e">
+                    <entityRef entityUuid="9a218b41-b83b-4135-a46d-0a8201a7be4a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

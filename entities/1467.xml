@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1467" entityType="CLUB" entityUuid="3a088c2b-55b0-403d-9397-d4fe253cbfd8" state="ERS_APPROVED">
+    <revision>
+        <rev>8f908446-84e5-4361-9529-0cb04380fa0b</rev>
+        <metadataRev>37560a7b-1727-4631-bbe8-5fc84d0cd104</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="8191a33e-d2b8-437c-914f-5fc9376f7b58" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d1c59c3e-d1cb-440d-9f05-97fb88736a43">Oblastní charita XY</string>
+            </items>
+        </part>
+        <part partUuid="8c5685ba-de60-411e-8a7c-2b3a492e9c1d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="d542c098-0dc3-413c-9dc9-8148ab8bb23a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_221200" type="ZP_PRIL14_SKTEMAT" uuid="16d75dbb-b6f9-48de-91af-c3942f858bc7"/>
+                <string type="BRIEF_DESC" uuid="9b6bf120-cb15-419b-a688-d2a44e8fe405">regionální organizace sociálně-podpůrného sdružení</string>
+                <string type="ZP_PRIL14_NOTE" uuid="1de34dd3-745a-4c02-a904-a0ba02b0872f">jen pro organizace s právní subjektivitou</string>
+            </items>
+        </part>
+        <part partUuid="9a795708-7b56-4d83-a47a-f12db7934674" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f88c15f6-d9f9-4940-ac52-59447bea3140">
+                    <entityRef entityUuid="cefd784b-b2e0-4259-94a4-c1504185e7b5"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="399d8477-1653-42a9-9650-2f1e783ab8e2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e7f4fd38-28fe-47cd-9a52-1fcc9d8a6955">
+                    <entityRef entityUuid="748ef1f3-01fa-4e49-b4e8-b6a58f979aac"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c98a9db3-40fb-4d27-a4b3-5e689f9e8766" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9253dec4-2e0f-4157-b5c5-567c9b1db7d1">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

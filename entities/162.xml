@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="162" entityType="PUBLIC_ADMINISTRATION" entityUuid="19b2a8ad-0096-4372-a00e-4d1329e20d1a" state="ERS_APPROVED">
+    <revision>
+        <rev>cb7e81ca-cda1-4fa6-bde7-f46d38c5582a</rev>
+        <metadataRev>cbb1b593-115a-4c17-8f3a-4a6d6a518c92</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="d2bf0521-a8be-4323-b260-f9e272e6ba1b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f573259e-8bc0-4ff4-9c9f-87c26aca94f0">Oblastní státní meliorační správa XY</string>
+                <string type="NM_MINOR" uuid="1d3cb4c9-beff-4e2f-9d45-e3733e893a36">Pracoviště XY</string>
+            </items>
+        </part>
+        <part partUuid="e0c5cb7c-36be-4064-a638-5a04e2198f1b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="841410d0-ad3c-454a-a6e5-ca3882832062">OSMS XY</string>
+            </items>
+        </part>
+        <part partUuid="d88941c1-7c8f-4713-934d-9c934b1ed244" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="703e1ea3-b617-46e0-a49e-b1557d966cb6"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20500" type="ZP_PRIL14_SKTEMAT" uuid="9fb4ef15-18e1-46e4-ade1-f8e998b7b8a1"/>
+                <string type="BRIEF_DESC" uuid="f945a985-e4e4-4f94-b0d2-aca3bad94e6a">orgán pro správu drobných vodních toků a meliorací</string>
+                <string type="ZP_PRIL14_CHRO" uuid="93646d27-9b40-4081-bdbb-093f6e5fcc67">-1989</string>
+            </items>
+        </part>
+        <part partUuid="bb276946-9c7f-4283-b232-30482936a3ca" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0892d702-b542-4c9f-9575-0da1a4278ad1">
+                    <entityRef entityUuid="4dbbff5d-f070-43f7-b35b-2ebe28fefd7e"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ba42c906-19d6-404d-9fa1-bea9d189370f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0d33d8b3-303f-41d6-b1b6-f1207364dd1c">
+                    <entityRef entityUuid="748ef1f3-01fa-4e49-b4e8-b6a58f979aac"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="974c456a-074b-4965-bb3e-dc337fbea5c7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5632c4b0-18e5-44c9-a4e0-baa075c6a03c">
+                    <entityRef entityUuid="6b872951-4050-4dc5-b9df-565dc3a3ee87"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="69d8997b-8f01-47c5-b5ed-cc39da771474" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d438f319-052f-46a9-bd65-18bba92df08f">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

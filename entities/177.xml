@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="177" entityType="PUBLIC_ADMINISTRATION" entityUuid="89aaf12b-a728-4729-9bcd-34ce77568389" state="ERS_APPROVED">
+    <revision>
+        <rev>bf7adbd4-0fe8-4873-8911-81a5c72377c0</rev>
+        <metadataRev>9b5b5ed1-d5f0-4f20-8269-338fd07c0e81</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="16769301-f655-4f64-b109-a7a4f177e34c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="72f85c9b-4840-4e88-b93d-837703290504">Okresní ústav pro bezplatné zprostředkování práce a služeb XY</string>
+            </items>
+        </part>
+        <part partUuid="a51e0e35-28df-46fe-902d-94d67dc8d5d7" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="e6edf5e2-2595-4302-a38d-56e11dc2db28"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20810" type="ZP_PRIL14_SKTEMAT" uuid="f321ae06-a5e7-4967-a985-61fd5852f2b3"/>
+                <string type="BRIEF_DESC" uuid="48cc0bd7-3691-48d5-be89-7de8c1971dbb">instituce zajišťující zprostředkování práce a služeb</string>
+            </items>
+        </part>
+        <part partUuid="2a85d706-5fc9-444a-891a-b27ebcfb3d5b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b8bf4bd1-6fee-453e-b1ad-dd94e0c7425a">
+                    <entityRef entityUuid="158087ba-fd6c-4943-92ea-2308c7ccc34c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="83540765-5a90-4b1c-9c87-f36f1de05f1c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f07bb04f-dfce-4a0b-a581-a6c38d629f0d">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2198e98d-13fe-4da4-a1d1-1e069065ba3c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c8133849-ed8e-4308-b1cd-596731452dac">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

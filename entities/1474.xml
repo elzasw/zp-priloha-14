@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1474" entityType="CLUB" entityUuid="ff80f08e-7053-43b6-bb40-b5bee8bb7d6a" state="ERS_APPROVED">
+    <revision>
+        <rev>39c710cb-6fff-4f5a-8fd3-5d63b78bfb37</rev>
+        <metadataRev>7f438757-8f9f-4050-b9c9-63a53b9fa1d4</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="7c1508d5-8a38-4829-b788-4914b327c4dc" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a284fb09-75fa-42e2-b63b-d993fed4f6c9">Heimatverband Kreis Tetschen-Bodenbach</string>
+            </items>
+        </part>
+        <part partUuid="7a631059-4bb7-4d3b-95ce-abddc083e2de" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="90f6af4c-94d0-40a5-b9c8-dd9d3eea98c0"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_230000" type="ZP_PRIL14_SKTEMAT" uuid="1c608be5-0a28-43e1-8c1c-33f273af8fdf"/>
+                <string type="BRIEF_DESC" uuid="ce6fefb2-90b1-49cb-878b-3e26a0f2cc27">zahraniční krajanské sdružení</string>
+            </items>
+        </part>
+        <part partUuid="d99c6817-c579-4a7e-9375-0c49187fdd80" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bd20411f-f919-49ed-baca-bc323b8caa56">
+                    <entityRef entityUuid="fcff895f-90b7-416d-9c6f-1c0bfacd2cfc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0273e198-b434-4938-95ac-21ecd2872e08" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5415b188-d360-4198-9118-301a07f0efb4">
+                    <entityRef entityUuid="8b680a93-edfc-46d3-8100-eaee27144e90"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6e5b6925-5422-49e3-bef0-37c4573ec811" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b1c4da2c-2ca4-48b5-b0c1-cb1f1836c4a0">
+                    <entityRef entityUuid="6d97ca75-9227-4ab0-b0fd-9a0384ef9abe"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3098fb58-a91a-4de0-8b02-600f6d44cb6a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="30ad9276-8a49-4578-8087-188eac146f75">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

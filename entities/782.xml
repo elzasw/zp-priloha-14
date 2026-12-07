@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="782" entityType="COMPANY" entityUuid="5992a497-9a92-425f-b31b-10b51b62cb57" state="ERS_APPROVED">
+    <revision>
+        <rev>4188cf9c-6e71-43cf-8f8a-05127f51e0a1</rev>
+        <metadataRev>47e63cc3-56ab-4a06-aee2-7ab4d76914b5</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="7ef81f4f-9f4d-4aa3-aa96-2e0ac4932ebe" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="67a039a2-3c6c-4c0e-b18f-0d989e604c87">Restaurace a jídelny XY</string>
+            </items>
+        </part>
+        <part partUuid="fed28af1-410b-44e5-9a8d-94b71bed8ba6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9133b64c-0609-4ba2-ac50-ce3ffc478f81">RaJ XY</string>
+            </items>
+        </part>
+        <part partUuid="6d865b7f-cd87-45bf-a2ef-bb69b9e46b36" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="7b0fcec1-6a77-4098-9b24-2b13de5f3984"/>
+                <string type="BRIEF_DESC" uuid="9e365c95-dbda-4cbc-98d5-8e2dd8225590">nevýrobní podnik ‹dopsat zaměření›</string>
+            </items>
+        </part>
+        <part partUuid="d69de383-1762-4c63-b175-cc3ddb0cb636" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f7f59a14-26ac-40c6-8e5f-23fb9345b4dc">
+                    <entityRef entityUuid="912a4621-c0b1-4b48-bcff-c520a35d3644"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="41ba86f7-1d64-4b80-9bc1-21429d9cdb9c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="152d6aed-666c-495a-acf1-9807b4645bb1">
+                    <entityRef entityUuid="cb0c1a7c-2146-4b4a-9925-dccb98b8444f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ac111267-ff1a-4eb5-9bdb-5b4b21fbca3b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="dc0ec867-937e-4490-bc11-2738830b6d7c">
+                    <entityRef entityUuid="00587091-b4ba-4de0-99a0-f27130ab9545"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9e699ab0-eb9d-46dd-887f-7850f29e8748" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="cad90b3b-edb0-4839-817e-7414b021b6e5">
+                    <entityRef entityUuid="71eea46e-95cc-41d5-bc80-298c99b12e93"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

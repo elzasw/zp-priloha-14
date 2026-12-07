@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1102" entityType="POLITICAL_PARTY" entityUuid="79141feb-ff78-473c-a1f4-af191ce7bf2a" state="ERS_APPROVED">
+    <revision>
+        <rev>9bf86fd3-dcca-4db3-ba67-ebb9a92a527e</rev>
+        <metadataRev>dee38b8b-c1a9-49bc-80ff-cc92dd1655a9</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="bd8a8f8a-7d5c-407e-b1f1-e7ed8a851def" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="710e6767-3d07-4c70-8dab-f9b42a705c69">Český národně socialistický tábor Vlajka</string>
+                <string type="NM_MINOR" uuid="59117939-becf-4813-9524-f8db45aecb2a">Župní vedení XY</string>
+            </items>
+        </part>
+        <part partUuid="a53da7d3-4d72-49fb-8064-331d01ccbad0" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="246c9049-80a2-4576-93a5-8e131d2f1338"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_180600" type="ZP_PRIL14_SKTEMAT" uuid="456ce977-d75a-4d9b-96ee-84f704dc41ee"/>
+                <string type="BRIEF_DESC" uuid="9780d8ec-ac9c-4a5d-ad4f-09aee7af54dc">regionální organizace fašistické skupiny spojené do jednotné organizace v letech 1939-1942</string>
+            </items>
+        </part>
+        <part partUuid="15a422a9-be34-48d5-bd2e-c584d2ab4f66" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="18316ab0-ebf4-4595-9a81-278a387a30be">
+                    <entityRef entityUuid="0b79e04c-72f9-4f56-9741-abacda87cce7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="645c9cde-9518-4ed9-8231-3193a0527fd4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="67234d56-ff0e-47e2-aa27-c48cf015163e">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="19c88585-6457-434f-a879-214c1997e2d7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5b3162ac-a775-40d5-b439-fb1a8bd1f4f2">
+                    <entityRef entityUuid="32c1d7b5-d679-4cb3-aa0e-c1f556de2f7b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1d99b443-bcbb-4a50-81d3-b4d4adfe168f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="933e1246-4ce0-41df-a508-eee4055150a5">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

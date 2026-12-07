@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="525" entityType="PUBLIC_ADMINISTRATION" entityUuid="898de4b7-da05-4d27-9772-8caf48105a80" state="ERS_APPROVED">
+    <revision>
+        <rev>62f111af-f525-44ed-bdb5-fd8909f7741e</rev>
+        <metadataRev>2dafd979-acf7-481e-9701-3c383dd85666</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="f75baa8e-d226-444b-8eb6-f9716d8c50db" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="335146b9-e75a-4b9f-be16-d36749366c06">Městský delegovaný okresní soud ‹civilní/trestní› XY</string>
+            </items>
+        </part>
+        <part partUuid="1b0b5839-a889-461b-8e49-a3cec7e39cfa" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="31b54529-26ed-4db0-83e5-c3db91e96f80">Städtischdelegierte Bezirksgerichte ‹für Zivilsachen/für Strafsachen› XY</string>
+            </items>
+        </part>
+        <part partUuid="9cd3802b-8d76-49eb-a221-13e92ab4d031" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="a076a82b-f60d-4d3b-8151-5da675f1a5f4"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_70240" type="ZP_PRIL14_SKTEMAT" uuid="4f865c18-4bd6-4770-bb09-f544eb603cce"/>
+                <string type="BRIEF_DESC" uuid="684c2e86-a09e-4e19-8314-e432fb4d846a">justiční orgán; obecný soud první instance</string>
+                <string type="ZP_PRIL14_CHRO" uuid="6593fe85-91db-4693-ae7d-1d963ea2d850">1855-1897</string>
+                <string type="ZP_PRIL14_NOTE" uuid="d1a24eac-0c58-4436-9c8f-824df58983a9">pouze v sídlech zemských a krajských soudů; použije se pouze v případě, že došlo k rozdělení soudu na civilní a trestní</string>
+            </items>
+        </part>
+        <part partUuid="1e29ec52-fd73-451b-9d19-c0cb8c7a4c41" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="750153cf-5af6-47dc-893a-176d4cfcdd01">
+                    <entityRef entityUuid="1e74adf1-38f8-4d97-af51-b2fad176db14"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6a74fd77-2ffd-4c5f-a18a-b717bb48b9f1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b841e21c-914d-4265-8ae7-59838bd90646">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="03ca46b7-14db-4637-9849-dbec3b898543" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a02e8104-2950-4bf9-a7d8-0d2cedbcf777">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ec1714ca-c310-4ea9-87dc-2b5c511c0e4d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5edc87fb-4d93-4a97-9958-5d6fc425184e">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c8851cec-9eb5-4cf5-b7ed-aba0136fdbe0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="526f00b6-f47c-4fac-b54e-03ead6a5c89b">
+                    <entityRef entityUuid="094c9b92-2718-488d-be10-01678d32473c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="49958dd6-88cf-4f70-8ed9-6670025a8b57" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="17597174-4bb9-40e6-a93d-690f932118b0">
+                    <entityRef entityUuid="38f6cc47-2975-4ca0-bdb2-149ca81dc2b8"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

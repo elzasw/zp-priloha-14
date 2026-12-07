@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="843" entityType="HEALTH_AND_EDU" entityUuid="e87c2f07-238a-4e8e-93e7-f5aa18ad38cf" state="ERS_APPROVED">
+    <revision>
+        <rev>eed7c22c-e063-453d-aa7c-2d254ff2e6a7</rev>
+        <metadataRev>088404b8-f967-4569-b1d8-ca1ffabcb913</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="af3cff6b-379b-4fd0-b39b-f092791806e9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0025a578-aec9-4252-9a6e-afe1b25d3496">Středisková správa lázní, sanatorií a zotavoven XY</string>
+            </items>
+        </part>
+        <part partUuid="860173f9-ab7f-4ae5-b009-a8e445d34ba6" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="f9b47244-58b8-4ae6-b93c-791f7440c443"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160220" type="ZP_PRIL14_SKTEMAT" uuid="1f07de65-7e7e-48ec-aee2-193dc4ed8ef5"/>
+                <string type="BRIEF_DESC" uuid="9cfaf0db-18fd-44fc-9368-1ff9cc4ba12d">zdravotnické zařízení s řídící působností</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="f7d1b6cb-313d-4491-bd9d-b8aae0474b6f">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="fca02733-6024-4671-994f-df0aac1e83fd" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="30e296f5-9dbb-42d6-affc-91f8786213d3">
+                    <entityRef entityUuid="af1a4f38-e9a0-485a-8934-6a50cfff26ae"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

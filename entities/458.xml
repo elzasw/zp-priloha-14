@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="458" entityType="CLUB" entityUuid="901aaa6a-e1b3-4821-ba57-21d840e00992" state="ERS_APPROVED">
+    <revision>
+        <rev>f285d9ab-8d16-442e-9989-ca60fc62422f</rev>
+        <metadataRev>7ac885d8-e77c-4c22-aa93-d2fce4fd9c9e</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="13938b42-e936-4f9f-92b9-185bad87fd08" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d2e69927-b823-42d7-a4da-1e07668888c8">Nationalsozialistische Kriegsopferversorgung</string>
+                <string type="NM_MINOR" uuid="fff430ea-b72f-485f-8ed9-1a1f894e5789">Gaudienststelle XY</string>
+            </items>
+        </part>
+        <part partUuid="ca0f5ebd-d15f-4773-9145-f7108f98f96b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="5c6503cd-1660-44f8-b5f7-19985149d315">NSKOV; Nacionálně socialistická péče o válečné oběti; Nacionálně socialistická péče o válečné poškozence; Národně socialistická péče o válečné oběti; Národně socialistická péče o válečné poškozence</string>
+                <string type="NM_MINOR" uuid="3dfa6e79-70cd-40bf-b25b-b5c4ad630f17">Gaudienststelle XY; Župní služebna XY</string>
+            </items>
+        </part>
+        <part partUuid="e34bf89a-9dfc-42c8-89f9-735b398768d3" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="61b92ffc-538a-4440-bf0e-2ef9aa5f3a81"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60620" type="ZP_PRIL14_SKTEMAT" uuid="2f941557-173e-4fbd-86b9-b1c510fd76f0"/>
+                <string type="BRIEF_DESC" uuid="aa971366-7fe6-4279-919c-51cd21c3f847">přidružený svaz úřadu župního vedení NSDAP</string>
+            </items>
+        </part>
+        <part partUuid="129c229c-9c94-4456-8005-f36c6916c147" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0863aeef-6995-4953-9967-3f88ee73fc20">
+                    <entityRef entityUuid="b5dc1e0d-0b9a-49c0-8f38-e118b3ddde8d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="28b48a0a-e2ae-4097-a8e0-bd6d7d4b4baa" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0a1e6db8-4a7d-4fc9-8e37-35f4731e63a5">
+                    <entityRef entityUuid="0b79e04c-72f9-4f56-9741-abacda87cce7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="67219c89-3eb9-4ffd-9a58-f6967f450410" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c4bdd3dc-4014-44db-a190-0a10d03e3211">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3c385026-f29f-41fc-9eb8-295477315119" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0600137a-8b9e-45df-b5a9-9d62c7234d6d">
+                    <entityRef entityUuid="32c1d7b5-d679-4cb3-aa0e-c1f556de2f7b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5020abfc-a1d4-46f9-b9d1-136dd43bc847" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d2a43bcf-887e-48ed-8602-85b8ddf670d4">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a971aadb-bab7-4d02-9e83-f43ae1aa0eaa" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="99b95939-e28c-4247-8767-2b2824b270f8">
+                    <entityRef entityUuid="422f3d52-9dfa-4d1a-b9fa-9e0c13e779d6"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

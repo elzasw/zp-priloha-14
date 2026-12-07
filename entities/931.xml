@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="931" entityType="CLUB" entityUuid="2542c3df-e603-4afd-921a-0fc28a1f4e6f" state="ERS_APPROVED">
+    <revision>
+        <rev>88f3cc63-9979-478f-9546-860a06c0a249</rev>
+        <metadataRev>c0ae12a5-693a-4b26-b801-b6bbeb4cfe09</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="19941ea5-9ccc-4d2a-801c-e55cf0ec89e4" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f27207b5-df73-43cf-8d7d-54334de276a5">Závodní nemocenská pokladna XY</string>
+            </items>
+        </part>
+        <part partUuid="ef71cb44-c20b-4d33-9b3b-98e889cd9e7a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="4f6634dd-064d-4928-962e-059d71043423"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_170200" type="ZP_PRIL14_SKTEMAT" uuid="845ec368-1064-4dd7-a7b9-ece44c85e339"/>
+                <string type="BRIEF_DESC" uuid="826cba27-f3c2-4ae3-8c6e-899e8e2211e5">orgán poskytující nemocenské a zdravotní pojištění</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="5f7596fe-71b8-465f-a146-8980f128f993">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="6cc3d506-9ea6-49e1-b39a-2fe53821c3b5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ac061485-8b6e-485d-9564-f2e98a54dc6b">
+                    <entityRef entityUuid="c8e6d0f4-89bb-44f9-891e-dc2c7b1abb90"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

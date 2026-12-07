@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="816" entityType="COMPANY" entityUuid="7ad2620b-cdc1-4031-92a8-bf5a8596d5e4" state="ERS_APPROVED">
+    <revision>
+        <rev>3ecd148f-162d-41f4-9f43-105a28519cfd</rev>
+        <metadataRev>532eb35f-53c4-484e-8736-d058b3ccdec8</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="d51d8ba0-0364-4484-9f93-040ac6b2dcf1" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="12d0fdea-4e75-416c-82c8-d0ebad31c553">Vojenská spořitelna</string>
+            </items>
+        </part>
+        <part partUuid="4252349c-62df-48cf-be76-41f322c1c153" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="a8e40338-9d47-4184-9db6-2e278de22190"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_152020" type="ZP_PRIL14_SKTEMAT" uuid="f889a7e2-2e47-4157-a821-88cde34eb5ec"/>
+                <string type="BRIEF_DESC" uuid="29aa00bb-0044-4a84-8463-8d6531f365a1">peněžní ústav</string>
+            </items>
+        </part>
+        <part partUuid="d6dd949a-55f3-4d53-80ed-b99cc68940e0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="281621de-2830-45d2-8508-60857fcf4ced">
+                    <entityRef entityUuid="9a38c5b2-a96f-42d1-b666-2285301ebd34"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="fb185ae3-577e-43fd-a872-cc4e7d4bb0fc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3d82ff4d-3e7c-4f4d-a1d1-1069b398b4b9">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="204" entityType="PUBLIC_ADMINISTRATION" entityUuid="bc2650a8-3cc4-46b3-b9a8-2934059a81a3" state="ERS_APPROVED">
+    <revision>
+        <rev>68460a09-ea26-4a5f-b861-43f90fab2ffa</rev>
+        <metadataRev>b4a88207-7916-4bfa-9f58-1b0f735282c6</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="fcb94a25-315b-491b-9e8a-737696cef97b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e51a5f2e-fa17-4bb0-a45c-fd3c32c4d6c3">Rakousko 1804-1867</string>
+                <string type="NM_MINOR" uuid="47243c3b-f4ac-40fe-82ff-17d29f587d9a">Ústřední vyměřovací ředitelství při spojené dvorské kanceláři</string>
+            </items>
+        </part>
+        <part partUuid="b01b3b04-e407-4a5b-ae8a-12f4a1e84655" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c97e9b6e-372c-4602-b04a-84c5adf084e8">K. k. vereingte Hofkanzlei. Katastral-Triangulirungs- und Vermessungs-Centraldirekzion</string>
+            </items>
+        </part>
+        <part partUuid="8b0b9474-5479-4827-8989-d45ddcae7eae" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="75f36365-66e9-4386-bd4d-5798a8997bb1"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_30300" type="ZP_PRIL14_SKTEMAT" uuid="6480aec0-9be1-4774-8540-bf85298bc34d"/>
+                <string type="BRIEF_DESC" uuid="05392ec0-adf8-4cc2-8a15-4a610196aeb7">orgán pro správu katastru pozemkové daně</string>
+                <string type="ZP_PRIL14_NOTE" uuid="f09f8ca2-a03c-477a-8b70-93a2180b538c">stabilní katastr 1827-1848, poté ministerstvo financí</string>
+            </items>
+        </part>
+        <part partUuid="8c8a9ca4-9830-4e8d-a94a-058285695e44" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d6726ab4-c143-4fd9-abc4-3f557f1ba3e4">
+                    <entityRef entityUuid="ba07967d-3f17-4432-8974-14b71d55c6c9"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6d112531-1b7e-4f2b-9571-a382e6800a3b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a2d57ba4-9e4e-4cea-a0a3-cc86fce0d54b">
+                    <entityRef entityUuid="87da92e2-e645-4144-92ce-e3f1860585b8"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="815515ac-be2c-4f4e-bb4d-beb20fef8b2f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="de35f752-c253-4a1a-9f0f-7df372e4fb91">
+                    <entityRef entityUuid="849e75a9-bbb8-45f1-a8d5-137dacdd4538"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b43a117d-3005-4aba-8ae6-ca706eeb8694" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2e8212a7-41b4-4e58-85c2-477c9a2cb585">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="437d715c-a73b-42c9-a8f6-1c5a8854ff7d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4446bf00-ad45-4ac1-bfba-1c0f1b763ff0">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="135" entityType="ARMY" entityUuid="4b31b238-aa21-4412-aa43-3dfd872071f4" state="ERS_APPROVED">
+    <revision>
+        <rev>d44dbc70-2c63-45c7-b9ec-2a5135eb26d7</rev>
+        <metadataRev>da9fa43f-359a-449a-b11f-a9a439568b4e</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="d523e653-5ef9-4fbf-be21-ee45aa7ee4c8" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a0e17872-5920-4857-a719-7557302752c7">Protektorátní kriminální policie</string>
+                <string type="NM_MINOR" uuid="fe436e30-dc4e-4798-865d-5b1656a1cc01">Kriminální ředitelství XY. Pobočka XY</string>
+            </items>
+        </part>
+        <part partUuid="effa5c3f-282b-4813-9943-c4350357b9f9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ed918e1e-631d-453b-83ed-88271601ca96">Protektoratskriminalpolizei</string>
+                <string type="NM_MINOR" uuid="eee9529c-e681-4db6-8bed-425d9ae840e9">Kriminaldirektion XY. Zweigstelle XY</string>
+            </items>
+        </part>
+        <part partUuid="b496ac19-a04b-4830-9d0f-feeaf87cc951" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="bea7bd16-0de7-47d7-a3f2-053a8cb20209"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20310" type="ZP_PRIL14_SKTEMAT" uuid="827fea7f-59e3-42e0-8f6a-2834933b4cad"/>
+                <string type="BRIEF_DESC" uuid="540056e5-85b0-4664-92cc-a4b15e47bfe8">orgán zajišťující zejména vyšetřování kriminální činnosti</string>
+            </items>
+        </part>
+        <part partUuid="5e5540b9-bcdc-4f6f-962f-f9f35ebc4208" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="649170c7-bc34-4044-976e-85f0edfc9180">
+                    <entityRef entityUuid="03d34894-92f1-44fa-b3d9-b44248835f60"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ed507b94-a853-4c47-8e6c-a7501a31f309" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ced785ad-4d63-4ce7-9238-13d2fba6435a">
+                    <entityRef entityUuid="b52b3158-ffa6-4763-bfcd-630a34b14a71"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="960aeb61-7340-4602-92b6-8b4b318773b6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="afa8e213-61d0-4644-b9b2-ca0587dae22e">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

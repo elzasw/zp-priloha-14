@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="399" entityType="GUILD" entityUuid="3ec04e0b-5d51-4969-8f9c-9be481af19e5" state="ERS_APPROVED">
+    <revision>
+        <rev>da4b8e9b-9b72-4749-8766-ad01ce0e84d0</rev>
+        <metadataRev>aba57014-a19b-46c0-aa84-c3015a785bc0</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="648d2136-6e7e-47f1-af54-3c9ad71b0afd" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="49328476-491e-4f74-ae91-d532f1aabea6">Technische Nothilfe</string>
+                <string type="NM_MINOR" uuid="4315071f-4650-4ab9-bf81-e8bbc8f7ff01">Bezirksgruppe XY</string>
+            </items>
+        </part>
+        <part partUuid="0ef3d527-8143-4953-ad53-d8914d2e3872" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6dc77286-4d8c-44e4-b70e-ba9ca6787c45">TN; TeNo; Technická nouzová pomoc</string>
+                <string type="NM_MINOR" uuid="cca1b5b4-6303-4947-a393-9ea6246a3b49">Bezirksgruppe XY; Okresní skupina XY</string>
+            </items>
+        </part>
+        <part partUuid="efef24bc-d694-4f7c-92d8-593301f865d8" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="d95ff076-f55b-48c8-9894-33ed7a834309"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60600" type="ZP_PRIL14_SKTEMAT" uuid="312df3c8-dc8a-4b7c-8c6b-354c3904ce33"/>
+                <string type="BRIEF_DESC" uuid="212ce261-ce68-49b8-80cf-5cb75963884d">německá okupační technická pohotovostní služba</string>
+            </items>
+        </part>
+        <part partUuid="ad241f2f-8a2f-46ef-b92b-7b01fbead396" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="571a8611-3649-45fb-8a91-ec061400b6de">
+                    <entityRef entityUuid="75953ecf-442e-44c6-bb7d-487b80058d6c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b2a7babe-067e-44b6-8baa-d38d01ffd03e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bb83eba7-6fdd-4590-b200-a8145f79fb5e">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="329758ff-a08b-41d5-a213-ef710c2bc149" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ae1841c9-71dc-4be7-b133-1bf071b9cefb">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="bf03eb1b-fdda-499c-b1ec-bbe47aa8fb3c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8b264b2e-0641-4128-8cd0-a8bf34a46309">
+                    <entityRef entityUuid="87b6bfd4-989a-4be5-bb66-e93cfda44d34"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="92ff39cf-6514-4fa9-9e55-f5a2506b5ece" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a6262f44-2eb9-41ed-a536-eeedab4c9370">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="cdd17644-b93c-4eb0-8418-a59402743984" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a8beccbe-65d7-4e48-8340-75fdc8fd7d8f">
+                    <entityRef entityUuid="a3525d2b-c183-4ebb-ae7e-2ad6c0890c98"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

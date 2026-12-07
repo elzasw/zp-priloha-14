@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="836" entityType="HEALTH_AND_EDU" entityUuid="0020d9ae-ee69-4605-b322-a861d4a02f91" state="ERS_APPROVED">
+    <revision>
+        <rev>39c81763-538f-4476-af09-121617e5cfbf</rev>
+        <metadataRev>43b33a90-b7c0-41e2-b908-94250fead20c</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="077ac12d-8c84-4e7c-b0c1-a1c684de90c1" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4845cafe-e983-4bf2-9c67-cdd787f9e515">Ambulance XY</string>
+            </items>
+        </part>
+        <part partUuid="b41a8e4f-e43f-491c-bb22-f9d10a26fa5b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="a41bff79-c598-49d1-a52f-b5e5e64613a5"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160210" type="ZP_PRIL14_SKTEMAT" uuid="11473586-21e0-406b-8503-6794794e34a3"/>
+                <string type="BRIEF_DESC" uuid="bb587f4e-fd00-40bc-9b59-41e7db25330b">zdravotnické zařízení prvního styku</string>
+                <string type="ZP_PRIL14_NOTE" uuid="33ff9422-4082-48f7-bd3f-176bfc0a7040">s. r. o., fyzicky podnikající osoba, gynekologická, kožní, psychiatrická, sexuologická, porodní asistentka ad.</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="b6f23800-b14d-4dd6-b172-c9b118861019">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace
+korporativnost - např. společnosti s ručením omezeným
+případně i druhy zdravotních zařízení podle oboru a zaměření - např. chirurgie (lékařská pracoviště)</string>
+            </items>
+        </part>
+        <part partUuid="a68608fa-fe04-40d2-b13b-340c4135317b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="76053260-a564-4bb9-a86f-29f6d047016a">
+                    <entityRef entityUuid="fb3402a1-198f-4292-81e6-18563dfba813"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

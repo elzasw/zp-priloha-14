@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1183" entityType="COMPANY" entityUuid="348c457c-e279-46e5-82fc-9428545ecfc7" state="ERS_APPROVED">
+    <revision>
+        <rev>a39a7a55-6f94-453a-9679-1cfdceedfef8</rev>
+        <metadataRev>82615358-9386-45a5-bed6-21757a7334dc</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="2e7674d3-bfb6-458e-9723-a8d9c2c8301c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="78505e58-6fcf-43b5-8887-4ef13280400f">Družstevní XY</string>
+            </items>
+        </part>
+        <part partUuid="8d831bab-78a1-4e57-adc6-e1fdda786eb0" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="8cbf2e66-04f2-44c7-b255-811838e51b3f"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_190400" type="ZP_PRIL14_SKTEMAT" uuid="cf341d5d-c79d-45ae-91ff-b5becb79b56d"/>
+                <string type="BRIEF_DESC" uuid="ec92ba3d-1b87-4a6b-8023-beda0bb5a4e1">společenstvo založené za účelem zajištění podnikání v zemědělství</string>
+                <string type="ZP_PRIL14_NOTE" uuid="bacd4667-6963-40b8-8ac0-358eab92dc73">mlékárna, lihovar, sušárna čekanky apod.</string>
+            </items>
+        </part>
+        <part partUuid="d8ef7f18-9864-456d-a3b5-c51aee0a39b1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3fd9c657-8d8a-4e6a-ad96-aee6fc7bfd2c">
+                    <entityRef entityUuid="86e2444a-c5fb-4d05-a573-07eb996910ad"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="723ca9e7-0d33-4aa5-a2c7-990a4967d963" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="66d7ae22-af92-4aa9-a7f6-a943643e9d25">
+                    <entityRef entityUuid="29f33dc6-6c8f-4367-876e-46d58bede174"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9bb2e866-35c5-475f-a852-6318ad8f5f22" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="90d4431c-a849-4555-be2e-82b25da737ee">
+                    <entityRef entityUuid="3b3e1574-db90-4662-abd3-cb3b20657518"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9235fd8a-fc4d-493e-8cdc-018aea5520d5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ee948b66-9649-49be-aac4-3fa76bd15cfc">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="170ebc17-57eb-411c-b38a-80b4c1ddfc18" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="adf2a93d-4c26-48a6-8554-21dfdd24f504">
+                    <entityRef entityUuid="401e16a5-89e4-45ab-ad19-f7666fe905de"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

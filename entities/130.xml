@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="130" entityType="ARMY" entityUuid="92346097-f9e3-46a8-b31e-a655a841509c" state="ERS_APPROVED">
+    <revision>
+        <rev>4f39cebc-9348-4592-8bde-c6213434724a</rev>
+        <metadataRev>3f0ada70-df5b-4f6a-805c-66b19764d2ad</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="87808dcf-579a-49cc-b3c0-a7bcb00a5fac" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="bf66a287-7536-4307-ac30-2e31bbcc7e32">Policejní ředitelství XY</string>
+            </items>
+        </part>
+        <part partUuid="9af834c0-30f0-4864-a5b2-7f2d1745f10b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="d38b4f75-7f00-4c2b-86d0-9b65295bea1b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20310" type="ZP_PRIL14_SKTEMAT" uuid="b7557218-d5ba-4c1b-a470-0db0afce57c1"/>
+                <string type="BRIEF_DESC" uuid="1ae5cb7b-77c3-49e4-b8a0-31121a0145d6">orgán zajišťující zejména veřejnou bezpečnost a evidenci obyvatel</string>
+            </items>
+        </part>
+        <part partUuid="13b77dfb-a485-43a6-85a9-b7f7f12a41e5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6a276e7f-5c1c-4a47-8cf3-145e17faa6c5">
+                    <entityRef entityUuid="26a778a4-25df-4b49-92af-3d82e5b47a9a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="822cd41a-e0b9-49d9-8726-0f9be93f0600" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e3c4f28f-c0be-4ab9-84f0-e4a4df37cf33">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

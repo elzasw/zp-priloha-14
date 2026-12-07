@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="30" entityType="PUBLIC_ADMINISTRATION" entityUuid="c0a4158f-00c3-4b64-8ceb-40a8fb2fa903" state="ERS_APPROVED">
+    <revision>
+        <rev>88980fc1-8be9-454a-9f12-63945c3d5932</rev>
+        <metadataRev>53688222-f543-472d-97fd-1dca2f8f392c</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="8409493a-ce89-46cc-9b58-264f5e16e749" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="03392918-2e51-4d78-ac05-c45b78b2e770">Česko 1969-1992</string>
+                <string type="NM_MINOR" uuid="4637f5ea-b8c5-42ae-bcc6-722e09c520ec">Ministerstvo dopravy</string>
+            </items>
+        </part>
+        <part partUuid="c904f3d4-b5d5-45e1-9eba-7450d109ec94" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="63d3252d-2d96-4c4b-93d2-5b057b3e0224">MD ČSR</string>
+            </items>
+        </part>
+        <part partUuid="e158cbd1-0259-4339-a339-74e407ddd52d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="330d06bc-ddcc-4678-8181-39cc5675f8c3"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10220" type="ZP_PRIL14_SKTEMAT" uuid="ce72f4c5-6001-4f17-9c46-fb80d6acdf66"/>
+                <string type="BRIEF_DESC" uuid="076f6115-45ca-44de-a65a-f516b917f15e">ústřední úřad s působností v dopravě letecké, silniční a městské a ve vnitrozemské plavbě na území České socialistické republiky</string>
+                <string type="ZP_PRIL14_CHRO" uuid="3969c29d-e914-4bcf-83b1-2659b7f1e3ca">1969-1971</string>
+            </items>
+        </part>
+        <part partUuid="dc5a2cd3-9bdb-4038-a898-2495565dbbec" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3f877046-7735-45d1-8413-2ba49cb11a91">
+                    <entityRef entityUuid="38e34661-cb5b-4019-8522-4dc8f88084eb"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f64b3ba3-b5d9-451a-8a9e-c92815d741c8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="62724736-aa7d-45b1-b5a8-d554ad1e837c">
+                    <entityRef entityUuid="d69c7d67-636d-4ee8-8998-3ad91050aa2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b2d068d0-684e-454f-8ec6-a21a4094494f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bc065878-b65b-453b-9a21-59fe3cfc4363">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f51829ae-c6fc-49cd-90dd-52849a33826f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7ed245ea-3d61-48f4-8f6e-feb17e6bc6ad">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b7c09fd3-4600-451b-b412-9af5be4b20ea" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="73a82ca5-e602-4a15-bb80-d2d1efa51d8b">
+                    <entityRef entityUuid="63dcf9ff-e66a-4afb-ac2d-3b70fb1d712f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

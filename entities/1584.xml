@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1584" entityType="PUBLIC_ADMINISTRATION" entityUuid="30da82b9-e113-42ad-be04-74594920d55d" state="ERS_APPROVED">
+    <revision>
+        <rev>132bbf10-bb61-4b69-9c96-f6ad8d58222f</rev>
+        <metadataRev>68dddff0-e6ea-4219-9eca-bb9d9eb1c74f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="dd7df0a1-6aeb-4804-85ad-959b08c1c00a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f3e5f23d-7dd3-46ef-bfee-b16114fdbc00">Moravský stavovský zemský výbor v Brně</string>
+                <string type="NM_MINOR" uuid="cc943299-7a65-4226-8c6a-18a08f3d50ec">Moravský zemský archiv</string>
+            </items>
+        </part>
+        <part partUuid="e771ab94-ae91-48af-b418-12836778b757" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c9c7f612-d204-405f-bc62-b488ef8f9ccf">Moravské stavovské archivní ředitelství</string>
+            </items>
+        </part>
+        <part partUuid="7f79b3ea-0c66-46f8-bfe6-cfaa1352de68" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ba6f162c-13de-4995-a98c-68ee83d1a342">Moravský stavovský archivní dozor</string>
+            </items>
+        </part>
+        <part partUuid="db57184b-cbd3-430e-8258-6df9b47f4ce9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8523f413-f43a-4050-a146-3c412927bee7">Historický archiv stavů</string>
+            </items>
+        </part>
+        <part partUuid="c6404bae-9d2a-4ee8-ad4b-c331b02dfa94" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="47b7138b-2439-4b31-9dfb-17061955b82e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_280300" type="ZP_PRIL14_SKTEMAT" uuid="3b8ba0fc-5e5a-43f5-b81a-6a370684a9ce"/>
+                <string type="BRIEF_DESC" uuid="7816d301-496b-4d22-ab8e-9b8c1cf43cc9">zemský archiv s regionální působností</string>
+                <string type="ZP_PRIL14_CHRO" uuid="5cdc2eb4-dce7-4dd9-9c61-2de46f9c067a">1839-1856</string>
+            </items>
+        </part>
+        <part partUuid="e524d430-f228-4fc8-a1c9-46587dfe7f1f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6af7efbd-7f76-4cae-a54b-ba8cae8b54dc">
+                    <entityRef entityUuid="6b0d5047-ad2c-46d4-8d47-b37a36332397"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="312dca3e-dbe4-4694-9737-6fef606b4ccc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="61b9a7bc-ddc8-41ba-bd14-09b689be4bc7">
+                    <entityRef entityUuid="36f3c283-8b16-45f4-980f-53b0a10d9b19"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="bf837fe2-a8bc-4217-b422-d4a8475eb8b1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="257dc670-9c9b-482d-9bee-0dd1b5ad97a6">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="17548e7e-2f96-4926-a025-e25b565692bf" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="186b5b4e-143b-4c49-811a-59e894d98dcc">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="32f61dfa-abdc-4dc2-b238-196edae22c39" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ecf7bdba-2918-496b-a831-3feaa7af7df2">
+                    <entityRef entityUuid="e8769cae-c19b-4b30-a367-df80c6bc6ba5"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

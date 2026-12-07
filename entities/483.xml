@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="483" entityType="CLUB" entityUuid="503f6766-1d17-4b52-a79f-4049b831d00b" state="ERS_APPROVED">
+    <revision>
+        <rev>5be72745-78e8-4c0b-9d73-b46cb5680f49</rev>
+        <metadataRev>802fce48-883d-4cc5-a1b1-d39d37636fa8</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="44d86af8-8f4b-4586-8449-c51b64e23ed5" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b7c2cd19-b6d2-4a56-bf7b-2c940f634998">Kreisbauernschaft XY</string>
+            </items>
+        </part>
+        <part partUuid="e3c718f2-adda-4b4e-ae82-97ee03e00f80" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4e3897c3-0320-4d60-b1db-aa00437ec6e3">Okresní rolnictvo XY</string>
+            </items>
+        </part>
+        <part partUuid="167d8aeb-0dfe-4c52-82cc-df08309bca99" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0d2ee3d1-2d6e-4f0a-a1ce-92fee7726cd1">Okresní selský svaz XY</string>
+            </items>
+        </part>
+        <part partUuid="9d777c85-2c97-48a8-bad5-801dd28f9726" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="78a73c4d-83ad-4e7f-ad83-a5d11062dd9b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60700" type="ZP_PRIL14_SKTEMAT" uuid="458afff9-281e-4f04-8e2c-65738875a35e"/>
+                <string type="BRIEF_DESC" uuid="673ffde0-40b8-4de2-bc5f-7fe8f3c51c88">regionální organizace svazu zemědělců</string>
+            </items>
+        </part>
+        <part partUuid="d29c6818-accb-40db-b0dc-b4123a933ffb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="114ba7db-7357-4820-a442-09038546ebe0">
+                    <entityRef entityUuid="adab8cf9-07bb-4ed0-ad0e-e7579a8e754a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6697c55b-4fdf-4f12-948f-317f0b4836e4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c76eb894-5090-4296-8374-387f4e59b11a">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="24496997-010f-4fec-8a77-3aac5ea8a5e1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="79f6cb71-a91e-4878-a643-f811322c71eb">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="bf92c218-0fcf-41cf-8fad-9fe6acd9576d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="04af273b-3bd5-4960-9296-f95299b530cf">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="397" entityType="PUBLIC_ADMINISTRATION" entityUuid="f0de46cd-2099-4484-9d84-7133a5af86c8" state="ERS_APPROVED">
+    <revision>
+        <rev>293d212c-70df-417a-83c2-14b7cdca195e</rev>
+        <metadataRev>c10d8f78-67c5-498c-9394-44fa3bc749ad</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="0ab604cd-8f62-44f8-b160-332ff304b639" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d41f7c31-1019-4633-9b5d-7135206767cf">Deutscher Gemeindetag</string>
+                <string type="NM_MINOR" uuid="dc7c92e8-45a6-478c-815a-23ce23d4e2ff">Reichsgaudienststelle XY</string>
+            </items>
+        </part>
+        <part partUuid="dbe3599a-05dc-4798-b9e4-409819b6bc5f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f29efe27-fdf3-4ce4-839a-046d064cbba8">Svaz německých obcí</string>
+                <string type="NM_MINOR" uuid="ee90e8e9-1010-4952-a026-4a793adfa8eb">Župní úřadovna XY</string>
+            </items>
+        </part>
+        <part partUuid="e25ff883-0bc7-40dc-bdd3-7e29d09b4903" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="bb90252a-8827-4c83-9657-f0262ce7229e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60500" type="ZP_PRIL14_SKTEMAT" uuid="f2441731-ab4c-4fcd-94a4-87f3a257f889"/>
+                <string type="BRIEF_DESC" uuid="975b091b-c6a3-4517-9934-de52f2c94aac">organizace německých obcí a svazů německých obcí</string>
+            </items>
+        </part>
+        <part partUuid="2117e57d-114b-41fa-9640-c9bf686f722b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1ccbab0a-0754-4470-a1ed-37faee0749ee">
+                    <entityRef entityUuid="d1934d3d-be2e-4568-b078-b76f35bb8722"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="76a53731-0b01-49ca-962b-90a926512591" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="377e9903-5c56-40a3-a967-1f93001149a7">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="075d33dc-620a-471a-8eae-f479bc39c365" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a4fdfa5b-4d07-496a-9359-f4458bf76a8f">
+                    <entityRef entityUuid="32c1d7b5-d679-4cb3-aa0e-c1f556de2f7b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="abd83f9d-c84f-48e8-852e-082f7555fad1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fb75bfc5-b100-4f5e-978a-8c7178039fa9">
+                    <entityRef entityUuid="b97b7925-0b78-4c21-a467-ecc05a62f319"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1c6dc4bf-cd4d-48bf-867c-6b1eabda3fa0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b47c92ae-cbe4-4ec9-85ff-782e5c11e602">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

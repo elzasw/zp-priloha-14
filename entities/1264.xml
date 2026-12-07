@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1264" entityType="CLUB" entityUuid="7e09b96f-41f0-4dd8-89b8-afc91bc84283" state="ERS_APPROVED">
+    <revision>
+        <rev>e78eb709-5acd-43cd-9569-483cf648b1c3</rev>
+        <metadataRev>7c8569c5-00de-441c-a7fb-28cdec7bef6f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="af08bcec-9b9c-482d-b1fd-529d5c22de11" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8a645fc6-5ff6-48a6-8512-7a9aeab0c5d5">Společenská nemocenská pokladna živností XY</string>
+            </items>
+        </part>
+        <part partUuid="0e413297-3936-4015-a53e-874c2452f39c" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="f4612cb6-29a6-4b0d-bfcc-cc88ed42d193"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_200400" type="ZP_PRIL14_SKTEMAT" uuid="50b19f86-8e51-4870-ae99-1dc0ef8b839f"/>
+                <string type="BRIEF_DESC" uuid="e261f8c1-3aa3-47eb-95c5-69d9ccd635d4">orgán poskytující nemocenské a sociální pojištění</string>
+            </items>
+        </part>
+        <part partUuid="519debf9-f2dd-436e-b5e5-8f2e54e2410d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bb1003b5-d900-4e21-89d0-1c8ec4126db7">
+                    <entityRef entityUuid="75bf4e66-d732-41a9-a169-466bc8e2571f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="dbada67e-1786-4744-af46-7bac910bac8a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b2952b69-0d14-447f-9c29-e0f51cc26443">
+                    <entityRef entityUuid="c8e6d0f4-89bb-44f9-891e-dc2c7b1abb90"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d7b08cdc-96fd-4148-ab5f-295a2f6d3fb8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="aca626c3-374e-477d-8e03-de149bbac7a7">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

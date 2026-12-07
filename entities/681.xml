@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="681" entityType="HEALTH_AND_EDU" entityUuid="d5eb8704-09ca-4315-8a36-dec6b0af772e" state="ERS_APPROVED">
+    <revision>
+        <rev>461be667-a099-4ced-803c-f0158ae39936</rev>
+        <metadataRev>a4cfe858-f231-467d-90a9-d2973e9883c2</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="11a77ac3-122f-4430-b1c0-4ef9291f2c83" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d180e7c3-4ddc-4c99-a24d-4d52723d9c45">Středisko praktického vyučování XY</string>
+            </items>
+        </part>
+        <part partUuid="509f0abc-b69c-4c2b-b992-6f18fdef535f" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="b783feb8-c7d7-4ef8-a58b-4a1d03acb75c"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_91100" type="ZP_PRIL14_SKTEMAT" uuid="960d5580-db70-472a-afa0-f7ba0fd8dc7b"/>
+                <string type="BRIEF_DESC" uuid="0b34844b-5d7e-4706-9761-e9da47ef5b81">učiliště odborného vzdělávání</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="067de248-8e47-4835-b0f3-f188629c6b68">veřejnoprávní školy (případně jejich druh), podnikové školy, soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace
+příspěvkové organizace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="f8b8f20a-ec8b-425f-8d6f-e8eb9b8c1655">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="15e28859-5ce6-4902-a242-81272eea31a0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0c3587b1-7fbc-4c45-ac86-503bdf3aa047">
+                    <entityRef entityUuid="999a243d-3363-435f-bad8-b5a33c91d32e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

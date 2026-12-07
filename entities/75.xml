@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="75" entityType="PUBLIC_ADMINISTRATION" entityUuid="d5991406-22c4-4098-ade8-b7fb679f8b62" state="ERS_APPROVED">
+    <revision>
+        <rev>339beb1b-8ab8-4bc0-b692-163010e8f721</rev>
+        <metadataRev>0b0446ec-3a0b-4cee-b8cd-264db79d8f4d</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="38cecbba-b0c2-4957-b637-cc64f1b4003e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b2e0600b-0cb5-41fd-892e-aee1a4e6c48a">Krajská geodetická a kartografická správa XY</string>
+                <string type="NM_MINOR" uuid="1ef6f0f0-39c6-4d75-acf1-f7116d45ae92">Středisko geodézie XY</string>
+            </items>
+        </part>
+        <part partUuid="be4d0c91-54ff-47e5-a1ce-8ee6dad85169" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="4ca8d76d-e418-4aa3-abfd-d08288484ee6"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10310" type="ZP_PRIL14_SKTEMAT" uuid="8b1c17b1-4aac-4208-9b72-b2cfba9517c4"/>
+                <string type="BRIEF_DESC" uuid="335cd679-3901-43c4-b84e-f8c9d6895f82">instituce zajišťující zaměřování pozemků pro účely jejich evidence a další geodetické práce</string>
+            </items>
+        </part>
+        <part partUuid="49853298-b872-4098-a09f-e813467cb842" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1a29a048-dadc-4a6a-ba2e-3f28e351eeb4">
+                    <entityRef entityUuid="26ba0fda-3036-4903-8a95-4636ac2872f2"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="641d9e20-7f24-42df-818b-e025f1b5cba1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="605e1d36-3220-4698-a510-a2411c04e336">
+                    <entityRef entityUuid="cdcf07e8-97fd-4840-9e05-9f80962823e3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6e49810e-ba85-474b-a21c-981efd26027c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="222af583-d13b-43ff-8a1c-56e26b4efde5">
+                    <entityRef entityUuid="5dbcab1b-086e-419f-849c-0435662f7812"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d2e28568-42c5-46ad-8438-74eccf4c17fa" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0e03a8dc-80a9-4233-a579-c913846c8b3b">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2bf35378-b445-4eb1-8020-93259943339a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="36229c3e-c6d1-466a-b726-8e0017e3a8e4">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

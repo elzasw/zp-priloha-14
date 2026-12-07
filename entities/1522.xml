@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1522" entityType="CHURCH" entityUuid="c5269b10-2d41-4c59-8fef-6ee844a1a860" state="ERS_APPROVED">
+    <revision>
+        <rev>5b373bd0-02e6-4a21-a1cf-2939a39eaade</rev>
+        <metadataRev>e8b21672-8fb6-44fc-a2d1-b0692fe9e108</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="9d959a79-7931-40d8-a792-c7d807c462c6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="fa6606bf-6210-4847-8f8c-900cc496bde2">Františkáni</string>
+                <string type="NM_MINOR" uuid="af229daf-799d-474f-a92f-e78b524ef338">Provincialát XY</string>
+            </items>
+        </part>
+        <part partUuid="2fabe5a7-fe02-49c7-b0ef-07e8a652af50" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="5cc10f3f-f685-4430-85c7-0b9fac4d887a">Řád menších bratří; Ordo fratrum minorum; OFM</string>
+                <string type="NM_MINOR" uuid="c00c5be0-c831-4390-ba04-17860eebeb36">Provincie XY</string>
+            </items>
+        </part>
+        <part partUuid="7f910a01-e01a-49c8-baec-a561084b7a2c" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="d2b074b8-f873-4f9f-95c9-d05b87df1c90"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250150" type="ZP_PRIL14_SKTEMAT" uuid="5965f2ef-7841-477d-b375-b96575d9bc12"/>
+                <string type="BRIEF_DESC" uuid="0aea4cd5-2530-4cb6-9c6f-22bc810cacb8">organizační jednotka řeholního institutu</string>
+            </items>
+        </part>
+        <part partUuid="b4f1885d-fb02-4a8f-902e-f3a8de3d8207" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4e996bc2-8a5c-4a45-91b3-896e0271bbf4">
+                    <entityRef entityUuid="cbcaea82-48e3-44c1-b27e-649a840c7621"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="01e92c7b-0547-4b0c-8129-440804b2a94e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="262716e3-a9ba-440d-b3d7-fedf08bd29a9">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="331c0ae2-be82-48eb-a682-28974a8ac733" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1e379707-dfba-44fb-8105-2f2830a27892">
+                    <entityRef entityUuid="724ca7c4-e049-43bd-97ce-49ed422b5370"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

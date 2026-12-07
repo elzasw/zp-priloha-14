@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="590" entityType="HEALTH_AND_EDU" entityUuid="dec523c3-8fe6-46b8-bde2-93cdd9029696" state="ERS_APPROVED">
+    <revision>
+        <rev>1a889406-8e48-4ae4-bdd4-0a6747d1f9ae</rev>
+        <metadataRev>b4642403-7d63-4176-ba01-58a590efb910</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="032ee8a5-d049-413c-bc49-47b67832b17c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4bd472d2-3f87-43c9-a122-c4931a2e8370">Měšťanská škola XY</string>
+            </items>
+        </part>
+        <part partUuid="b3e3f3ce-043e-4058-b7cd-a00eafff5a5e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f26efe1d-7ec0-4f6a-99bf-405e61f5bedb">Bürgerschule XY</string>
+            </items>
+        </part>
+        <part partUuid="7c4ba983-e09d-43ea-b1c5-050de73f48fb" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="45b95b7f-8e88-47dc-ba9c-5421833f3f8a">Občanská škola XY</string>
+            </items>
+        </part>
+        <part partUuid="8b45a8d7-0677-43ce-9d08-6bc39c358503" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3bd5e704-3d65-43d4-a809-64a0ab635b84">Hlavní škola XY</string>
+            </items>
+        </part>
+        <part partUuid="4c493005-7c2d-48de-9c12-cbf548c1b02f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a2688073-6a88-4745-a1c4-f012a2a87bb2">Hauptschule XY</string>
+            </items>
+        </part>
+        <part partUuid="aa193cb5-2b4d-41d2-9c3f-598c6a6b929f" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="58ddd25e-145a-4a89-9f70-47a0fcca893e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90500" type="ZP_PRIL14_SKTEMAT" uuid="403504a2-ccb1-4f50-b4d6-11c4ee58fba4"/>
+                <string type="BRIEF_DESC" uuid="3b80275c-b0f7-4d92-82f4-5f9401eced29">škola základního všeobecného vzdělávání</string>
+                <string type="ZP_PRIL14_CHRO" uuid="6aa6a730-f3f6-46ed-ba52-a6d103fec72d">1869-1948</string>
+                <string type="ZP_PRIL14_NOTE" uuid="03e57f04-e827-4c4a-8653-42497ff52a4c">dívčí, chlapecká, menšinová, evangelická, židovská aj. s českým vyučovacím jazykem; v letech 1941-1945 název "hlavní škola"</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="c2c922cc-c5b7-4dd9-8e77-72218567ea0a">měšťanské školy (korporace), případně druhy měšťanských škol</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="45569893-4ca5-4522-af95-49b73c04af1b">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="cf5960f8-dea8-4246-96e4-86d1ee3c4aa5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f0d71c3c-0207-4f20-92a9-21b5f4626ae7">
+                    <entityRef entityUuid="b8f3b684-d46a-4c0f-b2cc-ad8ef4971a07"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="de684592-3060-4753-b242-a8b4e48c8e2b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="da0239a8-bf21-448f-b04c-cdacde47d1a2">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

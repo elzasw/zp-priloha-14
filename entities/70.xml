@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="70" entityType="PUBLIC_ADMINISTRATION" entityUuid="0abad220-443e-46dd-96ff-1b1d46774448" state="ERS_APPROVED">
+    <revision>
+        <rev>1167b21d-d697-4943-840b-570477441b7f</rev>
+        <metadataRev>ebb5c0d1-e597-489b-9b5c-ede0c298a512</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="a2f3b552-672a-4929-8cf0-de7a28f08dd6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4982f704-fd15-4081-af3b-5dd0a74fe2e4">Česko</string>
+                <string type="NM_MINOR" uuid="427361e7-0b6f-46f4-9e96-fd8b519389d3">Státní zemědělský intervenční fond. Pobočka XY</string>
+            </items>
+        </part>
+        <part partUuid="377eb11e-ddb8-48ba-987a-c76e67c158ef" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="9134569b-9794-402f-b4e5-0b873c2439bc"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10300" type="ZP_PRIL14_SKTEMAT" uuid="06bcc766-b6bd-43f1-b4cf-c9d9ca44ead4"/>
+                <string type="BRIEF_DESC" uuid="f920420c-1cc3-42cd-85fc-d22a1af6cb57">regionální pracoviště orgánu zprostředkovávajícího dotace pro zemědělce a zajišťující následnou kontrolu</string>
+            </items>
+        </part>
+        <part partUuid="c057a531-cb34-4d9d-834b-00e641b61bb3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9b3267c9-2ebc-4459-9baa-e4fb5bf168f1">
+                    <entityRef entityUuid="e6fa360b-bcc1-4daf-b296-14cc9361da5c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f1dec0a4-5587-41f5-a2c0-4cb51322c452" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6586965a-dabc-4313-9ec6-e00c2a192b5f">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6f39ad56-1ef2-4173-b6ab-72940d486c4d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="21740810-a991-43ea-a616-9acb8a69b846">
+                    <entityRef entityUuid="b52b3158-ffa6-4763-bfcd-630a34b14a71"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6535af49-84c6-4148-970c-f93ae6db1094" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="cc9baaf5-dea5-4ec3-8155-3b6ffcb3d1e4">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="22a51810-b405-4228-bafb-2ba91416f236" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="be0d3b39-9eeb-4e98-b080-d289f24ec901">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="823dbaa7-159d-4961-bb5a-3ec1b8ba3667" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f5c0a414-0d3a-44ab-b7ad-bb9607263674">
+                    <entityRef entityUuid="89b1fc6f-21b6-487f-839c-fbd3c236bfbd"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

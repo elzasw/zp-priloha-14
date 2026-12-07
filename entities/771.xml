@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="771" entityType="COMPANY" entityUuid="89caa86f-f17d-4511-ba3d-ae9623b2ecc9" state="ERS_APPROVED">
+    <revision>
+        <rev>0a99d046-9209-4933-bd91-a1188a34b0bc</rev>
+        <metadataRev>e08f579f-bade-4b99-9419-0b2cec64827d</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="e80b144a-94c7-4e82-b04c-603d167d86c1" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6cb141d4-1d4d-4518-b464-f3c86c561859">Textilní závody P. A. Šlechta a syn, a. s.</string>
+            </items>
+        </part>
+        <part partUuid="2b28fb64-6536-45b9-a415-a4b9227e25d0" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d88afe11-6a2a-4780-8ecd-11ad4e4a25eb">Textilní závody Petr August Šlechta a syn, a. s.</string>
+            </items>
+        </part>
+        <part partUuid="f7e96423-1347-4888-bfae-522b1f8b3782" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="68cd9695-df1b-4553-b6ed-7ce46849c36b">Textilní závody P. A. Šlechta a syn, a. s., národní správa</string>
+            </items>
+        </part>
+        <part partUuid="8c096bd7-b551-4053-b616-68849657ba00" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="8974dc11-d610-45bc-bfe0-61b04c50e44c"/>
+                <string type="BRIEF_DESC" uuid="3b88ac2a-ba3a-4c8f-9375-a091d8eed6fe">výrobní podnik ‹dopsat zaměření›</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="e47e0ccf-81d6-4fc5-993d-7bcec860d250">textilky</string>
+            </items>
+        </part>
+        <part partUuid="5cf4a3e0-e94c-45d4-8900-ef9fcd33f0a1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="94ae935f-89ff-47ec-9e0a-ce430be7b94c">
+                    <entityRef entityUuid="179b668b-32e6-4a0e-8ca4-35fd796fd75b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="dd045d8f-8c8d-47f4-8a01-6f8b79968600" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5d1f26a8-a0fb-414e-8db7-1ed5c4f32ee6">
+                    <entityRef entityUuid="dd986be1-bac0-47c2-937e-d54ed4d2c8cc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f28ddad3-4134-418d-8b11-107e6cdcf87c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3b55d7c5-dfe5-4602-bdfc-88ba24732819">
+                    <entityRef entityUuid="a78adabe-115a-4f7e-aed3-a4878a52946a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="efc11f48-2264-480e-b198-22d39b3eff4e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4e1cc5d3-cd2a-42d5-b553-66f8897186cf">
+                    <entityRef entityUuid="8ca1f197-c07a-4134-9efc-943ffe4b2e5e"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="baee3043-9f14-45a1-a9ed-238f71e6f791" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="88e97a58-d76b-4281-bd28-0c2e10536ea0">
+                    <entityRef entityUuid="2b331a20-03fa-43cc-afc2-8a6c3ac051e7"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

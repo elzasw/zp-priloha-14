@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="597" entityType="HEALTH_AND_EDU" entityUuid="4f8ec8b7-ba21-4cfe-bc05-7b62d446f01e" state="ERS_APPROVED">
+    <revision>
+        <rev>b11a7c8d-80c6-4f14-a04f-bb2badd8ac5e</rev>
+        <metadataRev>3de196a0-4363-4c6d-8e12-d8bed85d0c85</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="6fbf74c5-ab66-4142-b4c3-608dedc11785" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="118adc70-7a07-4345-9603-41434d8d76a4">Základní škola XY</string>
+            </items>
+        </part>
+        <part partUuid="90018922-974f-4b6e-9fd0-45af93bfb50d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="470377d6-d5a1-4039-980e-039abf4f9c52">ZŠ XY</string>
+            </items>
+        </part>
+        <part partUuid="626185ec-8eab-44bc-b4dc-39d5430a5064" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="ab49c6b7-6358-4f3e-9230-bf798a9bb544"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90600" type="ZP_PRIL14_SKTEMAT" uuid="c723d190-61d5-4a2f-9ac1-04826e9c4b98"/>
+                <string type="BRIEF_DESC" uuid="a3a222c7-6e7c-404d-8135-637158a9e457">škola základního všeobecného vzdělávání</string>
+                <string type="ZP_PRIL14_CHRO" uuid="e8483c59-de97-4c55-8d70-55505e835cc0">1978-1990</string>
+                <string type="ZP_PRIL14_NOTE" uuid="381daa1b-c47b-4fec-9d17-c926918c7daa">škola s osmiletou docházkou, též při nemocnicích, s jiným vyučovacím jazykem apod.; tato entita smí být použita jen v případě, že v IS CAM existuje archivní autoritní záznam některé z dílčích fází vývoje základní (devítileté) školy a zároveň neexistuje archivní autoritní záznam zahrnující celou dobu existence základní (devítileté) školy</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="ed75804d-df0c-4d6f-8c23-6c65faa178f2">základní školy (korporace), případně druhy ZŠ
+veřejnoprávní školy (případně jejich druh)
+veřejnoprávní korporace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="fd47fcfe-32bd-4ec8-a935-34f603cdf3e6">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+    </parts>
+</entity>

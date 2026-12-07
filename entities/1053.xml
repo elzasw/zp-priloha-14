@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1053" entityType="GUILD" entityUuid="aa0e0f40-02ac-475a-8d23-36d9b1e1c82d" state="ERS_APPROVED">
+    <revision>
+        <rev>5382923d-bbc0-4527-9b0c-2f6e28d79b63</rev>
+        <metadataRev>aa23eea2-d134-458a-a259-42958a8ab19a</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="d41e23b0-428c-4e3c-bd1d-85a69afc5ae5" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="5a9f8a52-5d9d-448b-9ae2-645a9103ffc8">Revoluční odborové hnutí</string>
+                <string type="NM_MINOR" uuid="65f5656b-e99f-488c-8879-baabeee6b77d">Dům kultury název korporace XY</string>
+            </items>
+        </part>
+        <part partUuid="86c88db8-706f-4c9b-af88-caee3fffa0d6" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="193c9ed8-2d00-4388-9243-f9f870a7925e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_180350" type="ZP_PRIL14_SKTEMAT" uuid="053163fe-0419-4ce1-84b3-9d8e89cf3119"/>
+                <string type="BRIEF_DESC" uuid="8df56bbf-aadf-4eac-83da-f2cddf4be361">zařízení monopolní organizace zajišťující ochranu práv pracujících</string>
+            </items>
+        </part>
+        <part partUuid="4539515e-c76f-4a92-9aa5-0cad46045171" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0cf0c018-22e7-4931-8463-90c1009e4bd8">
+                    <entityRef entityUuid="f10a1897-634c-4e6f-8919-bb01d1d56971"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e9252a1d-addb-4a03-82de-62107f4b696a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8158c584-b881-4f08-a45c-47d3951bf22b">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="67968daf-7718-4f0b-9615-6440bf1035f3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2e201d71-410b-4896-9d5f-135e5f5a911b">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="448" entityType="GUILD" entityUuid="d7108c6f-45e8-4877-8cbb-659e2e253198" state="ERS_APPROVED">
+    <revision>
+        <rev>13e4ab74-a489-4a8e-ae9b-d8fbaa2005b0</rev>
+        <metadataRev>2cf87c0b-70e5-49f7-a59d-47f8293f0080</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="1c460240-984e-4a3b-9667-b6b170195511" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="036c61c5-6581-4607-9270-4a56a2b7ab4a">Deutsche Arbeitsfront</string>
+                <string type="NM_MINOR" uuid="3c175f1b-74fa-4182-98b9-319b0444bd2a">Kreiswaltung XY</string>
+            </items>
+        </part>
+        <part partUuid="118f031f-9252-4e89-bbcd-db48b5b6a4e8" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a73fa492-6074-4d11-819c-2a243a1977a7">DAF; Německá pracovní fronta</string>
+                <string type="NM_MINOR" uuid="ff57ba90-675f-4595-a866-c7eaca477a35">Kreiswaltung XY; Okresní správa XY</string>
+            </items>
+        </part>
+        <part partUuid="19a1023b-f20d-4e9d-a2c1-5514694b490d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="1431229b-06d7-4484-b014-41fe139c6d9d"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60620" type="ZP_PRIL14_SKTEMAT" uuid="1483fd9f-9140-4d3f-9158-e6d0460c9940"/>
+                <string type="BRIEF_DESC" uuid="673253a2-829d-478e-8105-5552c03b7a61">německá masová zaměstnanecká organizace</string>
+            </items>
+        </part>
+        <part partUuid="f4ec2137-097e-4630-8317-0e27ae50595e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="722784fb-5e3f-403a-b37c-62e03fa6e186">
+                    <entityRef entityUuid="151403ef-d585-4c52-a95d-dc63dfe2ea4f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a33a9de0-450a-49ab-8542-60e1ec49056d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b08c9a29-1aea-47dc-b6e3-e59850daf7bb">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="adbc6679-ee39-451f-b9b4-16f402428db0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="de7dd6ce-0823-4984-aedb-fbd49e1ef4e4">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="97353382-7a60-47a3-8083-df7d0b673acb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="065e1e20-2899-4b0f-8b09-76e8dca40fcc">
+                    <entityRef entityUuid="59df2644-31d1-4b08-8182-387962c77bb6"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2d440a28-1830-4ba7-be46-d02bd06bde46" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d93fb478-d30c-4aca-a930-9a3454702f26">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

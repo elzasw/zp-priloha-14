@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="446" entityType="CLUB" entityUuid="2571d077-8742-452b-a4ca-927ae4135327" state="ERS_APPROVED">
+    <revision>
+        <rev>bd73622d-3d0d-4eaa-b9f3-5fdea514020e</rev>
+        <metadataRev>66a847e2-f217-40b9-8e4c-11e07631b3fc</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="0faec4cd-649b-45b7-9799-a5ac88fb65c4" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2bfcdf87-0b27-4d4c-a7dc-63740a26afcf">Nationalsozialistischer Deutscher Studentenbund</string>
+                <string type="NM_MINOR" uuid="bfd78f29-e2b0-48be-887d-caf94c11da98">Gaustudentenführung XY</string>
+            </items>
+        </part>
+        <part partUuid="53589a90-c45c-4c5c-a32e-48ef48f57bd6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d5c4be5b-31c6-4d61-806f-f61da20159a8">NSDS; Nacionálně socialistický svaz studenstva; Nacionálně socialistický svaz německých studentů; Národně socialistický svaz studenstva; Národně socialistický svaz německých studentů</string>
+                <string type="NM_MINOR" uuid="206ae697-8ad6-4c59-b605-0d1392aad6ad">Gaustudentenführung XY; Župní vedení XY</string>
+            </items>
+        </part>
+        <part partUuid="7616ec71-8fde-47bf-9527-68f8aaf761f4" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="dfe7e566-71a2-4942-b860-3726b4c16b92"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60620" type="ZP_PRIL14_SKTEMAT" uuid="0d220b02-8850-4bc2-a9f3-af8afb06ab09"/>
+                <string type="BRIEF_DESC" uuid="b1284c1e-5816-451a-8db9-551492d507ec">organizační složka NSDAP</string>
+            </items>
+        </part>
+        <part partUuid="fe0a0acb-7a41-4277-9820-e7a630435edd" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="868882cc-11c6-4b90-858b-cd5840f6efbc">
+                    <entityRef entityUuid="46c57ff0-c046-4d82-8b0c-49aa782df164"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d51b516e-17f9-4e04-b456-4a2d49f2ebe7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8fabaa36-b4e7-4ce0-a42e-1d4bb65ec354">
+                    <entityRef entityUuid="0b79e04c-72f9-4f56-9741-abacda87cce7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4fc73e8c-4ddb-4bc2-b9ae-21cc3cacae70" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="768cb309-a4d7-49b1-8593-4d83a6e520b3">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="06a75e0c-0857-4830-97e4-bdd1cf39f3b9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e7a7e201-d818-40b3-9369-d52dc0f45ab5">
+                    <entityRef entityUuid="32c1d7b5-d679-4cb3-aa0e-c1f556de2f7b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1d0d1938-cf93-4e2d-82b7-8f25d3a22dd6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4b384c0d-8b95-4190-927c-8c2120f3009e">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c2df4fe3-27ac-4763-acb3-49df61956cc0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5608bb30-eac7-4743-8491-90e1c636b341">
+                    <entityRef entityUuid="422f3d52-9dfa-4d1a-b9fa-9e0c13e779d6"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

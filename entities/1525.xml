@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1525" entityType="CHURCH" entityUuid="3e56c7a0-18a5-41ba-98f2-2dd3ef2a7140" state="ERS_APPROVED">
+    <revision>
+        <rev>d2a046c8-bcba-4c2d-a632-9635d1a0957c</rev>
+        <metadataRev>b07f0b01-5ada-4fb3-911d-b95534aa2fde</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="cf750d06-a094-4593-a0a5-a0d7c189fc7c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="30b92593-dff6-42b5-8964-b9093851c01c">Jezuité</string>
+                <string type="NM_MINOR" uuid="0db14944-b5ab-4fb0-ac04-de29a4286626">Kolej XY</string>
+            </items>
+        </part>
+        <part partUuid="5591f97b-c6ae-4f7f-8d86-fbb56a729566" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d822c544-13dc-4c1e-848d-1ef21431cd97">Tovaryšstvo Ježíšovo; Societas Jesu; SJ</string>
+                <string type="NM_MINOR" uuid="a83c81be-865f-4e25-936f-5bfa68ff3bda">Kolej XY</string>
+            </items>
+        </part>
+        <part partUuid="f40d43ee-dcb1-4539-be28-36266058f20b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="5bc085a5-b75c-4bd2-958a-7810590fe517"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250150" type="ZP_PRIL14_SKTEMAT" uuid="e696f378-75b6-4768-af24-c2209466aae6"/>
+                <string type="BRIEF_DESC" uuid="15889a81-6926-4705-9976-b31016b34bb6">organizační jednotka řeholního institutu</string>
+                <string type="ZP_PRIL14_NOTE" uuid="2ffde877-4cf7-4cf7-8435-369d2c99427e">termín "kolej" se vztahoval k vzdělávacím institucím, které jezuité vedli</string>
+            </items>
+        </part>
+        <part partUuid="f8d35078-f9de-4241-96d8-416d74e49b69" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="66d77178-7c36-41fd-8291-53640c3f9217">
+                    <entityRef entityUuid="8cf939b0-0ee7-4748-809e-25fd660ff038"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="135aff86-d3a5-4648-90c0-b9c824c029a3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="20723624-5060-43cd-a819-5c755f883fe9">
+                    <entityRef entityUuid="2fd228c2-2ca2-4833-babb-0d3ce6e59536"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="56ee7ec0-5a5d-4b58-a2b2-7c103058b5c7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="073ea397-d3db-4bbd-a76d-bfd5eea9bcf7">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a7a6a7fb-0cc7-468d-8bb9-d65cea236be0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="21959e5a-e9fb-4860-9fc1-06976d001c3d">
+                    <entityRef entityUuid="724ca7c4-e049-43bd-97ce-49ed422b5370"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

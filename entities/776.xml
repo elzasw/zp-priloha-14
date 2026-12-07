@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="776" entityType="COMPANY" entityUuid="e1fe9dbf-504e-4a1c-be13-2cf278b792e7" state="ERS_APPROVED">
+    <revision>
+        <rev>d23c3691-45af-4f99-a424-acb76e136cfe</rev>
+        <metadataRev>d918010f-aeb8-4ccd-bc5e-7edea838afbf</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="30be44d7-133a-4bc3-a782-9445272d4f38" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="95e4d1c3-2ae5-423d-9241-88a298e54012">Škoda, koncern Plzeň, státní podnik</string>
+            </items>
+        </part>
+        <part partUuid="bde6ad43-64a6-45c0-9948-4fa0bc990983" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="648480bb-1c5b-4543-8307-cc35af0b2b51"/>
+                <string type="BRIEF_DESC" uuid="016159ad-a898-44e3-848d-86693efa2033">řídící orgán samostatných výrobních podniků</string>
+            </items>
+        </part>
+        <part partUuid="52a2f84d-0b59-470b-88fe-ea41ccef707d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7eb74740-3f9a-49ce-a3bb-0a88ee611b9e">
+                    <entityRef entityUuid="65915688-5602-4a8d-b986-fe44d1ffbb24"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="84bdc794-98d5-4ad4-afde-1b0eebb10bde" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="16f9b523-67a9-4cc8-9536-f8e43e253a43">
+                    <entityRef entityUuid="422f38eb-5ad9-4852-ab8d-511d1dc387b1"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a53c137b-bd4d-48ef-aaed-21facbd7bd0b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a565e3d9-0aea-4a9b-b063-e6fa8fd841fb">
+                    <entityRef entityUuid="00587091-b4ba-4de0-99a0-f27130ab9545"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="176e5cd7-7278-442f-989c-f7921afbc798" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="699aa39f-db5f-4251-b733-009bd163d34a">
+                    <entityRef entityUuid="8ca1f197-c07a-4134-9efc-943ffe4b2e5e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

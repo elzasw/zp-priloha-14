@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1399" entityType="GUILD" entityUuid="8fa784f9-b016-4070-b87e-97d67d030333" state="ERS_APPROVED">
+    <revision>
+        <rev>2d1dbf0e-6a23-4a9c-ae1c-67b0a906973b</rev>
+        <metadataRev>023cd0a9-c3ef-4996-922c-84d27e8912fe</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="650be816-8e70-438f-b82f-ccb528cc5db8" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="fe07f974-88cb-4389-a033-d4c98f9c8976">Československá myslivecká jednota</string>
+                <string type="NM_MINOR" uuid="bde30ed0-b314-4b6d-95bb-5e61ae669014">Krajský výbor XY</string>
+            </items>
+        </part>
+        <part partUuid="ffdc8f4f-a1c5-42a9-a865-3091ae9a55f1" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="0433fc51-4fd8-49c7-a889-74235d27665d"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_211100" type="ZP_PRIL14_SKTEMAT" uuid="e51de1e0-3578-485b-b16c-283a515d176a"/>
+                <string type="BRIEF_DESC" uuid="596b9178-22f8-4630-a2d6-d5d3ceff987d">regionální řídící orgán mysliveckého sdružení</string>
+                <string type="ZP_PRIL14_CHRO" uuid="fce10386-037c-4f86-ad80-c268dba93024">-1962</string>
+            </items>
+        </part>
+        <part partUuid="75457cb7-2d11-4ae9-995d-8280a75d8b10" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="97831dbb-0a94-4986-a2c8-e53cb42b7934">
+                    <entityRef entityUuid="e31d683f-1e9e-4b5a-8019-183e63905d6a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e098d820-c085-46e0-b68a-e652954cf5ba" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9a747919-2c1f-48df-8f3d-7a6ae3a1c1f6">
+                    <entityRef entityUuid="0edd2e57-0139-4042-aed3-357b86b3f4d7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c5135904-190e-4f38-9acf-2ab48338c5d4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0fafe5ea-6ef9-4895-a519-22ad40dc8d03">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="59a3f014-9703-40db-8494-09c52ae84e80" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="aec4d81f-49aa-493e-bdc1-8cbe872b72a3">
+                    <entityRef entityUuid="cdcf07e8-97fd-4840-9e05-9f80962823e3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="14e2fe7c-9ed7-4636-8a50-bbb0d8923b7f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c3fd526c-b99d-410e-8e27-9bc000856785">
+                    <entityRef entityUuid="62018d77-1238-48ee-b32e-66662ba6e4ab"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d8f37789-c34a-46a0-b38d-64f93fc5ec15" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2377e703-73ca-4280-9f99-8856b6ec03b6">
+                    <entityRef entityUuid="82d40bd0-ada5-4469-8ed3-62e8fabc2bd3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ae129353-707e-4eef-b55d-d92d2385897d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ae78ff9a-8bf5-46f1-ac5c-d183f6e9cacc">
+                    <entityRef entityUuid="23e17da8-4f62-4074-a2b3-91839f286287"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

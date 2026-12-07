@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1197" entityType="CLUB" entityUuid="fe526fe0-f385-4104-aeb0-539e462d9651" state="ERS_APPROVED">
+    <revision>
+        <rev>fc673e81-5fe6-4dd2-a146-e636a82c0cea</rev>
+        <metadataRev>902bc1df-e65a-4090-99da-fbef19542d68</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="fe19dab1-ca09-475e-80e5-4bb82dbf2d0b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="1a9ea6bf-c8ab-422f-a5ab-621956c19494">Sokol</string>
+                <string type="NM_MINOR" uuid="e8b02843-c853-422b-8739-f2470dca579c">Župa AB, XY</string>
+            </items>
+        </part>
+        <part partUuid="4e3f79d9-6404-4a1b-adf1-d3a2e977feb1" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="789c28d4-fbbb-4b60-bf01-4d7165796eb9">Česká obec sokolská; Československá obec sokolská</string>
+                <string type="NM_MINOR" uuid="71556e02-f319-421d-ba1a-3fcc7f11a5cd">Župa AB, XY</string>
+            </items>
+        </part>
+        <part partUuid="79572e0b-2974-4cdd-adfe-d070aa092aae" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="2a3af328-d434-40bd-8ea9-428e16a09e80"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_200100" type="ZP_PRIL14_SKTEMAT" uuid="f220607a-1408-469d-a8da-13e38e9f9df8"/>
+                <string type="BRIEF_DESC" uuid="748e6774-e4aa-43ca-aa15-0be81568282a">regionální řídící orgán zájmového tělovýchovného sdružení</string>
+                <string type="ZP_PRIL14_CHRO" uuid="a8f94b07-bfc2-45a6-8bae-09653664695a">-1952</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="7041cd2f-9fd3-40fd-adfb-cab4ff8d65d7">sokolové (členové tělovýchovných spolků) - připojuje se k fyzickým osobám</string>
+            </items>
+        </part>
+        <part partUuid="6e9e38dc-94b9-4ac2-a907-885d4a9b5806" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="dcd2f46f-1b1c-411f-ae4a-4b205af1f812">
+                    <entityRef entityUuid="d175d16e-4030-4e1f-acb7-b58976f4c4d8"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="77b991b4-0346-4fe9-a038-d0cd0aac419a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d1922b8a-2b49-4d1c-9c41-e79cb8d71f84">
+                    <entityRef entityUuid="0edd2e57-0139-4042-aed3-357b86b3f4d7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="453af804-d15a-4997-914f-aac5f4261983" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ec0887a0-ec5b-466a-bb77-b143de454127">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="14cdc945-9a5b-428a-83fd-e064d2dbd89e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="44626fe3-0ab8-4d62-b7f3-ea96dd0942e6">
+                    <entityRef entityUuid="32c1d7b5-d679-4cb3-aa0e-c1f556de2f7b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0ef98e64-29c5-43b8-81da-d135a504caaa" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="319eac82-e3f3-40ae-8db1-9322c78f4fa5">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

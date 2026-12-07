@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="349" entityType="PUBLIC_ADMINISTRATION" entityUuid="6e7cde12-3ae9-457b-9ba6-11dbd52a83bf" state="ERS_APPROVED">
+    <revision>
+        <rev>f0eed014-4cc7-407d-a79e-23048378861c</rev>
+        <metadataRev>eeb62526-0d2e-4595-81d8-6e01fcb73f84</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="458d5e71-f153-491c-b95e-d37da43c92a6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d36c37c8-2005-41cc-b316-8fcf69eb03fd">Reichspostdirektion XY</string>
+            </items>
+        </part>
+        <part partUuid="54bba5be-f9f2-4582-9119-47d8f990c910" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b494e3e7-67f5-4b27-8de3-e2281ae1664b">Říšské poštovní ředitelství XY</string>
+            </items>
+        </part>
+        <part partUuid="f997f730-958e-435c-bb57-e5fb64de985a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b06f8af8-ba75-4f68-96a6-54a58da74fb3">Říšské ředitelství pošt XY</string>
+            </items>
+        </part>
+        <part partUuid="d3ffd23e-ee13-4dfc-9a6e-765b325d632a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="3ed9d341-4cd0-44bf-b7cd-0e20a2f52a26"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60100" type="ZP_PRIL14_SKTEMAT" uuid="141f8bbf-130f-4f7e-90a3-25409099d544"/>
+                <string type="BRIEF_DESC" uuid="1bb65fa2-acb5-4abd-8a88-199e51cfa4ca">instituce zajišťující poštovní služby</string>
+            </items>
+        </part>
+        <part partUuid="b6ea98ed-5414-4e17-ac0e-235a1440c5ec" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e389e65e-3848-4212-8040-571059c43340">
+                    <entityRef entityUuid="030a2bf5-8dfb-4293-bc8a-f71b0e9438fc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="956279ae-c7c3-4d65-82ad-c2e5d137e5c5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4ca46c8c-417a-404d-86e2-a343a99ee9f1">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a155a9e1-08b1-45ec-9a2a-6d6e1fbfe885" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0af47a0f-7e0f-4a9c-9aa2-328748e59e8a">
+                    <entityRef entityUuid="849e75a9-bbb8-45f1-a8d5-137dacdd4538"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7c97c211-23cb-426a-bdd6-db538cddb908" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8bedf39d-54b4-4e07-a76d-0a5a3c4d8b50">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8193b3d8-150a-4648-93f4-5741a0ae8d67" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e8341a36-db18-4662-8a7a-7e2a9b968408">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="26a51f94-75aa-42f6-b5d6-9c28dab5afe9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c2d4af2a-e99e-4822-8ac6-c416863fc50d">
+                    <entityRef entityUuid="a3525d2b-c183-4ebb-ae7e-2ad6c0890c98"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

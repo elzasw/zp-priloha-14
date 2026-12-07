@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="757" entityType="PUBLIC_ADMINISTRATION" entityUuid="3525e30f-2231-4948-832d-cdf90454b411" state="ERS_APPROVED">
+    <revision>
+        <rev>c0407ccd-0321-4cd8-bd55-36cdd5afb2c6</rev>
+        <metadataRev>8acbb755-0d1c-4ecf-9ba8-a432969b3a15</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="bc2a622e-c250-46f7-b8a9-7d12aecc7ff6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c7f5d6ce-d0ef-4a71-a59c-c1fad9f81a42">Česko</string>
+                <string type="NM_MINOR" uuid="e4e3e60a-981c-40dc-9a24-8c935fb79cc9">Ministerstvo zemědělství. Územní odbor XY</string>
+            </items>
+        </part>
+        <part partUuid="a22a7a43-2cf5-41ea-b00e-1a0c52c1bd3a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="3bd23ecf-f00a-4161-88fa-dfa8c083a6a7"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_140610" type="ZP_PRIL14_SKTEMAT" uuid="fa4eca79-3638-4b12-a1c9-a6990a9db85b"/>
+                <string type="BRIEF_DESC" uuid="ab54d76a-ffe3-4089-a32c-72adb567a85e">regionální úřad zemědělské správy</string>
+                <string type="ZP_PRIL14_CHRO" uuid="9ef7eb80-dbcf-4c33-9aed-2056042bc3bf">1993-2001</string>
+            </items>
+        </part>
+        <part partUuid="4e8e016a-651b-4bdf-884b-34ea64c2f4c1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fdb434d6-3539-4dda-9d2c-3e9881d941a4">
+                    <entityRef entityUuid="38e34661-cb5b-4019-8522-4dc8f88084eb"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a7757425-f8dc-404b-9396-246de8bb6b16" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1a90f3a8-17dc-4662-b9e0-a282f2a133c2">
+                    <entityRef entityUuid="d69c7d67-636d-4ee8-8998-3ad91050aa2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="739b04a0-ffb7-4a4b-8abb-1d2e8a97ab59" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8d071e7d-c290-453c-9b88-c27b03be8516">
+                    <entityRef entityUuid="fb376ad4-3365-499f-853b-7eaa41ab84c0"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c87d5aca-12f4-4a79-8d66-537f89e814b5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c91a0d14-afe5-4d7e-a23b-8ae1c52522b1">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="40319b43-e000-41ea-8d6e-42e0a4d1f9df" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d2638a1a-589f-43a2-b946-8ef0d63ad20a">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="896c385a-61dd-4147-b5d6-cab9d1d6e257" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="93c8c5c5-ef8f-446b-8a1d-379924a159a1">
+                    <entityRef entityUuid="d2cccb7f-9dac-4e0f-9852-a2b585f731ac"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c1625154-2ee4-4015-91ee-f954475047b1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2761d6db-a0cf-4e97-b4a7-69b4721c60f6">
+                    <entityRef entityUuid="25a4556a-9e77-4979-9a85-cb7d11c1d5f4"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

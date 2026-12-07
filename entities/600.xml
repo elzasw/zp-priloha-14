@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="600" entityType="HEALTH_AND_EDU" entityUuid="495292da-09f7-4483-a9b9-aed246bb951d" state="ERS_APPROVED">
+    <revision>
+        <rev>b5564349-fc38-49b2-9602-9655984b7eb8</rev>
+        <metadataRev>eb616c8f-fb6d-4743-beac-6ab8985009bf</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="53c8c682-55e3-43b6-823b-da36d669f6b3" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8f132161-b578-43d4-9a5a-6dd62d78cdc4">Základní škola XY</string>
+            </items>
+        </part>
+        <part partUuid="448b6fd0-91fa-4320-8167-e75d0097b7ff" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a983bea3-9b95-45c3-a7e3-217588863f59">ZŠ XY</string>
+            </items>
+        </part>
+        <part partUuid="47db74aa-ca6c-482e-ab53-70f2074ed69e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d5b6fcc8-04cd-406e-906f-379bced1b886">ZDŠ XY</string>
+            </items>
+        </part>
+        <part partUuid="40e8a7d6-c189-477c-ad64-e6bd4081a8d5" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="fb65773b-3661-457d-98c2-573ada97c4be">ZŠ XY, p. o.</string>
+            </items>
+        </part>
+        <part partUuid="802b51c5-97bd-460b-83d9-1864ce60ad34" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f10bbfc4-c0ff-4038-8eae-ac149490acbe">Základní devítiletá škola XY</string>
+            </items>
+        </part>
+        <part partUuid="1bbb8ee7-188b-431c-b98c-4f824e6f96fd" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e2f406ac-7e15-4a5a-86c7-5c48b617b6fc">Základní škola XY, příspěvková organizace</string>
+            </items>
+        </part>
+        <part partUuid="72b98b66-3c00-44a6-9897-bebf27d6c1dc" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="e90a0939-a62b-4fef-82d2-73530aa2ebd3"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90600" type="ZP_PRIL14_SKTEMAT" uuid="f6c7923a-8236-4454-b46c-59596e80ebb3"/>
+                <string type="BRIEF_DESC" uuid="ec97d749-cb51-4197-b8a6-992d9928e0bc">škola základního všeobecného vzdělávání</string>
+                <string type="ZP_PRIL14_CHRO" uuid="09d43542-d942-4828-b0c8-27e9c046bb51">1960-</string>
+                <string type="ZP_PRIL14_NOTE" uuid="23f3e0da-46d4-4021-9281-03a731766ccc">též při nemocnicích, s jiným vyučovacím jazykem apod.; tato entita smí být použita jen v případě, že v IS CAM neexistuje archivní autoritní záznam některé z dílčích fází vývoje základní (devítileté) školy</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="c6434aad-f22a-4ff8-8255-e64ed505a191">základní školy (korporace), případně druhy ZŠ
+veřejnoprávní školy (případně jejich druh), podnikové školy, soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace
+příspěvkové organizace (případně jejich druh)</string>
+            </items>
+        </part>
+    </parts>
+</entity>

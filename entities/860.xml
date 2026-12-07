@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="860" entityType="HEALTH_AND_EDU" entityUuid="acf63ce6-b4ee-40f7-b906-eaa40caba239" state="ERS_APPROVED">
+    <revision>
+        <rev>e2168853-23a7-4229-8176-263f33cd607b</rev>
+        <metadataRev>7b9d4913-fb3b-49a8-8c21-444edead2cbf</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="70f31de4-9238-4488-8e74-31328a7a0e23" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="afb761f1-0be9-4c3b-9737-7d11c19b9c2b">Lékárna XY</string>
+            </items>
+        </part>
+        <part partUuid="b43f1795-39a4-460d-a83d-41b457ba0547" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6de46f7b-fd6a-4276-80a1-4b29db2ad9ff">Apotheke XY</string>
+            </items>
+        </part>
+        <part partUuid="b5680e19-e92d-4a7f-974c-8a8bcec72421" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="41513b56-495e-425d-bbe0-62a6e7f77ce7"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160300" type="ZP_PRIL14_SKTEMAT" uuid="1c030b4f-445f-4626-a12d-5209ecce8ec3"/>
+                <string type="BRIEF_DESC" uuid="0761cc79-c395-497b-9003-7861c8950cf0">prodej léčiv a zdravotnického materiálu</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="b916930f-a8d6-4c70-9238-f7c3a1efb71f">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace
+korporativnost - např. společnosti s ručením omezeným</string>
+            </items>
+        </part>
+        <part partUuid="4759d5fa-6cfb-4ea5-b7ac-10db28f19e16" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7dabd6e1-3d00-4a89-aa3a-d8f9623fadf3">
+                    <entityRef entityUuid="49848d11-a2d2-45c4-a109-c189069b1a62"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="879" entityType="HEALTH_AND_EDU" entityUuid="a261c52b-2573-4d9a-87b2-9fd0f857105a" state="ERS_APPROVED">
+    <revision>
+        <rev>866ead41-0d0a-455b-96fe-49ec7555d897</rev>
+        <metadataRev>8541d72b-1dd3-4515-afcf-eb48071c84dc</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="97f135ca-e160-42ca-b1de-57be8487d17c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f362c1ad-f157-4a4b-a2b3-e679af861dc5">Stravovna XY</string>
+            </items>
+        </part>
+        <part partUuid="daa619ba-b966-4d07-989d-fca607241920" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="4f0219c8-5720-49fb-a986-a318fb67df5b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160500" type="ZP_PRIL14_SKTEMAT" uuid="d2820e83-92fc-4129-87ee-64b44a13a109"/>
+                <string type="BRIEF_DESC" uuid="df9db1a0-69d6-453f-be5e-b542ab2345df">zařízení nouzové sociální péče</string>
+                <string type="ZP_PRIL14_NOTE" uuid="1410e6fb-41b8-4cd5-af0a-d96942f1b81f">okresní, nouzová, válečná</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="a8af3e9d-95aa-4c8e-8014-2c4bca8b2a24">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="2d79c403-f362-4759-b9ec-d2292cc8d0b4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d4ab90b6-7b91-42c0-85ab-a75730cb7c49">
+                    <entityRef entityUuid="55efd9b3-ca45-4362-852b-c5069633da62"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ad803eb9-13aa-4fcc-9e51-76614511b5e4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="58c820a4-9346-46a2-8572-e56444dad9b5">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

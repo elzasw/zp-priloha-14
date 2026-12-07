@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="796" entityType="COMPANY" entityUuid="d4cce01d-4042-47c0-94a5-dad95591cdc2" state="ERS_APPROVED">
+    <revision>
+        <rev>55c6f92c-3783-4396-a9e9-0bc959b2c3c5</rev>
+        <metadataRev>38b2e713-81c7-462f-8028-d8ea754cbccd</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="1e91f942-ebd8-4774-a15e-ab90cd24f47f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4d4bc09c-5137-450f-bbb1-6c404feb6e81">Okresní hospodářská záložna XY</string>
+            </items>
+        </part>
+        <part partUuid="9312f326-d645-4ace-ba7a-37dcd3fbfe8d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="5a265ed9-7f99-4acb-ab74-51a2f557425a"/>
+            </items>
+        </part>
+        <part partUuid="8abd509b-3e64-4a55-8742-7f5ad581aea5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a6e9cf41-78a4-4259-83ce-098dc615313d">
+                    <entityRef entityUuid="86313640-9fba-4809-93e0-06f230012e46"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c383984a-58c8-4804-a336-e55a1b25ac04" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="84ac821e-99f8-43cd-b357-341f47bc48dd">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5765fffd-deb3-4c79-a915-d3b24fd91345" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5aace166-7b88-4b07-8e0e-ae3363119cd1">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0929c520-16f3-42c6-8dcd-bbcd4affd866" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1d7ad12b-4efb-44c7-ab2b-3a2012c66939">
+                    <entityRef entityUuid="bcb6c3ec-714b-449b-adf4-637246946266"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

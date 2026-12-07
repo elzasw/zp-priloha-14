@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="89" entityType="PUBLIC_ADMINISTRATION" entityUuid="45ed7381-4cad-40c8-9704-0f09d2e3bbc8" state="ERS_APPROVED">
+    <revision>
+        <rev>c0744f5e-710b-4a31-97d6-45248bafd21f</rev>
+        <metadataRev>656c63c4-5a85-4b82-aa93-d4a410bc41a1</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="7d086ab5-584b-4f48-9c87-f4b333f4f7bb" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0c5e1515-ec79-485c-84d8-3915c0f826bd">Krajský pozemkový úřad pro AB kraj</string>
+            </items>
+        </part>
+        <part partUuid="be84a74d-8d8b-4212-8212-2e89ec8f3e50" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="319d65a5-f24f-4180-b5ea-1b6909fa8320">KPÚ XY</string>
+            </items>
+        </part>
+        <part partUuid="fe0278ba-c792-4e21-9f9f-df8d3aedb80d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ad302c58-7221-4ddc-aeb7-7a03512b2217">Krajský pozemkový úřad XY</string>
+            </items>
+        </part>
+        <part partUuid="d75f9cd6-c710-473b-b56b-d09985d6b5a9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9a2d2642-6ce9-40f8-93b3-27c73b9433d9">Územní samostatné oddělení AB kraje</string>
+            </items>
+        </part>
+        <part partUuid="c2440751-c1fb-4021-8b99-494a1b5b7241" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ac1c00f8-4d04-4ca5-aeb5-60011fe810a9">Územní odbor AB kraj</string>
+            </items>
+        </part>
+        <part partUuid="c0e42d39-48f0-4ae2-b891-37efa9db09ba" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="b15fd67d-6102-4491-b8a0-ee70fcfc161e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10350" type="ZP_PRIL14_SKTEMAT" uuid="1d12a331-f0e7-46b1-80ac-1f1fd9e275cb"/>
+                <string type="BRIEF_DESC" uuid="15ac4e34-150d-497c-a70e-79be73f397d3">regionální orgán pro správu zemědělského majetku a jeho převod na soukromé a právnické osoby a vydávání restituentům, řízení pozemkových úprav, aktualizace bonitovaných půdně ekologických jednotek</string>
+                <string type="ZP_PRIL14_CHRO" uuid="c2f4f211-0788-49d2-97e8-afe76e16c526">2009-2012</string>
+            </items>
+        </part>
+        <part partUuid="8692e066-bfb3-4697-9a53-5eb415745e0d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c1231696-6e00-409a-a469-d23040101018">
+                    <entityRef entityUuid="d90d225e-05c7-433d-8229-a56bbfa5f627"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5d6fdd5b-24ee-4295-8f50-48949628ebb1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8a35b017-532d-4684-9b5e-5239777c9fa5">
+                    <entityRef entityUuid="cdcf07e8-97fd-4840-9e05-9f80962823e3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ed113c2a-fbbc-401c-b1e5-f6c52f541f99" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9c3fbaaf-260e-40ba-bf57-e68f9ab76262">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a80b4b20-3f57-4ddb-91b4-3a2e43184497" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c1e0f9e1-afd5-4f81-bbbf-77f789e8cab2">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="876" entityType="HEALTH_AND_EDU" entityUuid="e175c054-23e4-4726-ba49-482ba2c7d65f" state="ERS_APPROVED">
+    <revision>
+        <rev>4e038181-2472-40c0-ae8b-b91303e926c7</rev>
+        <metadataRev>550cfb99-20ba-4ea0-93cf-6447568e6b23</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="8744891c-18d6-417a-9717-63d0a56dd516" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="689d3447-755c-4a8c-9f31-33ffece493b8">Dětský domov XY</string>
+            </items>
+        </part>
+        <part partUuid="c3530207-a9c9-4d62-bfac-01efb3f8df44" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="0206e9e4-84bb-47b2-b35c-f2939d414b11"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160500" type="ZP_PRIL14_SKTEMAT" uuid="c700ee7d-22ca-46ee-ae0e-b475e27e1a3e"/>
+                <string type="BRIEF_DESC" uuid="094d414d-5877-4dc1-97d5-d9cbb3f01209">zařízení pro výchovu a péči o děti</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="6e07bcb9-8891-4e93-8d6c-30f9e6f8a808">dětské domovy (korporace), případně jejich druhy
+veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+    </parts>
+</entity>

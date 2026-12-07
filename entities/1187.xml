@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1187" entityType="COMPANY" entityUuid="0fc08520-f410-4380-961a-08118f89bbee" state="ERS_APPROVED">
+    <revision>
+        <rev>662216d6-b51f-4848-80ae-80d8167c581e</rev>
+        <metadataRev>2bba973a-8479-4697-9b2c-32ed2e5b40bd</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="17ac71f2-f7bb-44ae-892a-d768383adb9c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f2ffd2df-a48b-4761-bfad-927542d86bb8">Wassergenossenschaft XY</string>
+            </items>
+        </part>
+        <part partUuid="01974cb3-5820-49b3-991e-a24b5d2696d3" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="10e11107-fd10-40cb-bd73-fef6042478b6">Vodní družstvo XY</string>
+            </items>
+        </part>
+        <part partUuid="45b435ce-4f4c-4808-b532-51c77b91decb" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="d046d81b-474b-4a36-b1dc-2ef8eed700a0"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_190600" type="ZP_PRIL14_SKTEMAT" uuid="34a83d75-bdf4-4aab-b258-50c6818d5a2a"/>
+                <string type="BRIEF_DESC" uuid="85c31292-a267-4373-ac92-8c4b3959e0c3">společenstvo založené za účelem regulace toků a meliorace pozemků</string>
+            </items>
+        </part>
+        <part partUuid="a90aa755-2d48-4a75-acef-b935f538abf6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2ff0ba3d-257a-43f6-acf2-d0a39fd5ee4f">
+                    <entityRef entityUuid="75fbf19c-3c4c-46b0-8103-be25422313ca"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b5c23ccb-0627-4e7f-b770-daa42a07d1da" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="907682d8-aa90-4c07-b6e5-215dc5bc4ec8">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="57e0a511-fbf6-4d49-867e-defcf0e92a62" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e39eeb7d-0662-4242-854f-b75fb105198a">
+                    <entityRef entityUuid="f27a11b7-ad92-403b-a0ba-9171d580fd9a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

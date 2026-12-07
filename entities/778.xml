@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="778" entityType="COMPANY" entityUuid="55bf90a2-d01e-4ca0-9a05-4ca0f8366e0f" state="ERS_APPROVED">
+    <revision>
+        <rev>88346ed5-b47d-41ea-9559-b8b5b42be3cd</rev>
+        <metadataRev>eddf8232-2978-4020-afef-79ad5b3c3472</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="70dad66a-aafc-4a25-a9a3-331b57daea66" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="464ede2e-ecbc-4962-a191-18f116016b0c">Mototechna, s. p.</string>
+                <string type="NM_MINOR" uuid="4307ab46-ff25-47f1-8c11-97fb1777b215">Odštěpný závod 32</string>
+            </items>
+        </part>
+        <part partUuid="676019fb-bf58-4384-a067-70dd08443154" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7ab0efb4-3f02-4600-b3d5-8834570f2088">Mototechna, s. p. v likvidaci</string>
+            </items>
+        </part>
+        <part partUuid="0f0e5ce4-e091-46c0-b13b-fab21de775ee" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="78b97a15-c4e2-48ce-b87d-cdda51d2ba72"/>
+                <string type="BRIEF_DESC" uuid="46c1a325-f11d-41f0-a689-c04c6d7c44b8">místní jednotka výrobního podniku ‹dopsat zaměření›</string>
+            </items>
+        </part>
+        <part partUuid="9175022b-d181-487f-a31a-a11e952e066b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8c08d6f2-36f5-400b-8300-b88ddddb54c0">
+                    <entityRef entityUuid="4167f519-c7f3-40d5-8970-869984c8d611"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="fcdec586-eed7-402d-ba13-c3fb620f2748" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e589d6e5-0865-405d-81d8-1901bb8c393b">
+                    <entityRef entityUuid="85cb79ff-c27a-495c-805d-a3486a881a25"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1da479e1-b276-4feb-a743-e5dee08050a6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="36fa1aeb-8cc7-49fb-81eb-36040949a8ba">
+                    <entityRef entityUuid="567c7fa6-ae35-4295-a911-da24df76cc0e"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2bb1345e-1474-4eee-95be-1f397deebc5a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9ae583c9-f358-4bb3-b808-4ee166639748">
+                    <entityRef entityUuid="00587091-b4ba-4de0-99a0-f27130ab9545"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="48fb064b-1c25-4ab4-9605-f46f26e690d7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="98c67665-bf72-47bb-ba33-d36ef9fd0340">
+                    <entityRef entityUuid="1fd0d4b8-97b1-4e96-8972-b256c26af611"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

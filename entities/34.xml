@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="34" entityType="PUBLIC_ADMINISTRATION" entityUuid="8380a2ca-f06a-4464-bacf-f86db6030d48" state="ERS_APPROVED">
+    <revision>
+        <rev>4af8fff2-deac-4672-9f35-49e1fb7318b0</rev>
+        <metadataRev>45276ddc-9df5-4857-be6f-f099c655d8bb</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="0358ed41-7aab-4973-9e25-ad9dd72923f8" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9d738ba6-86f7-4fa4-b4b5-7620f6300ab0">Československo</string>
+                <string type="NM_MINOR" uuid="59d82924-ff56-4173-89f7-e97c3b181a37">Ústřední likvidátor peněžních ústavů a podniků v Praze. Oblastní úřadovna XY</string>
+            </items>
+        </part>
+        <part partUuid="7339160f-a27e-423f-8e6a-87c975943472" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="ac3a8965-5c11-442c-99a7-9661cbe2dcf5"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10300" type="ZP_PRIL14_SKTEMAT" uuid="859d14cd-3a8a-481c-a6ed-e926f0f79145"/>
+                <string type="BRIEF_DESC" uuid="b8cf20af-915b-4907-8056-a5a0d4a183d6">regionální orgán zajišťující likvidaci konfiskovaných peněžních ústavů a podniků</string>
+            </items>
+        </part>
+        <part partUuid="b9894a28-13cf-4d03-9e89-af052580b863" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6a3b097f-4b7e-4748-b850-9f9b8295eb76">
+                    <entityRef entityUuid="2a9dcda5-2866-4054-8d75-114401df36fc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="104f2cc6-0852-47fe-bd70-041f6480df08" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9ea725c6-64d9-4f00-a7f7-f4e37985056e">
+                    <entityRef entityUuid="b14095dd-828b-4645-9cb6-d1d6cf7dab01"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f07870da-9188-42b5-89e5-a5488fc935e7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="79069245-bf4a-4b1e-8f56-410938226e46">
+                    <entityRef entityUuid="87da92e2-e645-4144-92ce-e3f1860585b8"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f0a0c304-1655-4d4b-8f40-623fff25a707" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9c121d53-6bb4-49b2-999c-9594bd368001">
+                    <entityRef entityUuid="748ef1f3-01fa-4e49-b4e8-b6a58f979aac"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7c192099-4033-4a30-962c-8317065b299d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9487e2cf-e433-4f3b-a73f-20565954aabf">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5de15b60-4000-43b4-9a4b-26f1c0a049c4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b870c85c-f474-44d6-b52b-fef67162eccc">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

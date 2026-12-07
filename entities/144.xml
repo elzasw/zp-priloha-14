@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="144" entityType="ARMY" entityUuid="b074ad4c-485f-4066-8bc3-df9780d843dc" state="ERS_APPROVED">
+    <revision>
+        <rev>7a34c6a6-8d7c-4301-b05e-689d6c01dbbc</rev>
+        <metadataRev>3268e0bc-e47a-42ba-808c-05ef5d463581</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="46deef29-d944-4b63-aac8-867f5a45f20c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8ad33950-66d5-4898-8e32-fcab418f57e3">Oddělení ostrahy státní hranice XY</string>
+            </items>
+        </part>
+        <part partUuid="ee8abb32-fd19-43aa-905c-de8c9e7fc54f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="73dd4f1c-fd14-4fc8-ab3c-bebaa2ff65df">Krajský odbor ostrahy státní hranice XY; OSH XY</string>
+                <string type="NM_MINOR" uuid="f11ab546-1c48-4fef-9009-ff1f00855f6a">Úsekové oddělení XY, oddělení XY</string>
+            </items>
+        </part>
+        <part partUuid="d3418395-ddf1-4623-8dae-a115968ff74a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="95aaf343-307a-4fea-b654-e0ac0b12693b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20330" type="ZP_PRIL14_SKTEMAT" uuid="974be72b-c360-429f-bd38-22d38a150eaa"/>
+                <string type="BRIEF_DESC" uuid="d29e011d-c004-4f7e-816c-311da73e2d14">jednotka zajišťující ostrahu státní hranice</string>
+            </items>
+        </part>
+        <part partUuid="3e3dcffc-4912-4e1b-81c9-e4b245ea5c8a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8afa7de6-bf7b-4ecd-8f5e-d9403ec4d132">
+                    <entityRef entityUuid="59e90909-1dcf-4098-b391-f50a48823e5e"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="974b3120-4bd8-4727-9677-cc37e55ae564" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b8a0f687-03dc-48ed-9cb3-20583c3e1fd0">
+                    <entityRef entityUuid="cdcf07e8-97fd-4840-9e05-9f80962823e3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="13aa19d2-b6a1-4177-b0f3-5e09419f86b9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="be5cca01-593b-4bbd-aa85-9f372b418c32">
+                    <entityRef entityUuid="474c8b45-9775-4e04-ab73-851f009262d4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="eb81fa68-96bf-45e7-9f2c-4287605de243" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bc56174d-8edd-48e0-a90a-38ee19de09ba">
+                    <entityRef entityUuid="fad16036-19e7-4d8c-a6e1-b8c75c636825"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="44b0d672-ed36-4450-8def-d8a91fddde32" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="eba9195e-a22b-46bd-b735-0d1fc81d0887">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

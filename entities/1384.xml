@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1384" entityType="CLUB" entityUuid="561e3b03-81f0-4bef-83c1-a7d3ace7d01e" state="ERS_APPROVED">
+    <revision>
+        <rev>f178ebab-5a80-4832-b080-dc52e2029c5e</rev>
+        <metadataRev>c1270cb6-e54c-44b6-b0bf-088dbefc58de</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="c882c060-571e-4df8-ae46-f5e7d1dbb04e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="661a1dff-bb0a-4f25-ba3b-d4b3145866cd">Československý červený kříž</string>
+                <string type="NM_MINOR" uuid="bc4469c1-c699-4437-b8cb-fdf556fe8b01">Okresní výbor XY</string>
+            </items>
+        </part>
+        <part partUuid="32eb82a9-07b0-46d7-8ecd-8f170d68ae81" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="749dd890-8935-4f45-ae0a-9d5838e249a1">OV ČsČK XY; Okresní spolek XY; Okresní spolek ČČK XY; Okresní spolek Československého červeného kříže XY; Okresní spolek ČSČK XY; Československý červený kříž</string>
+                <string type="NM_MINOR" uuid="38ef75ea-3f07-4fb1-b7c9-b115ad88c08a">Okresní spolek XY (jen pro hlavní část jména "Československý červený kříž")</string>
+            </items>
+        </part>
+        <part partUuid="5acdc8d5-c100-4e75-9890-6777b7732bd9" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MINOR" type="ZP_PRIL14_OBLIGATION" uuid="118a80c4-c058-43e3-aebe-ac83928aee58"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_210800" type="ZP_PRIL14_SKTEMAT" uuid="dafec868-d3cb-424b-a308-59cf5fe64cba"/>
+                <string type="BRIEF_DESC" uuid="ceb13128-a85d-4118-a995-5a91c9c8f799">regionální řídící orgán zájmového zdravotnického sdružení</string>
+                <string type="ZP_PRIL14_CHRO" uuid="deaf9416-0b62-458e-a6fe-dcdb46bd360d">1945-1992</string>
+                <string type="ZP_PRIL14_NOTE" uuid="446ac403-ecdb-48fc-b226-4851c1ca3da0">okresní spolek: datace použití jména 1945-1953; okresní spolek se ve vedlejší části PREF používá, pokud zanikl bez nástupce ve formě okresního výboru před rokem 1953</string>
+            </items>
+        </part>
+        <part partUuid="ff323d0c-164a-4050-bb5e-19e1ff585f3a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="85c67498-d382-4a84-a18f-c44e348e1d9b">
+                    <entityRef entityUuid="83de73bd-eb29-4e13-b7b4-6b206ce6e0fe"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a1c5619f-6f73-41ea-b6aa-cc16b3d7a91b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="693adb13-3483-4543-ade1-bdc0d1850f10">
+                    <entityRef entityUuid="0edd2e57-0139-4042-aed3-357b86b3f4d7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a6a39297-061c-482a-a361-c463a035310b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="94828669-7047-44fe-80d0-17fc0b54db16">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e7c26fab-3b28-4e24-9f60-869869140e88" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="944dca55-b722-4dec-afe8-c2d516817575">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="aa7d522f-54d3-4045-b739-1d1301d786e7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b00784fd-f396-415c-9987-2a822490898d">
+                    <entityRef entityUuid="99ff3412-d649-4ce9-96dd-707ed6a5948c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="08d30b89-22a5-4a1b-89e9-578b9cf5935a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c63564c1-0e24-4723-b874-643cc653191d">
+                    <entityRef entityUuid="23e17da8-4f62-4074-a2b3-91839f286287"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

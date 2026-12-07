@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="24" entityType="PUBLIC_ADMINISTRATION" entityUuid="b49697b7-0ea2-4b04-8cdd-af1142c39878" state="ERS_APPROVED">
+    <revision>
+        <rev>dd7c2d12-3305-4fd0-a69a-739e0605456b</rev>
+        <metadataRev>f28022c9-022a-4de7-8572-49d636f6dbd7</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="b1b54bad-149b-4e20-ba23-12dc6512f8c5" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7df85993-0c39-468b-8211-29b5499ee995">Československý národní výbor</string>
+            </items>
+        </part>
+        <part partUuid="758e3815-40ea-4b9d-96eb-e4f7e1c9fbbc" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="3a9e29a5-1b6f-481c-a2be-33b055945b4e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10200" type="ZP_PRIL14_SKTEMAT" uuid="70b10eda-03d0-4c85-a875-b7fe4417dc7c"/>
+                <string type="BRIEF_DESC" uuid="413a8cea-7800-44bd-9277-2ae649327997">organizační složka československé správy v zahraničí</string>
+                <string type="ZP_PRIL14_CHRO" uuid="8d71e729-a9af-4214-ac2f-5b204170c619">1945</string>
+            </items>
+        </part>
+        <part partUuid="f0da2365-26ff-4471-a2f1-548b47e3a510" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ffd829ca-5b20-4b8d-81c6-f53e6ecb779a">
+                    <entityRef entityUuid="c235b4b0-d0ab-47e6-86bd-a5cd7f2574b1"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c29ae5ad-c337-4254-b416-97afba49b397" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="63713a84-d5fd-4bcd-b4f6-833b7933235a">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8c34239a-e765-47d7-ad10-71b3c1bbb8af" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="48cf24a0-3836-4e17-973b-36d8203558f6">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

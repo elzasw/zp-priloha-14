@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="680" entityType="HEALTH_AND_EDU" entityUuid="44ee71cd-b21b-494b-84db-46926ff29282" state="ERS_APPROVED">
+    <revision>
+        <rev>d4093b89-b833-4c46-b95a-719fb5156ff8</rev>
+        <metadataRev>5cd2eecb-9eb4-4fd1-9ee9-381e68d0ed76</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="588c2d5d-8a09-4b62-b313-50d9b6972dd1" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="680ee625-7393-48c1-a83b-6d2ccd964519">Učiliště státních pracovních záloh XY</string>
+            </items>
+        </part>
+        <part partUuid="e8d15d6d-d8d5-4f1e-87f0-6245fb799921" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="eb9e0edc-6735-49fd-9e7a-d1477675bc07"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_91100" type="ZP_PRIL14_SKTEMAT" uuid="eb6ecfc4-3989-432d-9324-f789d70ed481"/>
+                <string type="BRIEF_DESC" uuid="0e547f5a-216e-48a6-8f3a-08b776767730">učiliště odborného vzdělávání</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="40a6c84c-ffce-4aaa-8cff-e28409bf28fa">veřejnoprávní školy (případně jejich druh), podnikové školy
+veřejnoprávní korporace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="af5fb23b-6225-4557-8d16-9d77a848ac3a">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="c122be7a-76e6-484c-8014-0679009318b2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="73fb6226-8a40-46c9-8894-bd650e33391c">
+                    <entityRef entityUuid="83cd1513-6b48-40a9-b55b-c3d08070678c"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

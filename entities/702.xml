@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="702" entityType="HEALTH_AND_EDU" entityUuid="94299599-f658-4c88-bfd7-2a864f24edf9" state="ERS_APPROVED">
+    <revision>
+        <rev>92de875d-4a92-444b-8d9c-b7ae73c6a975</rev>
+        <metadataRev>73d16392-3642-458d-a7af-28fa187ed17b</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="968ad64b-0dcf-4539-a9bf-0178f1c1e6f7" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="bd834a36-38c9-4689-80c2-e0afc6803a12">Škola v přírodě XY</string>
+            </items>
+        </part>
+        <part partUuid="6f89dc89-d87c-4fb7-b44b-bdd7b22e97b4" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="43d1544f-ce32-4707-a7ad-7209e80b895a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_91400" type="ZP_PRIL14_SKTEMAT" uuid="a248215e-961a-4e0d-b36f-11019f827785"/>
+                <string type="BRIEF_DESC" uuid="2e577bc2-87ee-46a4-a15c-de4e8e3b9a67">ubytovací a stravovací zařízení pro školy</string>
+                <string type="ZP_PRIL14_NOTE" uuid="ea89817b-1db4-4446-80d0-51e51bd3b92e">zařízení poskytující ubytování školám</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="f558bc1a-3feb-4556-98f4-193bcdf8db9d">veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace
+příspěvkové organizace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="571bed50-0fa7-43a6-8385-c4536f36a5a0">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="78cb3f76-b0aa-4fa0-b4d0-60a559ea0149" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f4ef035e-2321-4ec9-9984-2aed34db80db">
+                    <entityRef entityUuid="3ce50b1a-ac99-498e-9a69-a7098aaf2b52"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

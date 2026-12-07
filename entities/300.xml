@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="300" entityType="PUBLIC_ADMINISTRATION" entityUuid="027c9b41-f744-440a-8b14-5dc7f25e8d52" state="ERS_APPROVED">
+    <revision>
+        <rev>67f96bd0-5b78-41f6-85b0-00ca59866eaa</rev>
+        <metadataRev>49e1888b-a181-4a0e-a6a3-42a95aec4e7a</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="c49e4f59-e928-4541-87e3-32575bb06fd0" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2b0a1993-71be-4d81-a588-c4932d963d53">Uliční výbor XY</string>
+            </items>
+        </part>
+        <part partUuid="32b2cbcf-453c-4a43-8bec-e7cbb49bbe62" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b0f6bbe8-21a4-4564-8295-4444439c20a1">UV XY</string>
+            </items>
+        </part>
+        <part partUuid="019504be-9bd9-47d8-bf8e-5820ccddadb3" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="cf79ee5b-2c96-4f19-815e-3ed37a7117f2"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_50400" type="ZP_PRIL14_SKTEMAT" uuid="4c6f1b6a-5bd5-41ff-9b5b-0cb5e709b05a"/>
+                <string type="BRIEF_DESC" uuid="049f83d0-4aa3-4b63-9527-2add82a475f8">orgán místní lidové správy části obce</string>
+                <string type="ZP_PRIL14_CHRO" uuid="1ec155b4-5f33-4a4b-9129-c945697addbf">1954-1967</string>
+            </items>
+        </part>
+        <part partUuid="fe4acedd-2a00-45e6-bc76-39bb469613d3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ee19061f-deae-4b2f-b102-767fca6d4cc5">
+                    <entityRef entityUuid="d129956e-e531-4403-9855-952e083413f3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="af0a3316-2de0-4c37-ab34-a9c28e9d8c65" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5cb8bbe4-e459-47ac-8686-5b426b93b815">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="58977c56-c427-4cb7-8c82-8754dd7825ca" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a0602189-cabe-45e2-981d-e76bade12067">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="53a4d674-d76e-4d1f-811b-ae9e73522669" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b454def2-4856-4af7-8d0b-c6fab24b03b9">
+                    <entityRef entityUuid="706f3504-ee8e-478c-93b0-83e00b34b92e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

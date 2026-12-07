@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="620" entityType="HEALTH_AND_EDU" entityUuid="9f929640-b1d3-45dc-af01-838c750cf2cc" state="ERS_APPROVED">
+    <revision>
+        <rev>d281ec3f-892b-410e-9db7-b7655e873bd1</rev>
+        <metadataRev>1cc416be-52ed-4606-8ca7-c464f6a33eed</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="b3075037-c10a-4f4c-a1e8-1c7c88a27662" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="89af83f1-e0c6-442a-a86d-d50f376a0da5">Živnostenská škola pokračovací XY</string>
+            </items>
+        </part>
+        <part partUuid="4837982b-178e-4e45-bd65-a8d4015c8bb5" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="06357638-97f1-4a88-b9f7-5ca6bfb0556c">Gewerbliche Fortbildungsschule XY</string>
+            </items>
+        </part>
+        <part partUuid="f3b30aad-d7da-45ea-a25a-89a8a1ac5b8d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="b44f70e0-0979-431b-8562-ab8fc82cf36a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90820" type="ZP_PRIL14_SKTEMAT" uuid="463823a2-74a7-4b4a-8501-542acf75aa2e"/>
+                <string type="BRIEF_DESC" uuid="63570b88-e619-4758-8fdd-48a35e74e112">škola odborného vzdělávání</string>
+                <string type="ZP_PRIL14_NOTE" uuid="2284c189-3eba-4c5c-8d14-ff521ba437c4">průmyslová škola pokračovací</string>
+                <string type="ZP_PRIL14_TS_NOTE" uuid="58bc6d99-dce5-4f83-a870-56601b96eeeb">nutno též TS 091000</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="00a28fbe-8ad9-4332-b8ca-12609051219a">veřejnoprávní školy (případně jejich druh), podnikové školy, soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="a6f7ac68-f70c-4f39-8017-db5daced635b">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="84253e09-2ec3-40ab-b7cc-66244c0615f3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bdf3e498-bf20-4cdc-af7c-0802acfcbaa9">
+                    <entityRef entityUuid="4a294dc3-cc86-44bb-a438-20e8a0c1a54e"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="24fc8887-0ad2-48ae-932c-ae810bde03cf" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d5900fd6-626b-4e31-a3a2-a68232b04f3e">
+                    <entityRef entityUuid="cd0de01d-20d2-4a00-b8a2-f3cca4b0fa9d"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

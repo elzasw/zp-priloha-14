@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="656" entityType="HEALTH_AND_EDU" entityUuid="4960fae5-f390-43a4-8763-72b2864c440f" state="ERS_APPROVED">
+    <revision>
+        <rev>b9dc0d4f-10d9-410e-9ae3-5d503014f6eb</rev>
+        <metadataRev>133ea851-de11-4706-8349-1d256a0dc6be</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="12dadda2-e51f-4976-82b7-03a6943bc17c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="43b953d3-4d6c-4425-a8a4-6933dc6e377a">Jazyková škola XY</string>
+            </items>
+        </part>
+        <part partUuid="92457353-4700-4ea9-abdc-aa658eaec928" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="55ecf7fb-7361-4e04-be32-fe9859d59b1c"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90860" type="ZP_PRIL14_SKTEMAT" uuid="f1d44a0f-89f7-4f18-a2fa-826f8b2ff4ec"/>
+                <string type="BRIEF_DESC" uuid="1809086f-ed4e-4938-8a53-bb762bd3061e">škola zájmového vzdělávání</string>
+                <string type="ZP_PRIL14_NOTE" uuid="0493daf6-16f2-48c4-b6b9-47e22b78cc34">Státní jazyková škola, Jazyková škola s právem státní zkoušky, často v kombinaci s jinými školami např. Obchodní akademie a jazyková škola s právem státní zkoušky</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="989129ad-53bb-477a-9f78-2ffd255b546c">jazykové školy (korporace), případně druhy jazykových škol
+veřejnoprávní školy (případně jejich druh), podnikové školy, soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace
+příspěvkové organizace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="3dfc7182-4b9e-478f-add7-78805aceb816">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="8fe20950-06de-44ab-a6a7-b51c569f35c4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bbbb5611-cec5-49a2-8d1c-6a806d8c0a4c">
+                    <entityRef entityUuid="36b8ef8d-2c83-49d9-9bb7-948d43ce2bba"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

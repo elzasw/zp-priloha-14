@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="693" entityType="HEALTH_AND_EDU" entityUuid="4370e210-17fa-4de9-ada9-c94a73361751" state="ERS_APPROVED">
+    <revision>
+        <rev>b6213acb-dabe-45f7-9c60-b1ec0379a56e</rev>
+        <metadataRev>6ed2e61f-bb4c-477a-ab65-9bb6a3a9bd21</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="aba051f0-0e33-4a7e-ad17-6ede28bb701e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="1c3b5afa-7cdb-4b15-a24c-c7ec4ede7abe">Praktická škola XY</string>
+            </items>
+        </part>
+        <part partUuid="5ed6068b-b223-4a27-8f4d-84ed0bb27988" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="14fc960f-051a-4726-83d8-16040008748b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_91200" type="ZP_PRIL14_SKTEMAT" uuid="f863884a-8675-4f31-a186-bcdc7608de6e"/>
+                <string type="BRIEF_DESC" uuid="44cafac8-157a-4bf3-90f3-f78f6b97a055">škola pro handicapované</string>
+                <string type="ZP_PRIL14_NOTE" uuid="6189bad9-b87c-42f0-9e06-73a05c7139f3">po ukončení speciální nebo základní praktické školy</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="aeb75598-4be9-40ec-b095-1b0d3b12471a">veřejnoprávní školy (případně jejich druh), soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace
+příspěvkové organizace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="94533cb2-328e-4d14-823c-cd037948afe5">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="1ed30c70-0eb0-449d-8871-07ecabc77a38" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="95b95a9f-06d1-430f-ba71-1fb2e1c1f37a">
+                    <entityRef entityUuid="fdba39e0-4d97-4d70-b699-31101d57872d"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1594" entityType="PUBLIC_ADMINISTRATION" entityUuid="f1e6ac59-410c-4899-a1c4-99779bfd155a" state="ERS_APPROVED">
+    <revision>
+        <rev>5e1201aa-c4f7-41f7-88d6-3bfd2a3eee96</rev>
+        <metadataRev>525dffc9-d9da-4334-9e7c-7712f35f101c</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="361f00eb-6b3e-4c95-9f51-36517bca6e13" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e2c1c9bf-7e1d-4bac-b6e5-6fe2ad6ef938">Archiv města XY</string>
+            </items>
+        </part>
+        <part partUuid="6a09589e-886c-46a4-a96a-82155c43c315" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="5d4b5ae6-3be7-4066-9174-ac1ddaa1f8cf">AM XY</string>
+            </items>
+        </part>
+        <part partUuid="fd5e0859-99c8-4f4a-8eb3-c5b0f7b13e5c" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="02f58f40-0087-4ee4-a990-d20692b8a91c"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_280400" type="ZP_PRIL14_SKTEMAT" uuid="fd1c68d5-c83e-4d7c-84f3-725446555138"/>
+                <string type="BRIEF_DESC" uuid="4beb1eaa-5c53-4b59-9406-6886dadd8fac">archiv úřadu místní lidové správy a městské správy</string>
+                <string type="ZP_PRIL14_NOTE" uuid="b805deaa-4046-45ff-a9bf-a024f816b7fb">platí pro archivy měst Brna, Ostravy, Plzně, Prahy a Ústí nad Labem po celou dobu jejich existence</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="ebc1bb5e-d769-4f5d-be94-3b08a0814600">akreditované archivy</string>
+            </items>
+        </part>
+        <part partUuid="e1ec6555-5dfc-4680-9e29-5178b6d5b4e1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4def37c8-225c-497d-9a20-c2ec45be268a">
+                    <entityRef entityUuid="ce16c06e-23a5-4514-a031-d7dbb244ccd6"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6b2c32a9-c0b8-4e4e-9f4e-fb2884c54336" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b59f2046-28b9-4b8f-bf3c-1d3b4d962c48">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5ed5393a-541d-44d8-88ac-8cc4247e8942" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c9be5113-a841-46e6-951a-332a4b3eca72">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="463" entityType="GUILD" entityUuid="34b18456-63ae-4658-9ab9-717197b681f5" state="ERS_APPROVED">
+    <revision>
+        <rev>4a297ba5-7fd6-48f9-8af8-da14dd33e438</rev>
+        <metadataRev>7746c765-791d-46af-a083-887656f48040</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="c46b119d-67d2-457c-bba9-327e4f6cff7c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6a8d7eee-27fd-4ecb-9dce-e1e6fdbc4159">Reichsbund der deutschen Beamten</string>
+                <string type="NM_MINOR" uuid="4e357351-3c8d-47f6-9cb4-ed2579f86309">Kreisabschnitt XY</string>
+            </items>
+        </part>
+        <part partUuid="28db4e5e-1980-41d6-942e-d8180fb16f20" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="905eb75d-27da-403b-a002-882ca9663fef">RDB; Říšský svaz německých úředníků XY</string>
+                <string type="NM_MINOR" uuid="0ac783ad-8261-46ec-86d9-6288b5a06b69">Kreisabschnitt XY</string>
+            </items>
+        </part>
+        <part partUuid="cc44a06a-69f8-49e1-b70f-887f0190d1f7" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="1db95456-310b-482f-a7d1-16419300e9b6"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60620" type="ZP_PRIL14_SKTEMAT" uuid="bcb495f9-b8d5-41d8-aad2-6cf9d476b063"/>
+                <string type="BRIEF_DESC" uuid="9f50ea70-9d4f-4496-b8fe-e19307a27b31">přidružený svaz župního vedení NSDAP</string>
+            </items>
+        </part>
+        <part partUuid="b22cea84-627e-43fc-bd81-5c43d2afd882" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7bcb5b2d-e89f-48c7-8ce9-13b916ac41e0">
+                    <entityRef entityUuid="151403ef-d585-4c52-a95d-dc63dfe2ea4f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="aa779ab9-edc8-47d3-8714-3ae035f48403" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="db7c345d-690e-41b2-8341-f784e0d6c0de">
+                    <entityRef entityUuid="bf4d2a5e-9ad9-4383-bdf7-fd0b655b0907"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b03421ec-aa49-4c8e-ad32-08c346a58f10" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bfbf8f73-ea66-482f-b9a0-5153d01d23fa">
+                    <entityRef entityUuid="0b79e04c-72f9-4f56-9741-abacda87cce7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="959780e6-3aa1-4771-85e9-3157163dbf64" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="33828a3f-52ef-417a-b0f9-b16d15c3d20f">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b62530e3-f4c3-4970-8fee-d4cb50201330" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="024f517c-2d0a-4bd5-afe7-3cdd82152638">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a7eab4df-155c-45ec-8b89-ea4186f1f1d4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="309e9e74-6a00-495a-8e0c-b748dd4fefe5">
+                    <entityRef entityUuid="422f3d52-9dfa-4d1a-b9fa-9e0c13e779d6"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

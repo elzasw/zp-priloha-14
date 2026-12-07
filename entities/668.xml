@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="668" entityType="HEALTH_AND_EDU" entityUuid="18308baa-10e1-41da-90fc-1f948f0193e5" state="ERS_APPROVED">
+    <revision>
+        <rev>c55e172d-fefb-4e0b-8150-f0f990e73598</rev>
+        <metadataRev>58cb9637-1662-480b-beff-f610f294ef79</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="a0a55112-f912-4b74-8b4d-87132e5f4a4d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="cb59414a-2b18-4e60-8fa3-88cfaf0d7714">Vysoká škola</string>
+                <string type="NM_MINOR" uuid="ef47ca12-62e6-47f7-9a11-36df4e93c424">Fakulta ‹specifikace›</string>
+            </items>
+        </part>
+        <part partUuid="5476f331-bc5c-40ef-98cd-4048b3606ad9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="02467399-b828-4a2d-9fec-a9710e2fec75">VŠ</string>
+                <string type="NM_MINOR" uuid="7f4e36d4-ae16-4f8c-8d9c-19ba27ba6bb2">FX</string>
+            </items>
+        </part>
+        <part partUuid="a74710d5-2853-421e-88d4-3eaa523a439f" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="3b1d6945-68d6-411c-8703-53b42a2c8590"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90910" type="ZP_PRIL14_SKTEMAT" uuid="61984cb8-9817-4e30-b9a3-08e942bd54ce"/>
+                <string type="BRIEF_DESC" uuid="3ddb290e-1cf3-4c2b-8109-eff80df52984">fakulta vysoké školy</string>
+                <string type="ZP_PRIL14_NOTE" uuid="10eec0f8-b37b-45bd-b825-0e7c7fb202c0">tato entita smí být použita jen v případě, že v IS CAM existuje archivní autoritní záznam některé z dílčích fází vývoje školy a zároveň neexistuje archivní autoritní záznam zahrnující celou dobu existence školy</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="57a19a29-1ed9-40a1-be29-f32398839481">fakulty (vysokoškolské korporace), případně zaměření fakult</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="36ec62b7-9932-446a-9855-dce883dc2941">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="7325ca63-80df-409b-a083-c3b0ff1810d8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bffce287-a331-41c8-95ee-f04c13629bdd">
+                    <entityRef entityUuid="6aa73460-421a-4180-8e2d-23599db3b5b3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c3030828-0f81-4cf6-8e70-a2b2832b1d95" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="cf31b3ba-25d1-4c19-8237-d2deb98c6a37">
+                    <entityRef entityUuid="b8f3b684-d46a-4c0f-b2cc-ad8ef4971a07"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="20179116-b542-4bd8-b52c-c4a623962de5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6a5138d8-4db1-4011-9fed-cfe401645f49">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="873" entityType="HEALTH_AND_EDU" entityUuid="2ad74148-80a6-4322-ac8d-aba8036e7395" state="ERS_APPROVED">
+    <revision>
+        <rev>bcc5feb8-a662-4cac-955b-7803ac93faa9</rev>
+        <metadataRev>59f819fc-f6fc-40d4-9f10-09f9d46c4a16</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="3d978a82-512e-465d-abfe-c8f0440050a3" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c47f7f3d-a517-43db-b710-80d30d333099">Ústav pro přestárlé a práce neschopné XY</string>
+            </items>
+        </part>
+        <part partUuid="d10d51d5-e44e-49bf-a2ff-f9daff15c4c0" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="66dc7ad7-4318-4dbc-899c-ee73823bbe42"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160500" type="ZP_PRIL14_SKTEMAT" uuid="61f23800-6600-4caa-8734-4f7524bcefbd"/>
+                <string type="BRIEF_DESC" uuid="6fddc1f6-f804-4b18-a612-a45b274e8f31">zařízení denní sociální péče</string>
+                <string type="ZP_PRIL14_NOTE" uuid="4f655268-32d9-4e87-9895-25f48e586a5b">okresní</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="1a465ae6-8238-494a-aea4-21080a6e76ff">starobinec</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="c9de8110-c507-4108-9ba0-01a09378230b">ústavy sociálních služeb (korporace), případně starobince (korporace) a invalidovny (korporace)
+veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="3d2c64d9-6419-490f-99b7-a7525745fc96" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0b990b64-9574-4937-9297-815fa773b724">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

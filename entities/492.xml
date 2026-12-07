@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="492" entityType="CLUB" entityUuid="6f6af0d9-f5c8-46ad-87f8-4af06d82c297" state="ERS_APPROVED">
+    <revision>
+        <rev>37abebb0-9868-4fff-8368-e50e000e9d49</rev>
+        <metadataRev>cbfcf825-9b52-4332-994c-f68ace366d38</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="4e3f65e1-c9ae-4c99-8136-6e1f70e60a02" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6f48b65a-962c-4066-bd1d-74f19cb01bb4">Reichskolonialbund XY</string>
+                <string type="NM_MINOR" uuid="92e684ef-544c-4dca-87aa-8a16a67a97f0">Kreisverband XY</string>
+            </items>
+        </part>
+        <part partUuid="1b3051b8-9a7d-4c1c-92c9-4561ee384c1b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="15d90cb9-358c-4f07-9617-f88967d0acd4">RKB; Říšský koloniální spolek; Říšský koloniální svaz</string>
+                <string type="NM_MINOR" uuid="916e0c00-d10b-4d72-8f32-a3a550c89d99">Kreisverband XY; Okresní svaz XY</string>
+            </items>
+        </part>
+        <part partUuid="500acb46-3686-4f7b-8ef4-5154e2387e1e" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="655d7f08-a5fd-47d1-a7ee-bd0e7dc56266"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60800" type="ZP_PRIL14_SKTEMAT" uuid="a38196ce-b94b-49ad-b6dc-fcf804703002"/>
+                <string type="BRIEF_DESC" uuid="1be6ecf6-1245-4e83-9419-21837d00c29b">spolek pro znovuzískání bývalých německých kolonií</string>
+                <string type="ZP_PRIL14_NOTE" uuid="56b652d6-88e8-4e43-9967-8513ec8fc9d1">rozpuštěn 1943</string>
+            </items>
+        </part>
+        <part partUuid="68a5964e-c66f-4642-83ed-32b4f7c210f6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7ad68e80-9bad-47c2-a0f8-4c722bf79fa6">
+                    <entityRef entityUuid="387fa46f-e32d-4176-b4a6-a15613471f82"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="56b9af39-6a35-4522-8439-b279a9e78d8f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="dc8f779d-18f6-4b6b-8f13-bcfdc4b81ef8">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9b29b014-92dd-4499-a614-8c4e2ac4312f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f7983562-58ec-4d8c-9395-750d10d5c1e9">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e1e7c7ea-320d-45d8-964c-6269802581d2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1acf72ad-8a16-48bb-9e61-7148203d7a1e">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f2b6348e-c40f-48db-bd2c-eb9b115015e3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2d12b03f-11b4-4043-aa05-736b53acb3a1">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

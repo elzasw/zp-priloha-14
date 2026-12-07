@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="272" entityType="HEALTH_AND_EDU" entityUuid="06f6e60b-7fa0-431e-9fd5-2f5d95366030" state="ERS_APPROVED">
+    <revision>
+        <rev>bab40419-ba86-4fe1-bc60-ba5f0d5bf655</rev>
+        <metadataRev>7bb0d3b8-2df2-4479-8070-7d20bc7549b7</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="a8eb169c-d333-4960-ba9c-7c22c0e9569c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="cdb2cadd-128f-4f6d-b049-6f2e5b54db4c">Místní osvětová komise XY</string>
+            </items>
+        </part>
+        <part partUuid="679e843c-d2af-472b-b1d1-da0bfbfdb8b8" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="ba5941ed-615e-44dd-8731-935d04050834"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_40650" type="ZP_PRIL14_SKTEMAT" uuid="26d9bf3e-c889-47a2-93ee-a7b5cf4097cb"/>
+                <string type="BRIEF_DESC" uuid="5a2ed928-8f59-42d1-97e1-236513e1f74b">orgán pro zajištění osvěty a kulturní činnosti</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="17d9be2c-1163-4a09-a0fc-416df881e345">místní osvětové komise, případně městské osvětové komise</string>
+            </items>
+        </part>
+        <part partUuid="be1a1ebe-0599-4cc1-ab05-a33d866dc30b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c780ab3c-ffe4-4675-8583-cf602efe51bf">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="37a8ed9b-f33f-48ea-ab82-5d832cd4275e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9c454f7a-87a3-4789-9071-d4fa430dd669">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

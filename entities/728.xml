@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="728" entityType="PERSON_INDIVIDUAL" entityUuid="7a0f5526-d62d-46d5-a815-f3165f363afd" state="ERS_APPROVED">
+    <revision>
+        <rev>a211250e-569d-48f8-9bb3-c7c701963c56</rev>
+        <metadataRev>d61bb719-043f-42dd-be60-8377834e2c43</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="ba259b0d-4424-49ec-85ec-ef28fedb88d9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="07a8fdb5-5030-4a80-b55c-cd928c95f62e">Bubian</string>
+                <string type="NM_MINOR" uuid="8cfdc1de-84f6-40be-839c-4862af0e6efd">František Maria</string>
+            </items>
+        </part>
+        <part partUuid="bd60bf01-0d43-444c-8775-862e045a1f34" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3b3c1b58-30bb-4b5b-a82b-93185b18d568">Bubianus</string>
+                <string type="NM_MINOR" uuid="cd8692ce-8f72-4569-9b94-780c2afd1d9b">Franciscus Maria</string>
+            </items>
+        </part>
+        <part partUuid="1e6fae80-b4e0-4a1c-a0a7-fc94e29056d3" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="e9ac6e5e-786d-477a-825d-ab0f4b258e1c"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_110100" type="ZP_PRIL14_SKTEMAT" uuid="01599865-072e-492d-a2a6-ebe6961b35ed"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_110200" type="ZP_PRIL14_SKTEMAT" uuid="a1ba43b0-e246-45fe-a192-a31124527f7d"/>
+                <string type="BRIEF_DESC" uuid="89c5de9c-1bb1-4fde-b249-cb10d1ce5eaf">minoritský mnich, děkan v Dobrušce</string>
+                <string type="ZP_PRIL14_CHRO" uuid="18b58a95-a59f-4e37-884f-190b8e23ca41">působnost od 1620-působnost do 1635</string>
+            </items>
+        </part>
+        <part partUuid="c12a65df-939e-4266-bb3b-fbb4029fcc8e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_FUNCTION" type="REL_ENTITY" uuid="c7e59bc1-41b4-45e1-8d06-f4475ed1e28b">
+                    <entityRef entityUuid="51a1b986-4dc6-43b5-a3c0-6d17205e2668"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="260145be-0952-4b8a-b7c1-38a250340923" type="PT_REL">
+            <items>
+                <entityRef spec="RT_FUNCTION" type="REL_ENTITY" uuid="d975c248-f678-42d4-aeb3-f8acf5dc00ee">
+                    <entityRef entityUuid="81fe68ad-85e1-48e4-a868-dc81a8d37023"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="69c37697-da49-48e3-9749-ff44188c5474" type="PT_REL">
+            <items>
+                <entityRef spec="RT_FUNCTION" type="REL_ENTITY" uuid="12fa9888-b18e-498e-8071-658263bddd60">
+                    <entityRef entityUuid="6f75d1a5-9188-4ea2-b8bc-350e8893ac3a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

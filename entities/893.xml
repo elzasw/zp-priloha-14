@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="893" entityType="HEALTH_AND_EDU" entityUuid="70895bcd-e876-41b8-b2e3-571a42368772" state="ERS_APPROVED">
+    <revision>
+        <rev>83247cc1-8e4e-4acd-8562-ea82a21ba461</rev>
+        <metadataRev>e02f51b1-1586-4c68-bb41-7394059da157</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="fc006f55-7d39-4b13-bf5f-5ab4ceec2752" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8dbb9398-17cb-4cab-8c81-f12e48e4081b">Poradna pro volbu povolání XY</string>
+            </items>
+        </part>
+        <part partUuid="e320a30f-94e7-4ca5-ad1e-652fde32edcd" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="4ef2cf9f-e0fd-48d6-b4ac-8cb45b5d46fd"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160500" type="ZP_PRIL14_SKTEMAT" uuid="76f8822a-42ab-4d33-aab7-01c731d92a6f"/>
+                <string type="BRIEF_DESC" uuid="0b00b6d3-d988-4b18-a720-87caaed7b08a">zařízení pro sociální a právní péči o děti</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="ac4e8288-3d69-4ddb-ae23-24c2b11e4f9a">poradny pro volbu povolání
+veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+    </parts>
+</entity>

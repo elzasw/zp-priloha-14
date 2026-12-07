@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="675" entityType="HEALTH_AND_EDU" entityUuid="ffe5fb94-dc40-4a2e-9f81-2c042a166c14" state="ERS_APPROVED">
+    <revision>
+        <rev>f781080c-6ec6-41fc-88de-cd0b656f55ef</rev>
+        <metadataRev>32c3cf65-05c9-4cd9-bdb6-c412ffc69434</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="1aadcdb9-7c11-4680-b963-0239a60010c2" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a3e634d2-9e01-48b1-b1a5-e8dfed0f30a4">Učňovská škola XY</string>
+            </items>
+        </part>
+        <part partUuid="aacacbff-8a25-4666-9604-1ed201c7e288" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="fb76840f-28a7-47ac-a59a-b842445a69a4">Berufsschule XY</string>
+            </items>
+        </part>
+        <part partUuid="4e8417b7-c35b-4732-9812-dd3ed9a43b3e" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="07921d97-4063-41b8-8b54-e52b667e88da"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_91000" type="ZP_PRIL14_SKTEMAT" uuid="20d25418-b491-487b-92e7-29ab272220ee"/>
+                <string type="BRIEF_DESC" uuid="162fc7aa-e614-4af6-9a17-7c88ac97cf4f">škola odborného vzdělávání</string>
+                <string type="ZP_PRIL14_CHRO" uuid="2c9068f7-d54f-4a6a-af8c-eaa6d03e8a83">-1946</string>
+                <string type="ZP_PRIL14_NOTE" uuid="27c8c255-f14c-4192-9797-5161f39f7799">technická, zahradnická, práce, pokračovací</string>
+                <string type="ZP_PRIL14_TS_NOTE" uuid="8bdc480c-0f79-4976-ab0e-7221a79397e6">nutno zapsat též do dalších TS, např. 90830, 90840</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="e1486eb8-64b2-414c-a970-f80e5489d18e">obor a zaměření - např. oděvní a textilní školy (korporace)
+veřejnoprávní školy (případně jejich druh), podnikové školy, soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="791bf02c-22f4-40d7-b567-d9c883a5aba0">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="eb703d9b-2405-41ab-abb4-edc985df983c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3233ac85-50d1-4915-af79-a274909bcb2c">
+                    <entityRef entityUuid="8078f4a6-d7fb-493f-a048-94c093c429d7"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

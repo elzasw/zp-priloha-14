@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1086" entityType="GUILD" entityUuid="e350231f-6704-4b78-947b-f5677b2fc381" state="ERS_APPROVED">
+    <revision>
+        <rev>3f3eddf4-de7a-47dd-b44f-852ca36287fa</rev>
+        <metadataRev>9c97a8fd-4bc7-4c45-bc79-d494c4a25c5b</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="eb941721-98ba-4c8d-9559-e705234e00bf" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="eea9ff6f-ab67-422a-aaa3-0d5ea8802094">Vysokoškolský odborový svaz</string>
+                <string type="NM_MINOR" uuid="b12efdca-753a-477c-a3cf-43039bc4bf36">Koordinační odborová rada ‹název korporace XY›</string>
+            </items>
+        </part>
+        <part partUuid="c7f565db-a250-4e61-9663-7844d11541df" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="0f237c93-1ba4-45e5-a268-24f22b45cf2d"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_180540" type="ZP_PRIL14_SKTEMAT" uuid="7940223d-8450-4981-896f-2d8730f45dae"/>
+                <string type="BRIEF_DESC" uuid="85821c45-031d-480b-8bf4-1bc63cd4c7de">nezávislý odborový svaz v Česku</string>
+            </items>
+        </part>
+        <part partUuid="917b0a8f-6ae7-4952-b49a-cb56aadb52f9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="46529e3a-a24c-45f7-aeb0-469bbc246bc5">
+                    <entityRef entityUuid="7fb71135-6900-495c-8eb2-5462908cbb45"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3c6fa577-a6b9-4db1-a931-55155eed85f3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="003ad5de-b3fd-478a-89a4-fc2692e986ed">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d3756eb5-c9fc-4919-8316-082d79a66837" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="93ca73f5-5979-4d4c-a65e-a376c5704580">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="264b8caf-0f04-4dbf-8931-80c1b5441559" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fafb0d0d-dca7-4a7d-8036-b16a1cb80964">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="100695b0-8cdb-43bb-9c90-f01e3be5f9e1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3b967518-22c8-464d-b86c-c20aa97199e1">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1260495a-8920-4e9b-b8f8-b6064661fa1d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8ecc3dee-98cc-41ac-bdef-5ada78538539">
+                    <entityRef entityUuid="56a8e146-2dc1-4a70-aa70-f2aca133e2e8"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1383" entityType="CLUB" entityUuid="347a6749-3aed-4e0f-824c-3ee84f248e5a" state="ERS_APPROVED">
+    <revision>
+        <rev>3f3cabe3-9f34-452c-b67c-fd8a1562c13c</rev>
+        <metadataRev>dcd6d817-dd84-4209-902b-a6e92738b5ac</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="ec696eff-f767-4af6-ab64-1f0722ff028b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="589d95ac-645c-4a81-826d-86a2ca929590">Československý červený kříž</string>
+                <string type="NM_MINOR" uuid="7bede78a-dc42-478d-af19-75bb9735bf4d">Krajský výbor XY</string>
+            </items>
+        </part>
+        <part partUuid="c7957b09-60c2-43b6-8130-8e16257c5ba2" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b2d942c8-3797-4aea-94ee-7c53cdbd49ea">KV ČsČK XY</string>
+            </items>
+        </part>
+        <part partUuid="754cff2e-cebc-4bfa-a4d5-793d231f7a1b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f05b1dda-a349-4355-bc5b-17859b000bde">Krajský poradní sbor Československého červeného kříže XY</string>
+            </items>
+        </part>
+        <part partUuid="11086449-6697-47b2-8347-9260e6c8d5b1" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="bc343489-977b-430a-86f8-4693695e921a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_210800" type="ZP_PRIL14_SKTEMAT" uuid="5a6af296-a607-4181-b475-723525b69709"/>
+                <string type="BRIEF_DESC" uuid="6af94ab9-848e-4f65-9499-3ab78e5f8351">regionální řídící orgán zájmového zdravotnického sdružení</string>
+                <string type="ZP_PRIL14_CHRO" uuid="9938afd3-29c4-491e-99f5-c535739a8423">1949-1990</string>
+                <string type="ZP_PRIL14_NOTE" uuid="0c205592-88ea-4601-80ae-0acebdf0b904">Krajský poradní sbor Československého červeného kříže XY - datace použití jména: 1949-1953</string>
+            </items>
+        </part>
+        <part partUuid="338cf6be-20c9-4945-912f-96008d761304" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7efd642a-e3c7-4a7b-880c-b3021c23a1b7">
+                    <entityRef entityUuid="83de73bd-eb29-4e13-b7b4-6b206ce6e0fe"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d274274d-8eb6-4007-afcc-ce27edd851e5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a93fd7ba-3b29-46b0-b67e-25c9fb649e85">
+                    <entityRef entityUuid="0edd2e57-0139-4042-aed3-357b86b3f4d7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5246daf3-3f31-40ab-99be-b9ec11a993d3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b7bf326c-86d5-49b5-bbf2-77cd48892fbc">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="07ce94b1-6f1d-4e8c-92fb-7143bbd81473" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0aafabf1-c2ec-42f3-a724-26d32449beb9">
+                    <entityRef entityUuid="cdcf07e8-97fd-4840-9e05-9f80962823e3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5c872974-8214-442b-af81-1f939d0510dc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d97da3a5-a2dc-4cae-b477-c18f0ccc069f">
+                    <entityRef entityUuid="62018d77-1238-48ee-b32e-66662ba6e4ab"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5267ca3f-a765-4754-bac5-3394659b6ae9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e7c216af-086b-469a-a786-16da36470f76">
+                    <entityRef entityUuid="23e17da8-4f62-4074-a2b3-91839f286287"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

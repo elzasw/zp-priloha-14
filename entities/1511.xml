@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1511" entityType="CHURCH" entityUuid="47d163c9-f429-4a5b-aa1f-5b8cd9475e17" state="ERS_APPROVED">
+    <revision>
+        <rev>820fbb15-bf01-48a2-babb-19067f5007f2</rev>
+        <metadataRev>d103f6fa-ce4d-4c3b-9052-46fac750c900</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="92c80a7f-b943-4435-b742-f284db76008a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a0549ffb-8ed4-440f-b48a-269a6e9e14e3">Farní expozitura XY</string>
+                <string type="NM_SUP_GEN" uuid="a4fc0a04-e3cd-4ded-95b3-b38603e9fb7f">římskokatolická</string>
+            </items>
+        </part>
+        <part partUuid="f9eedc26-9a4f-4c66-be81-a45cd7e2b1cf" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d73bb481-e2b4-430a-ad05-a8eda8d4c534">Expositur XY</string>
+            </items>
+        </part>
+        <part partUuid="14f430f6-5c50-46ec-9519-2a99ea4bac1b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e42862e6-b1d1-4713-8ee1-5967847810dd">Seelsorgeamt XY</string>
+            </items>
+        </part>
+        <part partUuid="4a65010e-a531-43b4-9642-7cf4f932b1c5" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="7ab9cdd3-e33b-4944-a95c-e5be13931c3a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250140" type="ZP_PRIL14_SKTEMAT" uuid="fcd94942-0f1e-46e0-b2bd-096b20f36c03"/>
+                <string type="BRIEF_DESC" uuid="55e5ffda-fd8d-4ab3-8c85-790ca77e1856">místní organizační jednotka římskokatolické církve</string>
+                <string type="ZP_PRIL14_NOTE" uuid="975cad68-ee5e-4fa0-bc3e-a54a4de08ae6">VAR se používá dle období existence</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="ab0e5804-41f7-4541-9f1c-e2d7f2ff2193">soukromoprávní korporace
+veřejnoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="b1ce0be3-02c1-4849-993a-319c83d0a3ac" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="323acd72-8ba1-4770-a716-02e10c6a7433">
+                    <entityRef entityUuid="a5606a33-b683-4274-bb0a-41a4f602add1"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6501d84e-e582-47b8-9d15-cae169ba193e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e53919e0-94a1-41f1-a956-c72ab5d30c65">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="62d2e3b1-adff-4987-8f6d-5ab0865a58cb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2559c958-5e74-4c35-ab53-469490aa6c13">
+                    <entityRef entityUuid="724ca7c4-e049-43bd-97ce-49ed422b5370"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

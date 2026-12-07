@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="645" entityType="HEALTH_AND_EDU" entityUuid="6ac28a3e-c3d1-4c69-8216-6679d0affbf2" state="ERS_APPROVED">
+    <revision>
+        <rev>62fa5164-5b5e-4e1f-82f9-e9820dcc044e</rev>
+        <metadataRev>69627e35-1882-4dbf-a46b-f65cedfa3659</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="c238fe84-37c7-4585-9d46-bc88acaf8a73" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="cbc8bece-4e40-4558-9b9b-09c47846295a">Kupecká škola pokračovací XY</string>
+            </items>
+        </part>
+        <part partUuid="f560ab22-d1f6-405b-9b4a-649f82f5aa1a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b5f24b03-ba32-41b0-a89e-8d48e32e13cc">Kaufmännische Fortbildungsschule XY</string>
+            </items>
+        </part>
+        <part partUuid="d063a945-6848-4aa1-96b9-67f6ab5d6555" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="de750fa4-17b0-4456-a483-42556b5df606"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90840" type="ZP_PRIL14_SKTEMAT" uuid="5719efe0-c490-4525-ae55-41cd8b996f74"/>
+                <string type="BRIEF_DESC" uuid="160a46db-1c1d-406d-af61-03afd8bd1247">škola odborného vzdělávání</string>
+                <string type="ZP_PRIL14_NOTE" uuid="430e3b2c-8970-4781-b1f4-1370def7d8af">gremiální kupecká škola</string>
+                <string type="ZP_PRIL14_TS_NOTE" uuid="8654a01f-7600-4ecf-96d0-c257a9958e84">nutno též TS 091000</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="b1dca3f0-34c6-410c-a5ab-894b61638a6f">veřejnoprávní školy (případně jejich druh), podnikové školy, soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="a9f648e1-95f9-467a-bd7d-5d2de964e1a5">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="edddc3ac-4aca-4cb3-9790-c15abc6fa566" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f258d2d1-a69a-4411-a15a-4f83a67b86fa">
+                    <entityRef entityUuid="2cfe9fbf-93ca-4598-bb93-3dc955ba3a80"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5575d9c2-5c98-407d-aca2-37b978875a8e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="34cc2a0a-54b0-47c1-b708-77a706799555">
+                    <entityRef entityUuid="cd0de01d-20d2-4a00-b8a2-f3cca4b0fa9d"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

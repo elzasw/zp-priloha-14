@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1601" entityType="HEALTH_AND_EDU" entityUuid="6c03aad1-61fc-4600-b104-d64737793225" state="ERS_APPROVED">
+    <revision>
+        <rev>9963bc39-3ecc-490d-9520-3a03516f3d50</rev>
+        <metadataRev>dd263d3d-beb4-40a5-96a1-0e009409483e</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="7c4947f9-b30a-4ceb-a52e-c95063aa8352" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b8637134-686c-4698-9308-9371206b9ad0">Archiv ‹podniku AB› XY</string>
+            </items>
+        </part>
+        <part partUuid="bd3a65c9-2b1b-465f-86a0-acfd92e86929" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="a6da5cf0-bfbb-4868-9413-3993dcb7773f"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_280600" type="ZP_PRIL14_SKTEMAT" uuid="f4a8f435-8411-44a9-ac21-02fede8ef2ee"/>
+                <string type="BRIEF_DESC" uuid="0d6e3f1b-a4b5-42fc-b597-8a4d076e151d">akreditovaný archiv</string>
+                <string type="ZP_PRIL14_CHRO" uuid="0bf29f3f-a9e5-4c7a-b403-9ea5140e0ea7">na základě akreditace podle zákona o archivnictví po roce 2005</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="85b1bf9d-1f89-4941-9ff6-1f6375c5dd24">veřejnoprávní korporace, případně státní korporace
+akreditované archivy</string>
+            </items>
+        </part>
+        <part partUuid="7b0b39a4-f378-455d-8887-41e189f12344" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a002cad9-fec5-472e-8f7e-0f4d1cf79a8f">
+                    <entityRef entityUuid="9491df73-0bef-4132-9604-141e8ac6fb86"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="76cb0d95-6763-4243-8cc9-7a5e0970cce7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5149eed7-a741-4444-8414-30257ea46038">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

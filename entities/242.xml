@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="242" entityType="GUILD" entityUuid="f980cacb-908d-4a66-b9e1-eba19f3798dd" state="ERS_APPROVED">
+    <revision>
+        <rev>30209ebd-7f3f-4518-8c00-9782b82ddf64</rev>
+        <metadataRev>2cc8439a-b0c0-436b-b0f2-6fb45075f277</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="637cf374-e58f-4130-9b3d-800b9b4c8389" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d96ac343-f3ef-4df3-a38a-7cde38ef83e9">Společenstvo ‹povolání› XY</string>
+            </items>
+        </part>
+        <part partUuid="cca3fd55-88b7-4317-910b-ac535afafa95" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c0c32903-d683-46e6-8f31-f720a178f013">Genossenschaft der ‹označení povolání v němčině› XY</string>
+            </items>
+        </part>
+        <part partUuid="e2479068-5a27-4c93-89a5-96a84839981f" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="4ec006ee-07ac-4f89-92d1-25eae89163d0"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_40610" type="ZP_PRIL14_SKTEMAT" uuid="b42b28cd-18ab-4bfe-8fb1-5671703f0f31"/>
+                <string type="BRIEF_DESC" uuid="6ebe2ca7-792d-4e0a-970d-6383b2f1b2a9">profesní sdružení živnostníků v oboru ‹doplnit›</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="535cdd8b-6ff1-41a0-8b72-49e4042fb833">obor činnosti</string>
+            </items>
+        </part>
+        <part partUuid="2ef73951-d392-4524-9eae-128c732253ab" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bd573e34-e1a2-411a-841a-38cacf0c3f2a">
+                    <entityRef entityUuid="deb7bb68-9303-4dab-a1d6-3090fa1e88ba"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9f6e4eb0-c903-4e4d-9da1-61cb2667b5fa" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="93a39916-c88d-40a4-a342-f48089319787">
+                    <entityRef entityUuid="5dd4bba8-bc28-434d-9134-dd7735aeacbc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="90c885e4-3e5c-468f-9b32-eb29c8135386" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ad24e511-5bee-4b1b-b76c-938a2460f148">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

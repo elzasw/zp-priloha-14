@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="813" entityType="COMPANY" entityUuid="d3df7324-bd1b-40ba-b99e-55cc7b183ef5" state="ERS_APPROVED">
+    <revision>
+        <rev>bceb90db-776e-4301-ab07-3a9397019351</rev>
+        <metadataRev>bfec9531-b632-4d5f-bc25-08147542a383</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="c8f20147-7cf8-4dbe-91c2-6b04a591b477" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c49f059d-d30d-4578-943b-225b3347bce6">Dopravní investorská, a. s.</string>
+            </items>
+        </part>
+        <part partUuid="91006182-19a8-410a-ba93-d0adaa22cd34" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e6b2711b-9224-4bec-ba96-7d0299be42c5">Dopravní investorská, a. s. v likvidaci</string>
+            </items>
+        </part>
+        <part partUuid="8a216e74-2e59-4f31-ab0e-b0c1c15aeb79" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="60e6935b-d907-4d1a-ac9a-529cff03460f"/>
+                <string type="BRIEF_DESC" uuid="d64f65eb-a00c-4880-ad08-775f671f5698">nevýrobní podnik ‹dopsat zaměření›</string>
+            </items>
+        </part>
+        <part partUuid="8e756704-7578-4634-8bca-57326408531c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="72095b23-9d0f-46ef-88d2-5a39e446aeea">
+                    <entityRef entityUuid="c015a439-66e0-402a-924f-3dccd93a145f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="15d32d47-bdf3-4627-898e-66e6cc5d966e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="dd639ffe-65e3-405d-996d-b48ead56bec6">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3cd86e5d-9f22-4d5c-9073-e21eee8d32be" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2cdcaf46-c950-44ab-919d-710d9ed450e2">
+                    <entityRef entityUuid="a78adabe-115a-4f7e-aed3-a4878a52946a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="038fe7df-4a4f-441d-964c-e797ddb25856" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7370b6b9-8b6c-4444-a2c0-bb6db090d0d4">
+                    <entityRef entityUuid="2415dffb-f760-4c0c-803e-c4667e2e166b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0cda443e-d086-43de-99fa-a9023ac115e0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="88d958c2-16ee-413f-8e41-e05d74d898c9">
+                    <entityRef entityUuid="1fd0d4b8-97b1-4e96-8972-b256c26af611"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

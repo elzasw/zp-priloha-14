@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="193" entityType="PUBLIC_ADMINISTRATION" entityUuid="2c1fa049-46ed-4679-827b-ebbd6f21b486" state="ERS_APPROVED">
+    <revision>
+        <rev>52f11e7e-e78a-4b1b-bb76-4f5283811111</rev>
+        <metadataRev>5b847d39-1595-4e8d-aeaf-e7d06e25d305</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="908f2f13-b68e-4b69-a4c0-628937ba68cb" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="79710c8f-19ee-4368-93ea-fd46a85ebcb9">Berní správa XY</string>
+            </items>
+        </part>
+        <part partUuid="d447dbcb-ca5d-4ec9-a8fa-5bd6886dcd4f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="25f348cd-a3f8-45aa-a178-8bff2d709b57">BS XY</string>
+            </items>
+        </part>
+        <part partUuid="86f2451a-4aaa-4775-90c2-c468a21344a1" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="72555e45-7162-49e9-b1e9-6fd6c766faf2"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_30230" type="ZP_PRIL14_SKTEMAT" uuid="51809393-6c87-4ae5-ba12-4a06551c65b0"/>
+                <string type="BRIEF_DESC" uuid="36850c3e-2fbe-4d3d-aa98-f3b08c1e5e4f">finanční orgán pro správu daní</string>
+            </items>
+        </part>
+        <part partUuid="072aae3e-4f2f-4880-995e-51f829f4a8ff" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="16c8f70b-13e9-4692-8353-da7c3ba78cb9">
+                    <entityRef entityUuid="7b41477e-25ef-4a18-b6a3-c47b3a5134f5"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="422ddcf1-f64d-4116-b604-6ea1f3e6195d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b21b5f0c-8a01-4466-a7e3-69a1f93d5a27">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="aa580ba1-f2e6-4ba4-9d15-4d6889163299" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f68ad246-6f31-41fb-8eba-e7dde79d6dc2">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

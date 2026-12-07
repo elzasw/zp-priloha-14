@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="773" entityType="COMPANY" entityUuid="d33f0a90-afb5-49a0-b402-b87f9cbc0457" state="ERS_APPROVED">
+    <revision>
+        <rev>6f9c0581-0076-407a-ac09-bcc367caf33a</rev>
+        <metadataRev>03c71464-8dc5-4a61-afa5-bfeace2dfbaa</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="089569a8-59e5-491a-94c9-91aa7e63685e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="33844ec1-001e-45b7-bf83-bed5b2d8b912">Technolen, n. p.</string>
+                <string type="NM_MINOR" uuid="9f259514-e454-4fd1-9211-9c4978c171f4">Závod 08</string>
+            </items>
+        </part>
+        <part partUuid="3e0d9881-e644-448f-acf9-51b735dbae5f" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="1eab925a-0092-4d42-95aa-7f48e0f4fa10"/>
+                <string type="BRIEF_DESC" uuid="d7b0470e-7b4c-45c9-aa3d-d0bf920c8b4c">místní jednotka výrobního podniku ‹dopsat zaměření›</string>
+            </items>
+        </part>
+        <part partUuid="efc3bacb-dcbd-4384-9ae7-f1ff7c6ec147" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3655fcd3-4041-435a-89a2-bf9aed500765">
+                    <entityRef entityUuid="179b668b-32e6-4a0e-8ca4-35fd796fd75b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="192b03f3-630d-4108-9479-13bf3eb0c84f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a6e6baf6-e22a-4ae7-98d4-626e52b26274">
+                    <entityRef entityUuid="78b46ade-5402-4e0e-9491-7af34acc71b3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e59a3fb5-46b2-42ef-9813-cf720d63066b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9dd257b2-329f-44e3-8b08-1171518c446f">
+                    <entityRef entityUuid="cb0c1a7c-2146-4b4a-9925-dccb98b8444f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="17b96357-f3a3-498b-b75e-d55715a874f1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="99a6a591-0f35-4427-b56f-dc5a34b89ecc">
+                    <entityRef entityUuid="8ca1f197-c07a-4134-9efc-943ffe4b2e5e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

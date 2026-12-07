@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="109" entityType="PUBLIC_ADMINISTRATION" entityUuid="4abfb699-3017-4f81-ab2e-ec2ca86e29aa" state="ERS_APPROVED">
+    <revision>
+        <rev>624010ad-30d0-4ab6-aa4d-264dd5cab879</rev>
+        <metadataRev>98abb908-185f-4763-8a8c-3158aa952c54</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="1a45bcb4-ec4b-45ad-aea8-b5d01700f54a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="27f11312-b305-4162-9429-14628fd28ea8">Okresní vyvazovací komise XY</string>
+            </items>
+        </part>
+        <part partUuid="9dfeeaad-4069-4daf-a19c-148557a460d0" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9c23172c-1767-45f3-b2f0-d537a8e28796">Okresní komise pro vyvazení gruntů XY</string>
+            </items>
+        </part>
+        <part partUuid="477ae39b-1642-4b24-8857-7e5ca5e0806a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="00fb389b-3277-47d1-83cf-0b3f630f6e7a">Grundentlastungs-Bezirks-Kommission XY</string>
+            </items>
+        </part>
+        <part partUuid="45617b04-7e3a-46fa-9ad7-b540c2951a1f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7b218400-7e20-45f9-ab4a-aa83197697d8">Bezirkscommission für die Grundentlastung XY</string>
+            </items>
+        </part>
+        <part partUuid="e9d38f5f-03fa-4c46-9f9b-1a567522a3ca" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="9084b21f-a7bf-4580-8ffe-08979d55010b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20230" type="ZP_PRIL14_SKTEMAT" uuid="bff709a2-5308-4dfd-b691-04c08e09b60f"/>
+                <string type="BRIEF_DESC" uuid="c894d663-cb81-4316-baab-eb280e0545ac">regionální státní orgán pro vyvazování z poddanského svazku za náhradu</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="57029d28-b306-4c38-bfde-c56ba1c283c1">vyvazování z roboty</string>
+            </items>
+        </part>
+        <part partUuid="35325003-09b5-48bb-9d17-e090af75fa89" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b4d3a1ed-5ec6-4c94-8893-76f45aab4996">
+                    <entityRef entityUuid="f9f0049a-d8e5-429b-b58e-650fa52856f8"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="63e96e48-dba5-4f58-9af6-b222dd5c277f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b75f5167-6834-409c-b59e-fbb2368e5d6b">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="79a84eee-c282-44e1-bd7e-48903f31d5f4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e3fb7879-1178-4e28-9adb-b862c171b0b3">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c2efe657-7113-456e-b518-2af0e5250f4b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c982b420-3541-4a61-9144-fc2fefac75f5">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6a8cea0a-f5b3-4d4a-8769-458a2fb681b7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="367ba237-af7e-4693-84f2-637bb2cd4d58">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

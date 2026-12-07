@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="868" entityType="HEALTH_AND_EDU" entityUuid="f29b2520-907d-436a-b170-fe31876a2ff2" state="ERS_APPROVED">
+    <revision>
+        <rev>b3665454-a14d-4511-ae7a-e757e91b016a</rev>
+        <metadataRev>f70af0b6-aaa6-4ca4-8df4-f89043a6d0d3</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="a602b24d-c0d3-46de-89a4-c90ca992a261" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d23ede27-4811-46b0-b576-f6e0c79f8e27">Nalezinec XY</string>
+            </items>
+        </part>
+        <part partUuid="43d98f32-68b4-4178-874f-fa51b49452dc" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="de0aa57d-fda5-42f5-8f20-4a31fe332d5b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160500" type="ZP_PRIL14_SKTEMAT" uuid="429eac74-a609-42c3-9803-298b0704b180"/>
+                <string type="BRIEF_DESC" uuid="167c13ab-3031-4a8f-a502-7fb658b6e136">zařízení pro výchovu a péči o děti</string>
+                <string type="ZP_PRIL14_NOTE" uuid="e8305695-486b-4135-855b-916802b513b8">zemský, okresní</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="754842af-8bf5-4208-b1a1-847cff31e478">zemské, okresní korporace
+veřejnoprávní korporace (případně jejich druhy)</string>
+            </items>
+        </part>
+        <part partUuid="6b64f932-b7f0-4129-af4f-5205f8e87acc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="69fa71df-fdfb-4b6a-8c77-207234ed2803">
+                    <entityRef entityUuid="36d28671-0146-4978-8296-323c0f0c9391"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

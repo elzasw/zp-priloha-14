@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1239" entityType="CLUB" entityUuid="0621ea5e-c636-4f6f-8409-a8c9ca77761c" state="ERS_APPROVED">
+    <revision>
+        <rev>f30fe242-78c3-4721-a15d-ff037f11c0f3</rev>
+        <metadataRev>bc46a92d-b47a-45cb-903b-ae6b652ba2d6</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="4937055b-fc6a-4757-9eeb-7bfa832b294e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8f48658d-5c7e-414b-8e45-1ec47eefd683">Rakouská společnost Červeného kříže</string>
+                <string type="NM_MINOR" uuid="e959d0ad-07a7-4abb-b771-788def123954">Místní odbočka XY / Místní pobočka XY</string>
+            </items>
+        </part>
+        <part partUuid="cc989c44-21cb-4030-8c67-00d487e4cce7" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3ccf4341-a1fd-41d2-9ecd-d6fcc4791082">Österreichische Gesellschaft vom Rothen Kreuze</string>
+                <string type="NM_MINOR" uuid="4d4d64bf-b9da-4316-ae53-3f823258fa3e">Zweigstelle XY / Zweigverein XY</string>
+            </items>
+        </part>
+        <part partUuid="8687c5f4-797d-49dc-89cb-810f031f4fc3" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="5fdb26b5-0594-4b79-9721-79b3f20f3109"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_200400" type="ZP_PRIL14_SKTEMAT" uuid="fa589960-dfe7-4c98-a076-554d28166958"/>
+                <string type="BRIEF_DESC" uuid="a66dcb82-ab82-49e7-b8f4-0ee7edf70144">místní organizace zájmového zdravotnického sdružení</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="30132efe-9a71-4780-b3b0-bb89f12bf153">místní pobočky (organizační útvary)</string>
+            </items>
+        </part>
+        <part partUuid="354fdb90-6932-4c3f-b226-e0215ac0e254" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="08fa5307-1ca1-434c-a8a5-47cc88d65070">
+                    <entityRef entityUuid="83de73bd-eb29-4e13-b7b4-6b206ce6e0fe"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="13dbe211-075e-4567-9114-a0228aaf0667" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5e9da96f-4b28-4eb3-b8f8-aaae8d42b749">
+                    <entityRef entityUuid="0edd2e57-0139-4042-aed3-357b86b3f4d7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="212866f7-3c6c-4ca9-be58-73800639280a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8b99d846-0043-4abd-b6a4-840c407337d2">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f2e307a1-1947-4e81-8ff6-aa3fc5437bdb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="cf6f6781-a5a3-4934-8233-24408148c03a">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7a83035a-bbba-429b-bd49-95ab4011bcfc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6be050d4-998f-470a-b44d-091e6a318f8c">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

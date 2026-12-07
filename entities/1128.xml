@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1128" entityType="POLITICAL_PARTY" entityUuid="b52c5485-91bc-4868-88fd-e3dad8f78d5e" state="ERS_APPROVED">
+    <revision>
+        <rev>71b9a120-1b2f-46a8-9b4d-d1c23761ea00</rev>
+        <metadataRev>b0ba92fa-27ba-4cc1-8757-5b0d17d31cd3</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="a92d8d1c-25f1-41ba-92cd-0000a6b3ba40" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c942fe9d-66e7-448e-8ed1-f6ec7126e0d4">Československá strana sociálně demokratická dělnická</string>
+                <string type="NM_MINOR" uuid="aa68666e-e5cb-43fe-815d-dc7e02dac306">Místní organizace XY</string>
+            </items>
+        </part>
+        <part partUuid="5668c68e-ab7e-4de2-a2f9-8ef2be34910d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="53ca2c75-98e9-4f52-8bb7-5bfd3ae22216">MO ČSDSD XY</string>
+            </items>
+        </part>
+        <part partUuid="d9312993-f110-40fc-864b-fc9dc1f7095b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="f71d2cca-a04c-46f9-86fe-95a403ee2d3f"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_180600" type="ZP_PRIL14_SKTEMAT" uuid="e956caf1-384f-443b-9289-f1e8d4313da8"/>
+                <string type="BRIEF_DESC" uuid="1b159d1c-dad5-42e4-9435-9b9838b27c14">místní organizace politické strany</string>
+            </items>
+        </part>
+        <part partUuid="edbad145-fa8b-4558-93e4-d98cbf87192a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3b38fa17-54a6-47ff-b412-598df489c529">
+                    <entityRef entityUuid="0b79e04c-72f9-4f56-9741-abacda87cce7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="530bd251-5b9c-4e12-ac28-7c51562236c5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="826ed6ad-b4ac-43b5-9397-3f1c5b005b1f">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="413fa427-ad25-49b9-9119-2791b18970cb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6d6c470d-5b67-4e88-87e6-4ff38facbc26">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7c041001-9a39-4422-ac63-ba41213e16ce" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e6e0e027-266c-4a4f-ae9c-e8d0d391367e">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="823" entityType="HEALTH_AND_EDU" entityUuid="389a9b12-af02-4568-b33f-8481c1750fe3" state="ERS_APPROVED">
+    <revision>
+        <rev>4999d1ac-bbde-4316-b2d3-3cd4e8c21d2c</rev>
+        <metadataRev>459531d8-f802-45d9-8178-1c8715702c1c</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="817c36f0-2228-4f1c-a23c-9cb44aff096c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2a9f5d41-3d2a-4d97-bb0c-ef96e2207541">Závodní ústav národního zdraví ‹název korporace› XY</string>
+            </items>
+        </part>
+        <part partUuid="aba7848f-3c50-44b5-8a58-ff95f1de54d4" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3015c728-de54-4ed1-89c6-15ef5cb14b43">ZÚNZ ‹zkratka korporace› XY</string>
+            </items>
+        </part>
+        <part partUuid="2b2c9571-7706-4d7d-a3db-fc1d25973e43" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="63890bbb-08b0-4f4d-9cf9-c8bc05dd5bc7"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160120" type="ZP_PRIL14_SKTEMAT" uuid="3fee15f8-5aa3-4a14-b678-b181fc3c736d"/>
+                <string type="BRIEF_DESC" uuid="d193c857-68be-4a82-abc9-b574fab2964e">zdravotnické zařízení s řídící působností</string>
+            </items>
+        </part>
+        <part partUuid="b5c78565-ca8b-4254-8c7d-409878335e7f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="24868703-292e-404e-989f-ef7320b2cd42">
+                    <entityRef entityUuid="617da3a9-15c0-4a89-99fe-fb86eb77fda6"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b6b840d6-a108-4ab2-8a81-e7f9683c20d2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8b0af948-a885-427e-bd6f-7078bc460202">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c4187391-b2bb-48ec-a329-bc1ebd812093" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8282fdcb-ccfe-4305-872f-97eaf2563fb7">
+                    <entityRef entityUuid="cf1b16ff-2154-45e3-a12d-95959a5c0312"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

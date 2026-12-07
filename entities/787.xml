@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="787" entityType="COMPANY" entityUuid="81780fd4-cd9f-46d3-9c69-40b726cb4d8d" state="ERS_APPROVED">
+    <revision>
+        <rev>94f1c7dc-856c-4c61-bbd4-688fab69e931</rev>
+        <metadataRev>2dcd5897-6937-4041-bfdd-d724b0a9997f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="d31c47c8-fc1c-44c1-ab36-686294d1a975" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="08bb2ea5-be7f-4fc7-9f18-110aa3fd17e4">Elektrárenský podnik XY</string>
+            </items>
+        </part>
+        <part partUuid="9d86ccac-b95f-4166-8719-8460017f532d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="2b1e96b9-4634-404b-aadf-f5c2a66a62fa"/>
+                <string type="BRIEF_DESC" uuid="a3d6e3f0-fd1c-4fde-9e81-07211207e261">podnik v oblasti energetiky</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="b808f51d-b722-49ec-9434-8688ce036fc2">elektrárenský svaz, elektrifikační společnost</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="a73e9ad2-cdd5-403e-92d1-e5fcf6a5e1f7">elektrifikační družstva nebo elektrifikační společnosti
+soukromé podniky, případně další druhy podniků (státní ad.)</string>
+            </items>
+        </part>
+        <part partUuid="4b07f300-624c-4548-baf5-ba2653afef03" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="94755eb4-9bed-4941-b090-2abc668f0ac0">
+                    <entityRef entityUuid="ce1f6d12-91b9-4db6-b8cc-f69538c52d98"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="849af966-d312-421a-bc7f-d15a13c5763d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1891fe1d-bf05-41e0-a78c-63941b13d099">
+                    <entityRef entityUuid="181f46cf-abd4-41be-afeb-dc8634a20f66"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f1ae9c04-255a-4a6a-9238-c3df037a6aea" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bc0e8a1b-9c4c-44e7-bf7d-9e5e234b70a0">
+                    <entityRef entityUuid="8ca1f197-c07a-4134-9efc-943ffe4b2e5e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

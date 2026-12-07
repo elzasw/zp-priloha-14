@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="406" entityType="POLITICAL_PARTY" entityUuid="3366c861-1f11-472e-9cb3-b538a3b3831d" state="ERS_APPROVED">
+    <revision>
+        <rev>20f1cee7-fa5f-48eb-ac8e-3443826ecc57</rev>
+        <metadataRev>b9293c69-6c2b-4f62-b252-1174b8fcc2e0</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="7aa4502d-c1f3-4859-98d8-4cc3317bb9e6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6d2aceb1-3e10-46df-ac3d-1e854be82269">Volksdeutsche Mittelstelle</string>
+                <string type="NM_MINOR" uuid="c415fcbb-3e8c-4e81-81ce-f4b9292b8ba4">Beobachtungslager XY</string>
+            </items>
+        </part>
+        <part partUuid="7afc4403-218d-4baa-846e-8bf7091c1725" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="18baaf1b-b678-4c14-97c1-72c4d1840b39">VoMi; Středisko na podporu etnických Němců</string>
+                <string type="NM_MINOR" uuid="70d798ed-6b4a-4d30-9a26-58aacc16cb7c">Beobachtungslager XY; Pozorovací tábor XY</string>
+            </items>
+        </part>
+        <part partUuid="1fe2e691-8400-4fd6-a04b-b3b7ccf60d46" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="8adb8d22-a3af-4b27-b006-bfa763247259"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60610" type="ZP_PRIL14_SKTEMAT" uuid="1214c08c-4c25-4fac-bdb9-f6ad6f72cebe"/>
+                <string type="BRIEF_DESC" uuid="a0a67b82-11c8-4918-be02-f968df0469f3">zařízení sloužíci k ubytování německých přesídlenců</string>
+                <string type="ZP_PRIL14_NOTE" uuid="49502286-29ea-428d-8ff1-fbac81e197cf">ve vedlejší části názvu je možné zohlednit jiný typ tábora VoMi, např. Auffanglager nebo Sammellager</string>
+            </items>
+        </part>
+        <part partUuid="ac7165d7-0b23-4dfe-b7e4-c6b8983c9438" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="26a181a0-b94c-4fa0-a602-932e86c7f49d">
+                    <entityRef entityUuid="f0d5d3b5-396a-4820-b3f5-04b735282e8d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="449d86b6-3013-4943-b764-1053dd3b13dd" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="de4a4a58-bac2-44ab-8e9f-41bbdf011e16">
+                    <entityRef entityUuid="5dbcab1b-086e-419f-849c-0435662f7812"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="00c13608-15a9-49de-bcd2-062162689e39" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6cfe2950-784d-419c-b21d-93b9240a8466">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2924c980-2838-44e5-a4d3-dc72052263e1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fd127985-20bf-49f5-82ec-739d539bdc54">
+                    <entityRef entityUuid="a3525d2b-c183-4ebb-ae7e-2ad6c0890c98"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

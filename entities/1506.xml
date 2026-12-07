@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1506" entityType="CHURCH" entityUuid="648dbb46-5e48-421c-a841-ddaf4e44e5e5" state="ERS_APPROVED">
+    <revision>
+        <rev>931600cd-00c8-49aa-85a4-22e79c9fd3b3</rev>
+        <metadataRev>dad214cc-cd16-4427-b328-894a74bc1fec</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="de89d278-76f4-4522-a36c-aa1df17290f6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="adf52249-f24c-4775-a529-96e102cdff2a">Děkanství XY</string>
+            </items>
+        </part>
+        <part partUuid="27995cd5-f251-4dc0-981b-2f187dd0cec1" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a91ed22e-d414-4b33-b664-6601565e58f7">Děkanský úřad XY</string>
+            </items>
+        </part>
+        <part partUuid="c5559548-dd0f-47d9-ac6e-cf4f87d56b43" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="8b23600a-f005-430e-a3fd-8967c5a74282"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250130" type="ZP_PRIL14_SKTEMAT" uuid="3648ad83-56ff-46d4-a6b4-8a07bace2f68"/>
+                <string type="BRIEF_DESC" uuid="6262f028-0799-4e4b-8c58-bdae17e87472">nižší regionální organizační jednotka římskokatolické církve</string>
+                <string type="ZP_PRIL14_NOTE" uuid="e215ae16-ad10-44c5-9abc-d6fed0e6d57a">platí pouze pro Moravu a Slezsko, v Čechách se děkanstvím rozumí farní úřad, který je z historických důvodů označen titulem děkanství</string>
+            </items>
+        </part>
+        <part partUuid="1765f052-fcaf-4366-9f68-8a029711791e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2887b57a-2e8d-4c43-9fda-27508b38af92">
+                    <entityRef entityUuid="2d26f311-561e-4bce-9e7e-d55212b12b17"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b2e4256f-e778-4a59-82b8-c52ee1434bce" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fe3f520d-1405-4641-9990-9c6e46d3160c">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7bd397cf-19af-45aa-93a4-04731a2466ea" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3c78c1c4-fa3d-4ea7-aa14-f0d92d6ab92e">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0ac07b6a-20ac-4a96-8d22-e3646a0bfe23" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9bfbb83d-e65d-4652-8148-8132723c8457">
+                    <entityRef entityUuid="724ca7c4-e049-43bd-97ce-49ed422b5370"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

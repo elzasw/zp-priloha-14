@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="123" entityType="ARMY" entityUuid="72584c2e-d58a-41a6-9593-b8bd2882c883" state="ERS_APPROVED">
+    <revision>
+        <rev>56a7f45c-bcda-4c73-bb7d-740b2596b27d</rev>
+        <metadataRev>d2e00920-0f27-4435-aee8-ec0d111ee06d</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="5b6ea725-5d5f-4953-86d4-cf34c96a5ed9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c99b0a7f-ee20-4cc0-a589-78d00e7a2103">Velitelství četnického oddělení XY</string>
+            </items>
+        </part>
+        <part partUuid="f0f8e097-899c-4021-9975-ce2b6903dab9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3d80ac38-af20-4161-9337-d8ca62982bb9">Četnické oddělení XY</string>
+            </items>
+        </part>
+        <part partUuid="7eed7071-0eaf-44e8-a74d-fca1cab463ef" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2b36a3fc-d4c5-4664-b0b2-03a0300f72b9">Četnické oddělení ‹č.› XY, Velitelství četnického oddělení ‹č.› XY</string>
+            </items>
+        </part>
+        <part partUuid="7d1a87a8-ba99-4695-9b29-8756de0b9cbe" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="55a933e2-9ce7-45cd-b044-23e7c1a9d9fc">Gendarmerie Abteilungs-Commando ‹Nr.› XY</string>
+            </items>
+        </part>
+        <part partUuid="61601521-7407-40ea-8d84-96ce695dd740" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="70fc5086-70d8-4270-89a6-572bfc8cecce">Administrations-Abteilungs-Commnando ‹Nr.› XY</string>
+            </items>
+        </part>
+        <part partUuid="27e1f08f-79d3-441e-a69d-7a6296b15bef" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="1446be27-3f31-4a0b-96cb-4aeefebd32fc"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20310" type="ZP_PRIL14_SKTEMAT" uuid="e2fe25cd-f09d-4ff7-8ec1-eece6fdbae56"/>
+                <string type="BRIEF_DESC" uuid="69b093c9-1b63-4e6e-8e39-2ff42eae69b0">orgán státní správy pro zajištění veřejné bezpečnosti</string>
+            </items>
+        </part>
+        <part partUuid="f9176832-30ee-4377-a999-d441175ff92f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="87f74b4e-8c8c-467b-9458-2ff84cfa911e">
+                    <entityRef entityUuid="7c4cfeb9-1ae4-4b37-85e0-413485b32960"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b7974e47-68d0-4059-9692-c6a9d38c6322" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4fd433eb-dcb0-4429-aaa5-7d2f68e2f3d7">
+                    <entityRef entityUuid="748ef1f3-01fa-4e49-b4e8-b6a58f979aac"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c659851c-e037-45b2-afa5-c44c157699f4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="99d1ffbe-44e6-4b32-b1d8-819be87faccf">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

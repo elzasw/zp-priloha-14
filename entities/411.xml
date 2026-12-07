@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="411" entityType="POLITICAL_PARTY" entityUuid="bca2ddda-78b1-4b7d-b49c-cbd7205ccf69" state="ERS_APPROVED">
+    <revision>
+        <rev>d9ce0220-6d44-4bec-8e71-987b0ee357a6</rev>
+        <metadataRev>d582d8a5-fc0a-4716-b65d-f06d607cc3ad</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="94b573cb-eedd-4381-b068-6c75eefc4c8b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="896b2e80-f050-4417-b30c-f4ee675ca9de">Nationalsozialistische Deutsche Arbeiterpartei</string>
+                <string type="NM_MINOR" uuid="54d348dd-63cb-475b-a10f-a8598a12c0aa">Gauleitung XY</string>
+            </items>
+        </part>
+        <part partUuid="70bf2c3d-b3b1-44c0-a7f2-b6e441e10cc5" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="eb244bec-9997-4e10-9531-0e1cba545d19">NSDAP</string>
+                <string type="NM_MINOR" uuid="80c0a744-1479-4ef7-b724-e5128b69afc8">Župní vedení XY</string>
+            </items>
+        </part>
+        <part partUuid="e84db5aa-3690-4b3b-ab9c-b1fc0f628646" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="b560f407-494d-49f3-aef3-36189bbf2fec"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60610" type="ZP_PRIL14_SKTEMAT" uuid="d4847fe1-b1e0-45d1-8c82-649bd4e1450c"/>
+                <string type="BRIEF_DESC" uuid="796b7d08-e095-4ef4-85f9-7c10db273f8a">nejvyšší organizace NSDAP v Sudetské župě</string>
+            </items>
+        </part>
+        <part partUuid="db5a9aa5-b639-446c-94f9-f0a204af2153" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a70639a9-8fae-4623-80c8-9f0942103bf0">
+                    <entityRef entityUuid="422f3d52-9dfa-4d1a-b9fa-9e0c13e779d6"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="fc81dd9b-b0ff-4761-b85d-580ba6a80d52" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4a7df36e-f846-4456-a66e-a0a34648f659">
+                    <entityRef entityUuid="0b79e04c-72f9-4f56-9741-abacda87cce7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f0282e08-bac5-4d0e-a77c-bd0a0d8de664" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9053dc44-804d-431c-94cd-7084c6aaa6ec">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2c890a0e-ec90-4278-8093-6067fb4b53e3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="cf64d4a2-09cb-430d-9190-50d3023db1dc">
+                    <entityRef entityUuid="32c1d7b5-d679-4cb3-aa0e-c1f556de2f7b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="00fc5e53-3d75-4831-a5d6-d8e089ac0283" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ac209626-d95b-4940-9ad3-13007aff617e">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

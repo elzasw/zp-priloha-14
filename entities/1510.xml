@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1510" entityType="CHURCH" entityUuid="24ebac23-35ff-49be-9727-7f24c0c5d467" state="ERS_APPROVED">
+    <revision>
+        <rev>5ce24271-ff24-4815-8d7c-54284995f1f2</rev>
+        <metadataRev>040867b8-d9f5-4d26-bfc8-1e16eda8a6bf</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="73125b54-d9e0-422b-a084-cb915fe85604" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d7677e60-7d2c-48c2-959f-5782ea13ebcc">Farní úřad XY</string>
+                <string type="NM_SUP_GEN" uuid="d263b730-3995-49fe-960f-4a8febd973b0">římskokatolický</string>
+            </items>
+        </part>
+        <part partUuid="ab6492b8-d405-4140-bacc-ff84fcd20366" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="44e72599-7a59-49e6-b289-2161073c1374">Pfarramt XY</string>
+            </items>
+        </part>
+        <part partUuid="db8b5e29-60ab-4bb4-9c24-dda2a5c48d91" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d64470be-029a-4591-979c-bceebf85368e">Fara XY</string>
+            </items>
+        </part>
+        <part partUuid="9bc981e5-4869-4493-a6d2-58dc89297221" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f5ddb27f-3bbe-4a96-8244-965ad30b4545">Římskokatolická farnost XY</string>
+            </items>
+        </part>
+        <part partUuid="d80ab450-b703-4935-9eef-44aa67c87875" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="c17accb6-1644-4b0d-adfc-2779cfb88b3d"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250140" type="ZP_PRIL14_SKTEMAT" uuid="d220f280-0583-4c9a-b935-fe9d97711d03"/>
+                <string type="BRIEF_DESC" uuid="94d5163f-fff9-43fc-88b9-7e751ed96f94">místní organizační jednotka římskokatolické církve</string>
+                <string type="ZP_PRIL14_NOTE" uuid="ae32dad2-4fb7-4f32-bc56-068053030115">VAR se používá dle období existence</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="e839ae70-97e0-4702-a7a2-f7eb61fb1b1b">soukromoprávní korporace
+veřejnoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="55b883d8-eb3a-4fde-8930-79344d348060" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d24e4750-c2de-436c-89a7-92b6698f4893">
+                    <entityRef entityUuid="2d26f311-561e-4bce-9e7e-d55212b12b17"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ddac92e1-0052-479e-bf92-e0240e75c6ed" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c2f94be3-71c4-4d63-b152-68ff24813bb7">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="82a6bea9-6c79-4ea6-a5f3-8abfa1ff2104" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="af722e13-4de9-4833-9324-b6044ae32555">
+                    <entityRef entityUuid="724ca7c4-e049-43bd-97ce-49ed422b5370"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

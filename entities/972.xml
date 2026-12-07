@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="972" entityType="POLITICAL_PARTY" entityUuid="a87a4177-55f3-439b-9a27-87d36e32ae86" state="ERS_APPROVED">
+    <revision>
+        <rev>d5d1b44d-9e16-4c2b-b7f0-6304f0d053d4</rev>
+        <metadataRev>47a31ab4-736e-4f42-b241-d4a1b86e78cd</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="0f59bc0c-f91b-4ce9-8703-b0fed185e4c9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a9c3067d-41bb-4388-a676-ff948248a12b">Komunistická strana Československa</string>
+                <string type="NM_MINOR" uuid="013ccb6a-df06-4b67-adeb-e0fc418237af">Byro pro řízení stranické práce v českých zemích</string>
+            </items>
+        </part>
+        <part partUuid="a5c719eb-1f33-4c70-b055-46666b94a03e" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="af9fe2f1-5c9a-4cd1-8f38-4f845c9a98bc"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_180110" type="ZP_PRIL14_SKTEMAT" uuid="4eca20df-c015-486c-9549-a27eb475c15d"/>
+                <string type="BRIEF_DESC" uuid="5ad60cb2-0f2d-4d9e-bfcc-b69386190760">orgán politické strany</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="6d640b0c-3b57-48b4-a1dc-508cdee42bbc">komunizmus (ideologie komunistických stran)
+komunisté (nositelé komunistické ideologie)</string>
+            </items>
+        </part>
+        <part partUuid="b1d05d98-00ca-412b-8522-ce467bf20bfc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="840529fb-dc9c-4c65-bdbd-c7144f8a41f5">
+                    <entityRef entityUuid="b65394b1-cf40-4100-8df8-e1ee969d4d46"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ee554255-b434-4073-8275-5c502bb14dcc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e6c5efbe-5069-4139-b6da-c513d9b166e9">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="debce734-bffc-4af1-ba56-2524d3243f35" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4a594894-5ce6-4342-bec9-72d85143b29a">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

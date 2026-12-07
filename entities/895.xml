@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="895" entityType="HEALTH_AND_EDU" entityUuid="9a992257-13ac-41d2-bbd3-304f8d91d11d" state="ERS_APPROVED">
+    <revision>
+        <rev>a7cf08a4-234d-4303-ad15-377aa475579e</rev>
+        <metadataRev>f3cd1035-175c-4fb8-8833-c93f31ec073b</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="631a1333-c9bc-4443-8bb5-5d82c31bb267" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8299ea76-5312-41ae-b5df-8fb64c3fdc9d">Ústav ‹specifikace› XY</string>
+            </items>
+        </part>
+        <part partUuid="3df6d4e6-6952-409b-8330-812c24d35c79" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="fe8b19b5-59a2-478e-ba0b-7d98abbc25d0"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160600" type="ZP_PRIL14_SKTEMAT" uuid="79f68467-c82b-4a37-9d34-b3d1cc4dc23e"/>
+                <string type="BRIEF_DESC" uuid="31e0c385-044b-4d15-afa5-702e48cf2277">zařízení denní sociální péče</string>
+                <string type="ZP_PRIL14_NOTE" uuid="929eb0bb-9e10-4935-a68e-22104714afab">sociální péče pro tělesně postiženou mládež, obdobně pro tělesně postižené dospělé atd.</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="4baacd3e-234f-42ab-82d6-c888ca90753d">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace
+korporativnost - např. krajské příspěvkové organizace
+druhy sociálních služeb</string>
+            </items>
+        </part>
+        <part partUuid="759b3218-b183-4a05-911c-8f35edce9d4b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1041589d-4862-4e2e-87d5-cbf1214fe203">
+                    <entityRef entityUuid="afb1b391-8146-4139-b760-3379ee15dae1"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

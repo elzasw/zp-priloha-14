@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="730" entityType="COMPANY" entityUuid="64d8b872-a4a2-4cd7-b265-f6cf46f34071" state="ERS_APPROVED">
+    <revision>
+        <rev>3c03f87c-1e77-4d8f-a817-0a0578eaa394</rev>
+        <metadataRev>ef8f07f4-1050-4688-a1d8-c1af5be58a19</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="b14dd3e1-1196-45bb-afd5-0d60259d19c7" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="520a8cd3-ab82-4854-9cf7-0e0b9b688a80">Gräflich Schlik´sche Oberdirektion XY</string>
+            </items>
+        </part>
+        <part partUuid="0b36abf4-2853-48c2-bb7e-16ac6cc31907" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e7574a89-19c6-47eb-a12f-6ddfeda14297">Vrchní ředitelství hraběte Šlika XY</string>
+            </items>
+        </part>
+        <part partUuid="7b52e6a0-43ca-4009-a475-a0d1d148a0a4" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="38bdb4cb-3455-411c-b2ca-ab29dd586099"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_120000" type="ZP_PRIL14_SKTEMAT" uuid="47c0ff4d-23b8-4e56-840c-084fe820efa8"/>
+                <string type="BRIEF_DESC" uuid="a27f3c6b-b8c4-49c4-8790-c7bc781ec2b1">soukromý úřad hospodářské správy</string>
+            </items>
+        </part>
+        <part partUuid="edea44af-6cb6-42da-a805-9c352c9de9af" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="58ab6ea3-672a-4ee7-b2ea-ebc98f24f889">
+                    <entityRef entityUuid="f5e4b33f-5fbd-4bfe-a9ab-84ad048fa5f4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="97df6333-ebd4-4e52-a854-7a8e87d5f525" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="467af4b2-6462-4fd2-aa49-891fe0bca3f5">
+                    <entityRef entityUuid="57653d64-f05a-4c4a-9170-86832bbe0959"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a122d32d-114d-45fb-a328-2065cd729681" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="436b7259-2282-4451-b0e5-0d09883c6251">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="674" entityType="HEALTH_AND_EDU" entityUuid="48409a58-1240-45b8-8db9-608ffadff538" state="ERS_APPROVED">
+    <revision>
+        <rev>48670716-a595-4ea9-a5ea-9b8e8babec30</rev>
+        <metadataRev>fc088a84-dd36-44bd-aa54-1a18658b9415</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="c44a9531-92e5-4184-8e7e-760751593c70" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3008ee1c-f4bf-444f-acf5-a5853a895edb">škola poskytující vysokoškolské vzdělání XY (Vysoká škola XY, Univerzita XY, Vysoké učení XY, Polytechnika XY, Akademie XY, College XY ad.)</string>
+                <string type="NM_MINOR" uuid="14b9d022-6bc7-4213-a6cb-bb185e2a6c18">Fakulta ‹specifikace›</string>
+            </items>
+        </part>
+        <part partUuid="58c11ff8-4b66-4d43-851b-3c037cd2cb5f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="29a6aa94-2a8e-4aa7-baa1-2e9f17cbb59a">Vysoká škola XY, Univerzita XY, Vysoké učení XY, Polytechnika XY, Akademie XY, College XY ad.</string>
+                <string type="NM_MINOR" uuid="88d941e5-de38-4c9e-b08b-63c4f33eabc4">FX</string>
+            </items>
+        </part>
+        <part partUuid="163daf0c-21eb-4fd0-9f97-81825aabd78d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="ffd55d53-5132-4989-9350-11b6c475d983"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90920" type="ZP_PRIL14_SKTEMAT" uuid="e41b286a-8a78-40ba-8f3a-55339a67881b"/>
+                <string type="BRIEF_DESC" uuid="a132f68c-f180-4aa9-90c4-cc8307240e85">fakulta vysoké školy</string>
+                <string type="ZP_PRIL14_NOTE" uuid="2ae266e0-f907-4e17-91fc-bcc8b098957d">tato entita smí být použita jen v případě, že v IS CAM neexistuje archivní autoritní záznam některé z dílčích fází vývoje školy (např. fáze vysoké školy, fáze univerzity)</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="02323a7f-4659-4034-9ce9-1c08951558ea">fakulty (vysokoškolské korporace), případně zaměření fakult
+případně obor a zaměření - např. umělecké školy (korporace)</string>
+            </items>
+        </part>
+        <part partUuid="813b3a16-f0e8-4971-bab8-1175c9b45ec8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="743f7586-af4b-4010-94bc-1bae7604b6ab">
+                    <entityRef entityUuid="6aa73460-421a-4180-8e2d-23599db3b5b3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b65b6f87-6e5f-4031-997c-8542e1e2f4b9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="78a00202-b560-4939-848c-64be1ff3a228">
+                    <entityRef entityUuid="7caa7d5f-9620-4557-992f-e999a8f5116a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="74d9a075-2bec-4c03-9176-f2abbc5feaea" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0ba5d4e2-23a3-438d-bfe6-17c8cda6949a">
+                    <entityRef entityUuid="c5e06ad4-6d19-4726-a3ea-b9b4a6b0666d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="19b7170c-934f-4180-a7d0-4d15aa5736ca" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fd7cd9b1-6fb6-40e1-adcb-40596f5f050c">
+                    <entityRef entityUuid="9f4ae3fd-d1f4-4b65-af55-bb66922247ab"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d2d83511-3da9-4b2d-8c5b-96a52d24e881" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="811e6a93-ad59-41e8-bfdb-933a943baf21">
+                    <entityRef entityUuid="b8f3b684-d46a-4c0f-b2cc-ad8ef4971a07"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0221febb-6468-43f0-a4b3-d89eacf4da04" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ce152b2e-bca9-428b-a93d-b98a8fb149aa">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="28e41354-8bba-497a-bb6a-7f75dff7d948" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4772b424-1055-4404-bba9-88c70a52b8e7">
+                    <entityRef entityUuid="4df71967-e36f-4ebd-bc7b-901ff937274a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="05dae2a8-eaa8-4ebf-925f-2fb7d7f84cf4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b19338c9-4811-4483-bc91-da0d9bc0633d">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

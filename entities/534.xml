@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="534" entityType="PUBLIC_ADMINISTRATION" entityUuid="51599fd8-f26b-48ba-abd5-774264d492c3" state="ERS_APPROVED">
+    <revision>
+        <rev>3df8edb4-c124-461b-a70c-695d42c4ea81</rev>
+        <metadataRev>8b726a37-7dc7-4be0-bd17-ce26e5ffbc07</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="ce4cae2c-0c5d-455e-8d17-7e767ec68cd5" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d735faf9-e67a-490a-be62-ffa7bb6c6d20">Okresní soud XY</string>
+            </items>
+        </part>
+        <part partUuid="fad2b7ea-577e-48a7-a0ed-c1fadb069a82" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f2a4fe5b-ee4f-4f48-9430-f301b121413f">OS XY</string>
+            </items>
+        </part>
+        <part partUuid="95e60eed-1dfd-4a4f-b01f-83493d83630d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="9d2815f2-94f7-404a-b354-d571b00397b9"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_70330" type="ZP_PRIL14_SKTEMAT" uuid="c972cdf9-1b9e-403e-a10e-45c3c99dedfe"/>
+                <string type="BRIEF_DESC" uuid="21f64cba-5482-407f-a22c-a92e849145b4">justiční orgán; obecný soud první instance</string>
+                <string type="ZP_PRIL14_CHRO" uuid="07a2ea40-1666-4aed-876c-1f8cba7a4cbd">1961-</string>
+                <string type="ZP_PRIL14_TS_NOTE" uuid="eaf7ea13-afeb-4a58-93a9-0936a1104180">nutno též TS 071040</string>
+            </items>
+        </part>
+        <part partUuid="9cc19566-e30a-49a2-811c-619761c26b05" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b56c1c1d-4448-4379-83c5-c42878126805">
+                    <entityRef entityUuid="91ed1c17-0dba-459c-87f4-a632f06846bd"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3ca1d08b-690f-423c-b36e-b6c25d182ad0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c6505a0b-2594-488a-a7c6-38bc6107f328">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f47c07ac-f4ae-4879-9934-db98ffae4778" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ae8e819d-1fd6-448e-9e2d-60ca6e5c9f91">
+                    <entityRef entityUuid="4ee9342f-6659-4a95-b8eb-fd486bad04b1"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9a6758c2-1790-4c11-ba79-57a872e05315" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="78d6c1f4-ba6d-44eb-a4ce-661f0cb90a20">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d5270587-07fc-46bd-be3d-419613ed8abf" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4d4d12fb-5b51-4cdd-ae9e-40fbf5d439b3">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="71" entityType="PUBLIC_ADMINISTRATION" entityUuid="51102743-8faf-4086-9a6d-b02824a8e2f7" state="ERS_APPROVED">
+    <revision>
+        <rev>10e146aa-e3d5-46d2-b847-138abf7c440e</rev>
+        <metadataRev>fee42018-d204-4ccd-aa1c-4d3d12153143</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="196d21ae-6028-4b99-b0d6-9b5b39d18ee4" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="200a3f14-2ece-40dc-810a-f73ed731eb1b">Katastrální měřický úřad XY</string>
+            </items>
+        </part>
+        <part partUuid="a0dd605f-a2f5-4dbf-9446-feea19e0580e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6c3f8fb0-db38-42d3-8e0b-900e67b55bce">Okresní komise katastru daně pozemkové XY [datace použití jména 1883-1927]</string>
+            </items>
+        </part>
+        <part partUuid="45d1aa27-1fa6-4a23-97cc-a330520c07c4" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="391a23e3-d77e-4cda-8564-5b7026350f5d">Měřický geometr XY</string>
+            </items>
+        </part>
+        <part partUuid="eec26f0d-8283-406b-bde9-4cebf8f6515b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="3d570ae5-5d1f-40f8-a887-40edaf01a441"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10310" type="ZP_PRIL14_SKTEMAT" uuid="78f98db0-1a4e-46f9-b535-cf1164dc2e0e"/>
+                <string type="BRIEF_DESC" uuid="51ed7780-8671-4c72-9214-5640ee9544ef">instituce zajišťující evidenci pozemků</string>
+                <string type="ZP_PRIL14_CHRO" uuid="4723ad7a-b74d-4011-a144-ba43793de4dd">1883-1949</string>
+                <string type="ZP_PRIL14_NOTE" uuid="f33bd7ae-b902-453e-aa8c-b936420c5744">v letech 1950 až 1954 agendu zajišťovaly technické referáty okresních národních výborů</string>
+            </items>
+        </part>
+        <part partUuid="d26f149e-2a9e-4492-84e5-30022c9fd7f3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="24d32e12-1529-4ad6-9ff0-955e0e19be82">
+                    <entityRef entityUuid="26ba0fda-3036-4903-8a95-4636ac2872f2"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="38d29463-e0d0-4c00-9c01-04d13c1392f1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="def4acdd-f80c-48a7-9752-a61973535969">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="62654597-b1b6-4b3d-880d-13e3552e2016" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2efd1055-61af-452f-bbe0-1496da9395a7">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="503c2ef1-7c8b-43fe-91e9-a00f9b38d125" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="cfbf804e-169b-438f-96f8-0c4a57d05a0a">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

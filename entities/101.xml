@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="101" entityType="PUBLIC_ADMINISTRATION" entityUuid="6e76557b-e81a-40b8-bd67-fa409281b299" state="ERS_APPROVED">
+    <revision>
+        <rev>4ba71b35-b05e-4ade-8fe2-a9dff06c0eb0</rev>
+        <metadataRev>b28899dc-76e1-4a2e-974b-03e4b8fa07b7</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="33945aeb-67b3-438c-a043-1eff222232fc" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2aeb6114-93a8-4f23-89b1-c30f7bdb3a63">Hejtman AB kraje</string>
+            </items>
+        </part>
+        <part partUuid="1b31cc5c-3ea4-44d2-8968-3ca22c644c69" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="aebf6eb7-8b6a-4b9a-9d0f-0cadd5b602dc"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20100" type="ZP_PRIL14_SKTEMAT" uuid="72d32f0b-9fe8-4dc1-acdc-f70f665b668f"/>
+                <string type="BRIEF_DESC" uuid="3975c6c1-d771-4fc0-9ee3-7d5e8a7dc13d">orgán krajské správy a přenesené státní správy</string>
+                <string type="ZP_PRIL14_CHRO" uuid="b2be28cd-b502-4709-8ec4-c37452295bdb">na Moravě 1637-1751; v Loketském kraji do roku 1638</string>
+            </items>
+        </part>
+        <part partUuid="7b3fc450-3e33-4659-a8e6-8877b098e117" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b28194ac-a9cc-4c1d-9ccb-92175d919f80">
+                    <entityRef entityUuid="13d636e9-ac4a-473e-9768-47a0bd87dcff"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6ed73643-ef23-40bd-9f18-4ff27c784bc0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="626081e8-87fd-42d6-86f9-54b89c6ca541">
+                    <entityRef entityUuid="cdcf07e8-97fd-4840-9e05-9f80962823e3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="03977e82-4ea6-4111-a051-b4f7c674c294" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="40d5410e-7979-4069-b74b-2ad842b8c787">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3ab530cc-d356-4185-a821-d08aed982397" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3e1708b3-a5e9-4b11-9d10-540ddf82e80a">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

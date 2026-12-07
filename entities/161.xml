@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="161" entityType="PUBLIC_ADMINISTRATION" entityUuid="d1d716b9-771b-46f9-84ab-bfde50c45359" state="ERS_APPROVED">
+    <revision>
+        <rev>f1a885fb-4efa-4d99-93ae-977ec288157f</rev>
+        <metadataRev>8ecb58b6-c62e-442a-b2a2-7707c4aa39ec</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="d616699b-a08b-473e-baa8-a4e45934087a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a069b8ca-40e3-4521-9474-7a2b15f07f70">Okresní vodovody a kanalizace XY</string>
+            </items>
+        </part>
+        <part partUuid="ebd47cc3-27e4-4ce8-9ae3-0664a64349f6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9be0b074-7006-4e72-be21-b5e29c500110">OVK XY</string>
+            </items>
+        </part>
+        <part partUuid="8be387a2-26c2-4efb-95a6-dca40fab082f" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="e60462c1-1ffd-4598-bb3a-2b5c6e627a23"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20500" type="ZP_PRIL14_SKTEMAT" uuid="273c1c42-98e1-44a9-9f14-df8edb7e83c1"/>
+                <string type="BRIEF_DESC" uuid="bcc7deae-b25f-4f2a-bda5-3a2036965825">organizace zajišťující péči o vodovody a kanalizace</string>
+                <string type="ZP_PRIL14_CHRO" uuid="c28effef-c05a-4c93-8f9a-be74825bc3e9">1966-</string>
+                <string type="ZP_PRIL14_TS_NOTE" uuid="cb02decf-939b-4660-bba9-519a5acd84af">nutno též TS 150330</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="0e9eb7df-af10-4906-b1a1-83a2907cb934">okresní, případně oblastní korporace
+veřejnoprávní korporace, případně státní a další veřejnoprávní korporace
+společnosti podle korporativnosti: příspěvkové organizace, akciové společnosti ad.</string>
+            </items>
+        </part>
+        <part partUuid="1248c8ce-d5ad-42b9-98b0-d14c4738e293" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="cdbc4d61-a936-4a64-b26d-e2ab051aa3ab">
+                    <entityRef entityUuid="57e8017c-a09b-4ca1-9a53-b440f6405216"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="fc279dc7-961d-4532-93b2-931b2a029d88" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="491670f7-42d1-4c25-8bb5-aa4503fb5a63">
+                    <entityRef entityUuid="8ceaf5e2-363f-4be6-be4e-485d7b5e9372"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="eb9ad1a0-e2f8-4218-a202-52e56f734f4d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="627af268-2910-49cf-97c7-b272f7502507">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6d7d81d9-d2eb-422e-91d6-15a5d88fbd99" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1427e387-56ab-4b11-b500-eb68700d0848">
+                    <entityRef entityUuid="ac92232e-26ec-4107-a87f-a60365e64066"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="73421a69-1d2e-4d85-859e-ed04c55e4077" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d3fae4bf-8583-45eb-875b-7976e2f0be43">
+                    <entityRef entityUuid="00587091-b4ba-4de0-99a0-f27130ab9545"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="af2bcfd9-16e3-426d-944f-a353793dcdb3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="720709b6-b748-4e18-a039-cf2c30da2f0f">
+                    <entityRef entityUuid="25ee3e27-73d0-48f5-8e1d-c8ab48985a14"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e908d45b-f6c4-4b45-9c1e-9be81c672cbd" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="109e0178-5d6e-4e74-b347-38af714a4319">
+                    <entityRef entityUuid="b7fe22eb-1abc-40e7-bb5b-41ca37e2f50e"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3ecb4590-8e3b-4d13-8f6c-a3206e325269" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="662714ed-69f5-4050-b1e5-08cab3c53bb8">
+                    <entityRef entityUuid="20a2bca2-cf48-4b67-8dc6-7991eb80366d"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

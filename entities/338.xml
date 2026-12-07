@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="338" entityType="PUBLIC_ADMINISTRATION" entityUuid="84520dba-5576-4304-9115-dd6424e067a7" state="ERS_APPROVED">
+    <revision>
+        <rev>bd6945c9-b067-4084-b263-e6a0aee3e67b</rev>
+        <metadataRev>9d774cec-b231-4e89-bf58-a364143efa92</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="46c531fb-029c-4ec0-be03-41ece3a2ba93" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8907b490-ce13-4084-8bbf-8e4f72368270">Landesfortsamt XY</string>
+            </items>
+        </part>
+        <part partUuid="8e5898b8-0152-4d1d-a856-5bd92839c5ff" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ccca7ec0-0b74-4841-90c0-d1bf1928d192">Zemský lesní úřad XY</string>
+            </items>
+        </part>
+        <part partUuid="6cb4e63a-b8eb-464a-9977-f9c247888955" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="31d351d7-fe38-4154-af22-9d5653208f06"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60100" type="ZP_PRIL14_SKTEMAT" uuid="0820ae12-5ebf-494b-829d-ac2490485615"/>
+                <string type="BRIEF_DESC" uuid="5fcc4aae-033e-48b9-8c82-3aa0ab99408d">úřad německé okupační lesní správy</string>
+            </items>
+        </part>
+        <part partUuid="3aefdd4b-32df-4c54-b771-d73f42652e6a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a8d0a9ca-8725-43e5-8721-2645b16b5710">
+                    <entityRef entityUuid="f1ce04e7-3770-4561-b248-045279d6ee03"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6647ab14-b1dc-4fdb-b1e3-8a665997d8ad" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6d2a9520-5f87-4555-bced-322707d3a88e">
+                    <entityRef entityUuid="36f3c283-8b16-45f4-980f-53b0a10d9b19"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3c078783-cab8-4a5a-b517-f7ffe4ae26be" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f1e58f39-9327-445d-8557-59389ac8df1f">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7af8bb1a-ba36-42e5-a9f2-6a66364111f6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="98574f7a-c1e8-46c5-b0f9-bfc61cb330d8">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2a1d53c6-4328-4622-8b2e-0809ad6f264e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5f13652e-61da-4df7-85f4-b3d467d9e1e2">
+                    <entityRef entityUuid="a3525d2b-c183-4ebb-ae7e-2ad6c0890c98"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

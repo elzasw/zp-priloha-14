@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="427" entityType="ARMY" entityUuid="12558bfd-678b-420e-84e9-4ee3af990228" state="ERS_APPROVED">
+    <revision>
+        <rev>521217ef-a16f-41c1-a2d6-bfacf7140218</rev>
+        <metadataRev>a843bbac-f432-4500-b202-d643e7d84e50</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="6ecb6204-9b38-4687-ae8a-3e18dc57dd6f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4991fa9b-1a7c-4db0-8b26-9862eeef45d6">Schutzstaffel der NSDAP</string>
+                <string type="NM_MINOR" uuid="2694a01c-ef8a-4f50-b739-4636eda9d23a">Standarte XY</string>
+            </items>
+        </part>
+        <part partUuid="a6e8e2fa-adf5-4ee1-ad90-55640d2582cd" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="087093df-e5bd-444b-8097-2a8456dab709">SS</string>
+                <string type="NM_MINOR" uuid="be92d840-65c1-46e7-bfe1-054d0fddddd7">Standarte XY</string>
+            </items>
+        </part>
+        <part partUuid="937cda5c-351a-4b11-abb1-964377376c42" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8e0d95a8-1c6e-469d-a576-c2b5c41af409">SS</string>
+                <string type="NM_MINOR" uuid="932949c1-3e42-4802-b363-1b7f0482e843">Standarta XY</string>
+            </items>
+        </part>
+        <part partUuid="a3d88375-0482-4b89-878a-3ad8ed70a5a0" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="6d76d86e-561e-4c4c-be98-754c1f544f69"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60610" type="ZP_PRIL14_SKTEMAT" uuid="d58cdc70-c8b3-4d9b-84b2-51eecadbd890"/>
+                <string type="BRIEF_DESC" uuid="a543358c-c7fd-4e1f-b67d-6c12e0c37984">organizační složka NSDAP - polovojenská organizace sloužící k prosazování politických cílů</string>
+            </items>
+        </part>
+        <part partUuid="084d8bf3-c376-45a6-ba2c-0c0df966035e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="04a6ef18-1925-406e-bf6f-38a0a4e43100">
+                    <entityRef entityUuid="e3712edc-2ee7-4ca8-8b1e-1678770e66dc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8fcac940-78e2-43e8-a2a7-41f69d90ff28" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9c3a860e-3e71-4139-9df9-8cde3ea3df5d">
+                    <entityRef entityUuid="0b79e04c-72f9-4f56-9741-abacda87cce7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a25b6ee3-3d85-49df-92e2-1ae49f63004b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="463f8719-0c90-4752-8e4f-45a2a7a1dd43">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="cc65842c-60a4-43c4-b68d-e0aeab554b1a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="362688dc-34aa-4bef-99a8-f99f2e968d41">
+                    <entityRef entityUuid="98b6c264-3be1-4113-a851-703f0b5e5394"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="555635f4-45fc-43f6-a10c-fa0fd39ae7d9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9d3f03c5-3186-4f7a-bedd-757d46d7505d">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ea5c4cf8-d104-4d5d-ace7-050df17335ba" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="204f9e68-d115-4572-9f3c-37c2d2986fc9">
+                    <entityRef entityUuid="422f3d52-9dfa-4d1a-b9fa-9e0c13e779d6"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

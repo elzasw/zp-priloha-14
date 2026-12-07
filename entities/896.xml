@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="896" entityType="HEALTH_AND_EDU" entityUuid="1353ebca-f9fb-44a1-a892-b2e03fd9e8cc" state="ERS_APPROVED">
+    <revision>
+        <rev>d32abcc2-a196-4b75-9db6-792c4943111a</rev>
+        <metadataRev>03484d1d-31e7-46fe-9e71-9b7fc55516c0</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="cfc95ab4-85d7-4710-aca2-709573f1a93e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a0d7c4c1-c015-45b7-877f-e95dd82e7880">Centrum sociálních služeb XY</string>
+            </items>
+        </part>
+        <part partUuid="8fbf74ea-8280-45c0-a008-35f8bf9d02a2" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="833abdb6-bdd7-4bc5-a0b5-6a7fe89c5103"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160600" type="ZP_PRIL14_SKTEMAT" uuid="e93a5b27-567f-4a0c-8e3d-29e7eed9ef00"/>
+                <string type="BRIEF_DESC" uuid="02d8ede5-e230-4c33-902b-254bdc696293">zařízení výpomocné sociální péče</string>
+                <string type="ZP_PRIL14_NOTE" uuid="1ee54fc1-40e5-4141-a0c6-584869a3d0f2">např. pro osoby se zrakovým postižením</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="109a03ca-7268-4742-bab6-4673ae38461e">CSS, centrum sociálních služeb a pomoci, CSSP</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="ff004302-2316-4384-b18c-e77c615df64c">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace
+korporativnost - např. krajské příspěvkové organizace
+druhy sociálních služeb</string>
+            </items>
+        </part>
+        <part partUuid="fac9d40e-13e4-4592-81b5-800eb7ed8430" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="375d46d1-a5e3-4555-be57-32885aa1925b">
+                    <entityRef entityUuid="6ea7fd11-20b4-4691-9328-129a26e54f03"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

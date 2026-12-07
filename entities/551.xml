@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="551" entityType="PUBLIC_ADMINISTRATION" entityUuid="cbc8fda8-541a-4b9e-ad48-756001b98840" state="ERS_APPROVED">
+    <revision>
+        <rev>551dfb72-c368-4db2-96a4-5f8d931ab1d3</rev>
+        <metadataRev>9822318e-72fc-4cad-9622-05f81fe54821</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="09c83dfa-d248-4726-824d-9cf54ed9417b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b3c0b163-1945-4cda-baf2-d9a8b05519ce">Státní notářství XY</string>
+            </items>
+        </part>
+        <part partUuid="b6b96b6f-61e4-42d8-87c6-bebe24629b5d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="922e4dec-fde6-43e5-9cb0-aefcaf16b65a">StN XY</string>
+            </items>
+        </part>
+        <part partUuid="899e23e6-0298-4452-ac5f-16a603ad1400" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="5db05125-6bd6-40ed-a766-db1fb3c0953a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_70720" type="ZP_PRIL14_SKTEMAT" uuid="1a2934ac-65a2-4281-af0c-1d5f29602f3e"/>
+                <string type="BRIEF_DESC" uuid="7f234d27-b12e-4923-b879-18183c6339b2">úřad pro výkon notářské činnosti</string>
+                <string type="ZP_PRIL14_CHRO" uuid="71a410ee-4b1b-4cdd-a311-b75f406241a7">1952-1992</string>
+            </items>
+        </part>
+        <part partUuid="f292696b-5d53-4b26-9ee1-46c8bb20c8c4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="479924d9-3efd-4e37-9c8c-18557ff03bd5">
+                    <entityRef entityUuid="05f8e377-10e3-41ee-9681-87cc4ccc7617"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="32ab8637-ea11-4884-9803-de62ae9935ca" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c50effe6-797a-4849-8900-8e491ef353c5">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="851c5d4c-c721-453d-abaa-5e1643a1216c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="836fd7d3-f2b4-471c-874a-e163238c5d44">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1585" entityType="PUBLIC_ADMINISTRATION" entityUuid="4feb25af-fbff-405c-9961-7f96881abf23" state="ERS_APPROVED">
+    <revision>
+        <rev>f640b5ee-36aa-42c7-aede-d8e8a520f56c</rev>
+        <metadataRev>3c1a1814-2730-4d09-935e-f3481e6b200f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="0f0942bd-0041-49fb-983a-c1238d17cc93" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="1fc70e33-596a-4ad4-86d4-57204e92869f">Zemský archiv v Brně</string>
+            </items>
+        </part>
+        <part partUuid="9afa693c-b171-47b9-a2a6-e4be0e5f9f2b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="cb0a45b9-554e-427a-80f8-89a2a0920231">Moravské zemské archivní ředitelství v Brně</string>
+            </items>
+        </part>
+        <part partUuid="c191c327-37d8-4169-81a0-807c69f14d90" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="69e8a1e7-0a37-4f6a-b5e4-a4ee7ea2f9d8">Moravský zemský archiv v Brně</string>
+            </items>
+        </part>
+        <part partUuid="d2d753ef-ff04-4709-8cfa-8ac8d4a342c2" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="52b64070-f2d2-4f79-b6ed-51061d372286">ZA v Brně</string>
+            </items>
+        </part>
+        <part partUuid="3bb00d7c-d112-4bff-88a0-f01356bec388" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="fb112367-b08d-49d1-b04c-89c8f5f95fb9"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_280300" type="ZP_PRIL14_SKTEMAT" uuid="f9dc1baa-410e-4200-a4db-b07e67dba2e4"/>
+                <string type="BRIEF_DESC" uuid="b35e68ef-1f6a-4e05-8b4c-dc631645aa76">zemský archiv s regionální působností</string>
+                <string type="ZP_PRIL14_CHRO" uuid="4480a9ad-9336-4fa9-8b2c-8add46b28332">1856-1948</string>
+            </items>
+        </part>
+        <part partUuid="e198510b-0692-4dd1-a902-79ede2b12d25" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="36497b8c-f694-44ca-9cea-557a17a459fd">
+                    <entityRef entityUuid="6b0d5047-ad2c-46d4-8d47-b37a36332397"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4bf30cc4-6216-4f1b-8e5c-b0a28f6244c5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="45b4c7fa-4613-4d73-ad05-5b0fc71a0560">
+                    <entityRef entityUuid="36f3c283-8b16-45f4-980f-53b0a10d9b19"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9eb61cd8-de7f-4123-ac95-548f7ecf5b6e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="707253c5-e0ea-4e38-93f4-8eed596711c6">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e121ba0b-7cdb-47f2-a058-e41d2fa8d764" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6367c071-db91-4bb9-bc12-e1fb236d4117">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="048503d1-592c-41f2-a5a2-ba15d44bfc47" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="798900f2-e687-4db3-b090-de5dd95b3a73">
+                    <entityRef entityUuid="e8769cae-c19b-4b30-a367-df80c6bc6ba5"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

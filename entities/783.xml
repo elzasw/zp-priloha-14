@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="783" entityType="COMPANY" entityUuid="2ee23bdd-ca85-4396-abaf-ef6b7606547a" state="ERS_APPROVED">
+    <revision>
+        <rev>a08ca3aa-a024-4e51-be1e-208a425097f1</rev>
+        <metadataRev>d1b50e5c-04e6-4c6a-a467-ea1e005ab346</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="498c3d13-cbbe-487c-ae7e-2d28a8e753ba" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="088cb7e7-b2c0-41f2-bc65-890c2cb969ba">Restaurace XY</string>
+            </items>
+        </part>
+        <part partUuid="87fb8911-9ab5-4df2-a785-6479dad17e0d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="03ece45c-03ba-4576-b93b-949898b869e3"/>
+                <string type="BRIEF_DESC" uuid="1c404ab3-bdc0-47b5-997b-53b4bd76cc7d">nevýrobní podnik v oblasti veřejného stravování</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="39b536ca-86ca-4b4e-8cef-b4957149c5f6">hostinec ad.</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="5fcf1f99-309f-4a2a-aa8e-c844717d4ab1">viz "pohostinské podniky": restaurace (korporace), hostince (korporace) ad.
+soukromé podniky, případně další druhy podniků (státní ad.)</string>
+            </items>
+        </part>
+        <part partUuid="2ad698d4-95fa-438d-a144-eee1c06f7989" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="44553107-cf4c-4894-90f4-2f80491f9c9c">
+                    <entityRef entityUuid="9473b550-ca97-4730-b12b-1db2c0197c42"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="550" entityType="COMPANY" entityUuid="c6dedd16-4ba4-4192-a4d2-3325552056e2" state="ERS_APPROVED">
+    <revision>
+        <rev>2f351fe9-64d9-42c5-a9dc-7feca991324b</rev>
+        <metadataRev>83fdebf8-ca49-4eef-aed7-badb0ddf435b</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="1ce69899-12d4-471b-98b6-0d0ed97e8f45" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="cbe417dc-53ef-4d94-a483-fd386613b0f8">Notářství XY</string>
+                <string type="NM_MINOR" uuid="3edb7f66-caf3-4542-b98d-2a1fcd2a5372">‹titul jméno příjmení›</string>
+                <string type="NM_SUP_GEN" uuid="c719f3b1-632d-4ebe-8eed-9bcf06b753cb">notář</string>
+            </items>
+        </part>
+        <part partUuid="1f240ea9-fecc-49d2-8228-85345567ece0" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="62658298-464f-4a2f-832d-b207df2607fd"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_70710" type="ZP_PRIL14_SKTEMAT" uuid="8a927b91-e9b1-4d14-89e0-f3d89cec8263"/>
+                <string type="BRIEF_DESC" uuid="c567d7f7-eb38-4e2d-90c2-d252219128cf">úřad pro výkon notářské činnosti</string>
+                <string type="ZP_PRIL14_CHRO" uuid="47070792-a8b4-46f8-b1cc-d011abd02d70">doba působení jednotlivého notáře</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="de5b2007-2710-4048-b2b0-3bff65969034">notářství (korporace), případně soukromá notářství (korporace)</string>
+            </items>
+        </part>
+        <part partUuid="4a6c620b-0925-41f0-8d7d-2c57439fc7e0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="92d9b21b-ac09-4a66-b237-7d597442b492">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4dae865d-77a5-4214-a6c7-e6b27796e64b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="14299aa4-ccb7-40e4-87aa-fdcd2ade6618">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

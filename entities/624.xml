@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="624" entityType="HEALTH_AND_EDU" entityUuid="c9eb9b16-d86b-4281-bf3e-7db4df654fd0" state="ERS_APPROVED">
+    <revision>
+        <rev>86f0a3ac-8d3a-4d04-8f84-abe43b9a4424</rev>
+        <metadataRev>ce81dbe7-6e73-401f-8b2b-5086d15be840</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="c97f95ac-bd63-4b32-b54f-33f4ea020f4d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7b8e65b4-34e5-4625-b98c-1b0b2bff5c9d">Střední průmyslová škola XY</string>
+            </items>
+        </part>
+        <part partUuid="c39a68d7-7d83-48e0-a4f8-1bbbdaf80a55" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d503d052-9fec-421f-933a-b532fef0771e">SPŠ XY</string>
+            </items>
+        </part>
+        <part partUuid="79041a54-7ad0-4e58-8ccb-dda025e495c8" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="9a9dd32f-480c-49c9-b521-580f65b4c6b2"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90820" type="ZP_PRIL14_SKTEMAT" uuid="68541446-b6df-4a7b-9e13-9150a49ddbfd"/>
+                <string type="BRIEF_DESC" uuid="1eb92813-9317-4ddf-8c91-9c40df43dbd0">škola středního vzdělávání</string>
+                <string type="ZP_PRIL14_NOTE" uuid="6f3c155d-ca01-48c1-ad4d-ff476f788b96">strojní, stavební, kožedělná, elektrotechnická ad.; lze slučovat s ostatními typy</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="0e239ae2-aec1-405d-a287-5656ae4de61e">průmyslové školy (korporace), případně druhy průmyslových škol
+veřejnoprávní školy (případně jejich druh), podnikové školy, soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace
+příspěvkové organizace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="a7971e0a-98d0-46ad-a543-3a1f5246894a">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="75923e3c-1e8f-48c4-80bc-c2fdcdd95424" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="867e5739-0bf8-4569-b0cc-1a82a9e1904f">
+                    <entityRef entityUuid="5718b11b-b625-43fb-8a26-3ac3f5bb2fea"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4677994c-3011-442d-93fb-4699d3b31616" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f04663d6-fc44-4d9e-965a-294f5a95e85f">
+                    <entityRef entityUuid="fa55e13a-21b4-4217-b92d-e21b347aaac2"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

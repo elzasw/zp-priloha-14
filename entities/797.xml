@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="797" entityType="COMPANY" entityUuid="7baff551-ea8f-42cf-906e-dcb8115c369c" state="ERS_APPROVED">
+    <revision>
+        <rev>a6762108-b978-4e2d-89a5-6ff63f2a9d57</rev>
+        <metadataRev>490a0e2d-3991-4701-830c-c31d8e9936e2</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="0fd9eccd-886e-4a09-a79d-077f66e9c2de" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="fca0c22d-4b56-426e-be9e-a987d660d8a1">Spořitelna XY</string>
+            </items>
+        </part>
+        <part partUuid="698c6f9e-4ec5-4af6-a35d-93df4ca102c0" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="fdf45300-627a-4ad1-b639-8eed85241d21"/>
+                <string type="BRIEF_DESC" uuid="66e8fb50-4425-4901-b944-30ff99d571ec">peněžní ústav</string>
+                <string type="ZP_PRIL14_CHRO" uuid="300829dd-8313-401e-90fd-74ae8ca5b926">-1948</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="ffdbf1ca-15a8-4586-8854-baff8d94beeb">městská spořitelna</string>
+            </items>
+        </part>
+        <part partUuid="f7ecbded-6ef8-41a6-8be1-45351a0f3d1b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f9525477-9b2b-48d4-8670-15c65b3cd0e6">
+                    <entityRef entityUuid="9a38c5b2-a96f-42d1-b666-2285301ebd34"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="057fe3e5-c165-4642-995d-d5c078927dfe" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c26bf4cd-94e4-4884-a844-633d404f9327">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0c7a0b9f-5527-474e-a452-ddfa4c899059" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5d148b49-8a74-43bd-83ea-07a6b138f01e">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

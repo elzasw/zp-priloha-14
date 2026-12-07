@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="5" entityType="PUBLIC_ADMINISTRATION" entityUuid="30396711-16db-493c-813f-3f21e1e19055" state="ERS_APPROVED">
+    <revision>
+        <rev>ab95107e-d190-4d09-b39e-237e8d2b6bee</rev>
+        <metadataRev>e5c7f64c-89ff-4f1d-b5b9-bfbb892f27d0</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="1489d8f9-dc9e-4a2f-9edd-d48a6f828b93" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0939ae00-cd4d-4f90-a694-7c5fecd5c58c">Rakousko 1867-1918</string>
+                <string type="NM_MINOR" uuid="5037695b-c03b-4ec2-9bff-dd909081ed4f">K. k. Handelsministerium</string>
+            </items>
+        </part>
+        <part partUuid="d00edd1e-b5ab-4b8f-9127-afeab4a52f8d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3412a095-4f40-438a-9b72-0fe9d442079c">C. k. ministerstvo obchodu</string>
+            </items>
+        </part>
+        <part partUuid="ffbaf0fd-7280-4571-a266-cbdb33ce462c" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="c1e2c246-5ec3-43eb-8daa-e0f68fb838d4"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10100" type="ZP_PRIL14_SKTEMAT" uuid="992031cd-ceae-4ab6-a86e-6543c1f0dffb"/>
+                <string type="BRIEF_DESC" uuid="a591881a-3b8c-4772-8417-d54984040a2b">ústřední úřad pro záležitosti dopravy, cel, průmyslu, obchodu, statistiky a veřejných prací v Předlitavsku</string>
+                <string type="ZP_PRIL14_CHRO" uuid="9573537d-cc10-4d22-a0fd-928642ebd6c8">1868-1896</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="fe7cd0f7-02bf-41c0-b15c-054b412e82ff">správa obchodu</string>
+            </items>
+        </part>
+        <part partUuid="2b6442c1-3a71-44fd-9104-0abd48a02b0e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a33f860f-64e2-4061-a2c7-6e03ea38d94b">
+                    <entityRef entityUuid="38e34661-cb5b-4019-8522-4dc8f88084eb"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f8818489-c656-486f-a664-2773f4ca3812" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="625dbd21-c3f9-42e3-92e0-2f3a3602891c">
+                    <entityRef entityUuid="d69c7d67-636d-4ee8-8998-3ad91050aa2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b72a6ad1-3a07-4936-bcb8-4870fde8dbd0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="aa3b13fc-f1aa-4c6b-b664-b6c9601954a4">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2570b4ae-fabf-45df-a78a-b1bf1787e659" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2962e8f7-ad41-4019-b9bc-809bbe8d314a">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8b2cbe7d-ba82-4151-b743-ebe28c1f3eda" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="31a019cd-1854-4edc-99e3-f3cb93e19fa8">
+                    <entityRef entityUuid="cb987d0e-6d52-4780-bf78-a43d20ae0510"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ac5c1a5a-58d6-4c4c-94e1-87bee5f55972" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6a9d76df-28ee-4807-87d6-d2ccf8ef30da">
+                    <entityRef entityUuid="63dcf9ff-e66a-4afb-ac2d-3b70fb1d712f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e967abad-be0c-40ee-8a7f-87232e52a018" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fb667e9b-14a5-490c-b759-6233f56c06c4">
+                    <entityRef entityUuid="727bcf29-6eb0-4c5e-8ed0-a22df16b9c43"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="643ea7ee-45b3-4600-bed5-48263b19ad32" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9877fb26-1a2d-4498-a993-d9ab67356f35">
+                    <entityRef entityUuid="c3c67513-2246-4136-9df7-ae36b4a30bfe"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6f7c55ee-9df7-4ce8-ac4c-a97bb11fece9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a91f7fcb-245c-43d4-a08e-90939642bf8b">
+                    <entityRef entityUuid="d60d44cb-70c8-4726-b2ed-696564098177"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="35411cb9-98c8-478c-999b-61df6cb5036b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a21e7cc4-5d04-4281-9fb9-82d149d74bfb">
+                    <entityRef entityUuid="70b36ba8-432c-4ec9-a63b-b941bbc3f9a6"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="661" entityType="HEALTH_AND_EDU" entityUuid="341fd6ee-41ec-4a4c-837a-4c75f2c2d253" state="ERS_APPROVED">
+    <revision>
+        <rev>6de259a5-2a91-4eaf-8588-15ec57902c2b</rev>
+        <metadataRev>4ab867ea-8f98-42bb-ab0e-116523cdd4fd</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="9f9a505c-4deb-407e-883b-da737af2d330" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0efd5099-d969-4129-b66b-2aa181a95782">Hudební škola XY</string>
+            </items>
+        </part>
+        <part partUuid="a20a48ce-9d68-4d5f-9aff-dfba7ff1510c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9ef979ec-8979-4327-89d8-1e361dd1a33f">Musikschule XY</string>
+            </items>
+        </part>
+        <part partUuid="34542ed8-7303-4852-8448-65125e40d68d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="3dfe9d15-f2df-4e06-a768-0d73589692dd"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90860" type="ZP_PRIL14_SKTEMAT" uuid="b07b6629-f19d-49ee-bc95-164241bdd954"/>
+                <string type="BRIEF_DESC" uuid="b9147436-ba90-4a3c-a2a4-4c5229db2d0a">škola zájmového vzdělávání</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="3c0503ea-72d9-46a3-bc71-aa51d4096fe3">veřejnoprávní školy (případně jejich druh), soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace
+příspěvkové organizace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="90f37044-b47a-47d2-879a-6ca916bacac6">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="bfe7ef30-e40a-49ec-8105-9c2ad5540a7c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="72ac4a51-f526-4391-81b6-f21e2181b79e">
+                    <entityRef entityUuid="11784224-5639-443d-9ceb-17fe74b99d4e"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b3a675e2-6535-484f-bd5a-2f2a52fa192a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2849bc32-b57f-4cd4-b0ba-549d2d8c6430">
+                    <entityRef entityUuid="36b8ef8d-2c83-49d9-9bb7-948d43ce2bba"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

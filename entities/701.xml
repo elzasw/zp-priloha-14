@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="701" entityType="HEALTH_AND_EDU" entityUuid="57125433-0a35-4f9e-9458-e2632953e705" state="ERS_APPROVED">
+    <revision>
+        <rev>aad13c56-2cca-4747-984d-4d34f6095923</rev>
+        <metadataRev>9dc513d8-f201-49de-b42d-cc322b0545f8</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="5632f9d3-0382-45e6-be3a-d3a11cd139c0" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3705f396-16d0-4fed-bbef-9e79ebc4bee5">Institut ‹specifikace› XY</string>
+            </items>
+        </part>
+        <part partUuid="60ea1c0a-d1eb-43ac-889f-cce5017712a4" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="286d6eac-39aa-45b3-91d2-71e4c1dbc885"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_91300" type="ZP_PRIL14_SKTEMAT" uuid="a06d7302-e379-4252-8080-34628407380e"/>
+                <string type="BRIEF_DESC" uuid="109eb9b5-5e86-4a7e-9b40-f55c5f48133b">instituce pro odborné vzdělávání</string>
+                <string type="ZP_PRIL14_NOTE" uuid="be6866aa-7d01-4e8a-bc4d-faffc220f518">například teologické instituty, instituty pro další vzdělávání lékařů a farmaceutů, veřejnou správu apod.</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="e9198ae6-76ed-4d7e-a36f-da4ca9ed0ba8">podle stupně vzdělávání (např. pokračovací vzdělávání)
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace
+příspěvkové organizace (případně jejich druh)
+obor a zaměření - např. církevní a teologické školy (korporace), zdravotnické školy (korporace)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="bea9dcf5-40a9-46c7-b035-121dc6e04f7a">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="6ce0ae38-db15-475b-8d5d-0930a00c9a49" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="be9d6f77-cf8b-4c37-8ecd-35e96ef7bd67">
+                    <entityRef entityUuid="428ba2fc-c783-4169-a949-3bffbe9d1b36"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8212047f-5bc5-43ae-b882-33e61294fb7f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7c6e9140-1546-422a-be64-42148d061bf6">
+                    <entityRef entityUuid="4df71967-e36f-4ebd-bc7b-901ff937274a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8b03fba3-8613-4931-a358-87351ee89c57" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e2f34557-43d0-4d6e-8692-61863384b6e1">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="08e3abf7-ff16-435b-97e0-52aa9752ade3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e8f8e355-40c4-4a6f-8bca-c5c7df70845b">
+                    <entityRef entityUuid="36b8ef8d-2c83-49d9-9bb7-948d43ce2bba"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

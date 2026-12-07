@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="707" entityType="HEALTH_AND_EDU" entityUuid="d1929449-ea29-4287-beb8-7935a357cd88" state="ERS_APPROVED">
+    <revision>
+        <rev>1d2fccfa-812c-453d-bc33-e4c24db04529</rev>
+        <metadataRev>7fb9065c-7129-4cf8-9f29-2701551a213b</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="2588dca9-fa62-4b84-9190-edc69fc99a77" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2da4271e-2cc1-4b65-a997-70168e800fba">Žákovský domov XY</string>
+            </items>
+        </part>
+        <part partUuid="da73353e-f1d0-49c9-8bc5-85a23cdfea52" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9ec3c9d9-787c-4660-ab41-3e8b2853799a">Schüllerheim XY</string>
+            </items>
+        </part>
+        <part partUuid="3dc9f675-77e0-4018-9d09-aeaf89c3660c" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="e6eef21e-5261-4993-ac8c-db18e0498a3b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_91400" type="ZP_PRIL14_SKTEMAT" uuid="04183658-eb0e-426a-b1b9-a1bfda9d68c1"/>
+                <string type="BRIEF_DESC" uuid="bd87cb4a-8c1d-4c5a-b5f7-f0b83ae6248a">ubytovací a stravovací zařízení pro školy</string>
+                <string type="ZP_PRIL14_NOTE" uuid="41129591-e606-4e85-9343-60615a7be3ea">Herberk</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="b27f77a4-d064-4fe1-8063-bcd51606aa65">veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="87160a0f-0092-4b2c-a6ff-12687e3f72c4">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="755055fa-2c4f-41bb-a5e5-f8a2b304728f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ca7dde84-ea25-41d1-8378-9de5cad4e038">
+                    <entityRef entityUuid="73adad8c-6493-4c02-b2ac-0334cffb70b6"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

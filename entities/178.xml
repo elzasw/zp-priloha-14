@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="178" entityType="PUBLIC_ADMINISTRATION" entityUuid="a3dfb502-8029-40d2-8b56-e83f78bbfda5" state="ERS_APPROVED">
+    <revision>
+        <rev>469d7663-201e-44c0-9d9d-fe9686224a5d</rev>
+        <metadataRev>174d17b4-1bc3-48d2-99aa-93071ccdb469</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="4e6ac398-162f-47cc-8230-771f36a00517" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e812f114-2574-448b-ac58-cfb90263a813">Arbeitsamt XY</string>
+            </items>
+        </part>
+        <part partUuid="1d2d46cb-8d6b-427a-9f51-2201d12736ce" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="51e11499-4430-4664-a9c5-06e97907ce04">Úřad práce XY</string>
+            </items>
+        </part>
+        <part partUuid="06090f6b-d178-479f-a9df-d481e1793255" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="5882b6dd-0d48-485a-8481-d5627cb1f95a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20810" type="ZP_PRIL14_SKTEMAT" uuid="24d9d332-077e-4c54-a533-c3af7268bac4"/>
+                <string type="BRIEF_DESC" uuid="4745391a-22f3-4449-bf53-0dfbc2404205">orgán státní správy pro nábor a evidenci pracovních sil</string>
+                <string type="ZP_PRIL14_CHRO" uuid="3c196b73-8f4d-40d4-97fa-21d3ac0b67a8">-1945 (odtržená území)</string>
+                <string type="ZP_PRIL14_TS_NOTE" uuid="2b07eab8-eac9-487a-ab71-958a2c6b66c6">nutno též TS 060100</string>
+            </items>
+        </part>
+        <part partUuid="5dfc845d-1e11-4643-bad1-2efcc74b9e78" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="691bcc02-731d-4f97-8f3d-fd711ecb147d">
+                    <entityRef entityUuid="798cb1bd-30ce-43f9-b556-df4e58e1c9f2"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1b95231f-ba13-4c8b-ba8e-72a4acda9396" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="899a926c-8036-4af5-b9a3-0bccb31fb9b2">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ecd594f6-5162-4a64-8716-6366e32cb738" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e5a9c4d3-92ef-448d-84b0-201cd7f0a3b5">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

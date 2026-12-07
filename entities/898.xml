@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="898" entityType="HEALTH_AND_EDU" entityUuid="7ae19609-5d80-4dff-af1e-7ab9c63ce0a8" state="ERS_APPROVED">
+    <revision>
+        <rev>46c69dd6-a6d8-4383-915f-912cab750bd1</rev>
+        <metadataRev>a683d460-9de0-4e35-9730-a7dc0360b056</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="a2cd4880-83fc-4bac-8d34-a73639309af3" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ee1642dd-e844-4172-b81e-40fd023975b0">Diagnostický ústav XY</string>
+            </items>
+        </part>
+        <part partUuid="52585fa9-c14b-4061-b9e9-a32d3b59559c" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="4aeb797c-bbac-42c5-82ff-5c8edc2ec8db"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160600" type="ZP_PRIL14_SKTEMAT" uuid="665ca669-07ea-4b2e-bf3f-fc0312095dd9"/>
+                <string type="BRIEF_DESC" uuid="713e3318-81f9-4397-865d-c5e098f9015d">zařízení pro výkon ústavní a ochranné výchovy</string>
+                <string type="ZP_PRIL14_NOTE" uuid="677307ab-dd4d-4726-8727-bdc05f363f36">sociální péče, pro mládež</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="7e362f3a-35a9-4ca0-beb7-a8f8bf0d9c9c">domov výchovy mládeže</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="f6b3c908-6e57-4eb4-a79e-c69dfb7cd11b">diagnostické ústavy (korporace), výchovné ústavy (korporace), případně jejich druhy
+veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+    </parts>
+</entity>

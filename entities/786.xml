@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="786" entityType="COMPANY" entityUuid="1142463f-36d0-4531-a7d1-99b3448c4e10" state="ERS_APPROVED">
+    <revision>
+        <rev>454b4a0b-f773-4279-bc34-c131caa8e019</rev>
+        <metadataRev>007900db-4b97-448e-9352-e12b9246e07e</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="fc513c62-46f2-48b7-8961-4d856671a518" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="78af492e-b6f7-4eff-a333-fec3fafb770b">Cukrovar XY</string>
+            </items>
+        </part>
+        <part partUuid="b26af2ad-98db-4e3b-bf77-9c3219d3e448" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="3fbbbf2d-46e2-4177-ba7f-336a6f4ed4d9"/>
+                <string type="BRIEF_DESC" uuid="74817a0d-821e-4771-b7c1-c0406cc0c9fd">výrobní podnik v oblasti cukrovarnictví</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="cebc3683-1084-4291-af67-ff72b961bc08">rafinerie cukru</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="845e8339-9f36-4c45-a096-b1c75ca18f34">cukrovary (korporace), případně rafinerie cukru (korporace)
+soukromé podniky, případně další druhy podniků (státní ad.)</string>
+            </items>
+        </part>
+        <part partUuid="8b495479-4079-4137-8d8e-78cb714c1f78" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="da2d7a58-0d92-48be-8c96-8f310b3ccae0">
+                    <entityRef entityUuid="8ca1f197-c07a-4134-9efc-943ffe4b2e5e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

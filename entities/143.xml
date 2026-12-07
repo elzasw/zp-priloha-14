@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="143" entityType="ARMY" entityUuid="7bfb5457-d6bb-41f6-a22f-16a8aba16e49" state="ERS_APPROVED">
+    <revision>
+        <rev>67299028-ea9f-47f9-bff6-6023e9053ba9</rev>
+        <metadataRev>6f581c5c-5511-4d6d-80c6-834252e6a9e4</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="aaab4cb4-4dc1-41a2-9c02-03666a99f46d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a1ed9bc5-bbd2-4d59-b1d6-2961e85ca5fb">Pomocná stráž Veřejné bezpečnosti XY</string>
+            </items>
+        </part>
+        <part partUuid="e9fe0364-7b17-4fe3-b490-4df025cfa08d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="903ec0ec-6c1c-4bc5-a7c8-0146c108af65">PS VB XY</string>
+            </items>
+        </part>
+        <part partUuid="42d98223-5b2b-4b97-8331-f437b2942786" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="50f7d957-dde8-407c-baae-5750621b45f1">Obvodní oddělení Veřejné bezpečnosti XY. Pomocná stráž</string>
+            </items>
+        </part>
+        <part partUuid="43b1d20c-c5a5-485e-8c25-1e7192191f75" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4fb32d3a-ec11-4e73-8ee6-72600e68d02a">Místní oddělení Veřejné bezpečnosti XY. Pomocná stráž</string>
+            </items>
+        </part>
+        <part partUuid="4cb43e22-ad79-491c-a20b-078c857456a1" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d08279a8-1c90-4bc1-8c75-cf244f55dd7e">Dopravní inspektorát Veřejné bezpečnosti XY. Pomocná stráž</string>
+            </items>
+        </part>
+        <part partUuid="53f2be70-647f-4f0a-9a92-a1ac58a786cf" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="f06cefee-f856-471f-ba98-72bc60a365a0"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20320" type="ZP_PRIL14_SKTEMAT" uuid="83b377e6-e621-4052-a5bc-baa70c14f42b"/>
+                <string type="BRIEF_DESC" uuid="27d49a2a-d1a7-4ee8-8fd4-d93f96726d7b">pomocný bezpečnostní sbor k udržování veřejného pořádku</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="66f073d1-6bc0-4c6d-bd0a-55db7d97dcc4">obvodní korporace, případně místní korporace</string>
+            </items>
+        </part>
+        <part partUuid="4d50ecf6-55d2-4f01-917d-e060eb3c915e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="13408f22-f9f5-458a-9ebb-6e6e06ba8317">
+                    <entityRef entityUuid="ebd8890e-9bb5-4519-992b-2d1e2e1095a4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a6d572a7-df56-4607-b698-400e09ae6d6c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4f8dee25-6ce5-4fc2-aa8c-779f8d94e6a4">
+                    <entityRef entityUuid="706f3504-ee8e-478c-93b0-83e00b34b92e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

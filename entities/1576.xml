@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1576" entityType="CHARITY" entityUuid="ffec612f-9dfc-4aaf-9942-51f180c15c4d" state="ERS_APPROVED">
+    <revision>
+        <rev>7c2f4b96-64d3-4e01-846c-37562e6d50f3</rev>
+        <metadataRev>a152a612-4c27-4868-999e-5a1d8673add5</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="a603c495-14e1-4b6c-8c95-8450019b14c8" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d41cf8d7-cd43-4a1e-ae0f-e839d787025b">Nadace AB</string>
+            </items>
+        </part>
+        <part partUuid="30ffe0de-20f7-4ab1-89a5-d57c2a7f6fdd" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="9dbfa293-6111-4920-a468-4b58ca3e0980"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_260000" type="ZP_PRIL14_SKTEMAT" uuid="455ce011-79b6-449e-be3b-788e87cb8c61"/>
+                <string type="BRIEF_DESC" uuid="0c44d83d-a28f-4e9c-a66f-a4dff7561fef">instituce provozující nadační činnost</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="d1f1bb84-3798-437c-a9f9-e01596b37897">nadace, případně druhy nadací</string>
+            </items>
+        </part>
+        <part partUuid="4b981683-6d19-4202-b4b3-39c670f5bc89" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="27144827-751e-4edc-8de5-827988810f22">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

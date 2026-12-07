@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="819" entityType="COMPANY" entityUuid="b564203e-82f1-45a4-a3eb-6d473b2d520d" state="ERS_APPROVED">
+    <revision>
+        <rev>dd0c0293-60e3-48f9-9096-60c061a4ffb5</rev>
+        <metadataRev>526fc4c1-f53d-4dba-b350-1b92147f0b6b</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="475518d9-1fa8-48a2-adec-1cc2f319a93a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="41d17819-8ff1-4e8d-a987-b680b32d6315">Náboženská matice XY</string>
+            </items>
+        </part>
+        <part partUuid="21d6e386-9efb-46a5-9bdd-1d8b580a6131" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="8d0c1ef4-40bd-4491-a05b-fd0ceecdf0cb"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_152800" type="ZP_PRIL14_SKTEMAT" uuid="5f6b67f6-c534-4cdc-9ee8-5d18ca0292e1"/>
+                <string type="BRIEF_DESC" uuid="daf7a37c-2fcd-42c2-8c48-4c54abbfcc4f">korporace pro správu církevního majetku</string>
+                <string type="ZP_PRIL14_CHRO" uuid="8f6df36e-50c2-4c12-9ebe-a379397c33e7">1950-</string>
+            </items>
+        </part>
+        <part partUuid="2c9a008f-0115-4edf-87c6-1a89dfb007ee" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2e8d48c0-742f-4222-97ec-11bf5169e444">
+                    <entityRef entityUuid="e1c563c8-d99b-48d3-9a7e-fea31c7397b4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2147c991-b623-4359-b825-aae7d8b1fbe3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="58f86eba-0c48-4164-8d33-d4ed8b8678ea">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

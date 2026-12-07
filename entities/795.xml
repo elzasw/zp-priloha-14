@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="795" entityType="COMPANY" entityUuid="68fdab5e-ead9-47c8-a1c3-8ad6862e94d9" state="ERS_APPROVED">
+    <revision>
+        <rev>07af04de-cc3b-495d-aab2-234bc97a2d23</rev>
+        <metadataRev>a6a37a4b-d64f-48e6-b247-135459fbb540</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="57e887a5-89fc-4bfa-b3b8-92ca0cc9a4c1" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b3f357fa-0863-4f61-860d-0c36b0f3e797">Záložna kontribučenský fond XY</string>
+            </items>
+        </part>
+        <part partUuid="1ec8ee93-0458-4b8b-9073-9f5ecf95af9d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="fb2b5be4-9770-4028-8094-a3753fd46b6c">Kontribučenský fond XY</string>
+            </items>
+        </part>
+        <part partUuid="e08e275e-f9ff-4de0-850e-849bc8c3f296" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="024d4e5f-259d-4533-93ba-b29b4522d104">Kontribučenská záložna XY</string>
+            </items>
+        </part>
+        <part partUuid="7f024c91-8cd5-4163-b718-2101e5692ef4" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="74ee1a7b-6930-45ad-9174-10d9cc65a0ed"/>
+                <string type="BRIEF_DESC" uuid="15a86023-b136-4481-a4ee-e92eb100c413">peněžní ústav</string>
+                <string type="ZP_PRIL14_CHRO" uuid="05ebd6b2-6e9c-460c-8092-90521aa2bb01">1864-</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="85776518-940d-400f-a117-b64efe6c65d7">lidová záložna, občanská záložna, všeobecná záložna</string>
+            </items>
+        </part>
+        <part partUuid="58bbf82d-5fae-4470-8163-295ea9d233f7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c52269cf-5644-4e96-bc09-7e782185154c">
+                    <entityRef entityUuid="f201c613-cc9b-44df-82b0-55549901172c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="bfbebab6-7d62-4f42-8eb0-29dab7b03e9a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="be8568cb-0518-4fc2-b040-710b3439f44b">
+                    <entityRef entityUuid="ae5fdbd8-de6a-4f8e-ba2f-d9f94fd8368a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="57f1045a-27f4-4584-85f3-d4f20bbf92b9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="06cbc793-ffeb-42b4-b1ac-10c349ee69bf">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a4c6199e-55c6-48d0-b9cd-3dc7196de914" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3d53d7e8-8151-43c9-a9df-ef4606a63928">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5ae07e7f-f882-483a-8e85-95d68ae832d9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="be77b39a-6310-45ed-b158-f72090286b06">
+                    <entityRef entityUuid="bcb6c3ec-714b-449b-adf4-637246946266"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

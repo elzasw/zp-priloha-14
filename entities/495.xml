@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="495" entityType="CLUB" entityUuid="793437e7-66e9-4b05-a9d8-c4b2d8e1d3e6" state="ERS_APPROVED">
+    <revision>
+        <rev>a4b0a507-a745-48f2-bb21-0e3e00389090</rev>
+        <metadataRev>ac7a9024-5a25-4e9b-b9d3-35c0c5136b2e</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="ce5a918c-3b09-4290-ba8e-a6a21c9b3924" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="07bbdb26-95ab-46c0-bef2-ebaf0481496f">Volksbund für das Deutschtum im Ausland</string>
+                <string type="NM_MINOR" uuid="49b1b750-f514-40de-a99a-4bf89290d268">Gauverband XY</string>
+            </items>
+        </part>
+        <part partUuid="7a57a08d-2c5d-47a0-bd97-ac743b8026d8" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e362ea4e-da8b-4317-869f-b540fe699de4">VDA; Lidový svaz pro němectví v zahraničí</string>
+                <string type="NM_MINOR" uuid="d36c18a9-7550-4858-bf9b-5efdda6378da">Gauverband XY; Župní svaz XY</string>
+            </items>
+        </part>
+        <part partUuid="f2867ef9-af40-4c14-8dad-8cc10c44bbd3" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="58094a5b-5b7d-4340-a7a9-df0fb3d5c7a0"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60800" type="ZP_PRIL14_SKTEMAT" uuid="dd00e8c3-ec1c-456b-b77d-7f9e7a647232"/>
+                <string type="BRIEF_DESC" uuid="e2907251-e511-42db-814c-b1cc071db7f9">organizace pro kulturní a sociální podporu německého obyvatelstva v zahraničí</string>
+            </items>
+        </part>
+        <part partUuid="2f0e38e4-ee7c-42e7-910d-c2803ce9e24a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2ed722e7-7ea4-4adc-983d-f098b3c5272f">
+                    <entityRef entityUuid="fcff895f-90b7-416d-9c6f-1c0bfacd2cfc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="89007005-da04-4cb0-b407-1e432a89aa57" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="eadef939-28e0-4cd4-80f9-083acf461de6">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a5f31c6d-6514-4070-a623-2bc2f09913f6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="39f3cc18-eda6-4f16-a65b-7ebd654de3b7">
+                    <entityRef entityUuid="32c1d7b5-d679-4cb3-aa0e-c1f556de2f7b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="cac90de5-99b8-466e-a92b-56b2ab90d967" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c5dd3089-6f4c-495e-8938-86a200cd3d58">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="194f5c47-0046-4aa5-a29e-183f41ac10b4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="dce3c90a-493b-4983-9f77-e29cc9f388f4">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

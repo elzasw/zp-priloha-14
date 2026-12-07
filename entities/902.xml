@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="902" entityType="HEALTH_AND_EDU" entityUuid="a0381f23-7b0e-4a16-8644-0aff2c9f9d38" state="ERS_APPROVED">
+    <revision>
+        <rev>496e1aaa-58e8-490b-aa01-4dc98b739366</rev>
+        <metadataRev>0cdb767e-0df7-4497-ae13-1ac3e3a06809</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="3188efe7-8792-4340-bd44-ed8085d88520" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6580a338-1b8d-4355-bc2e-3c6a6b881d79">Penzion pro důchodce XY</string>
+            </items>
+        </part>
+        <part partUuid="6e2a48fd-502d-4974-8d48-eb5195f98282" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="5aa3036c-7614-4487-ae3e-c01e0e0f9741"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160600" type="ZP_PRIL14_SKTEMAT" uuid="37ce4e73-1e6e-4d06-a201-e677a85df7a6"/>
+                <string type="BRIEF_DESC" uuid="06ce4f18-1eca-476d-aaec-63f019347150">zařízení denní sociální péče</string>
+                <string type="ZP_PRIL14_NOTE" uuid="459c4d46-e7d5-46cf-b3ec-95650e0d3df4">městský</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="0bdc981b-b561-448e-b396-78b1afb29e42">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace
+korporativnost - např. krajské příspěvkové organizace</string>
+            </items>
+        </part>
+        <part partUuid="958b35ab-c20f-49e9-916b-851356c315ff" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9748f3b3-2405-4d4f-bdd8-31feb67bdfdd">
+                    <entityRef entityUuid="de80392e-be02-4afb-b89c-10e81d4bb8a8"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7feea3c8-174a-41c6-85cd-20f2136c5ef7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f1f98d5c-5e2f-4b07-ad6d-555189a0e623">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

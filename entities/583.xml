@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="583" entityType="HEALTH_AND_EDU" entityUuid="8eff31a9-76d4-4e3d-9e15-98810e951aae" state="ERS_APPROVED">
+    <revision>
+        <rev>a3ab7fc7-3425-4bdb-850a-41ece3daf4b7</rev>
+        <metadataRev>4b3083f1-1ee8-4926-aaab-8d77e6b3d231</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="3b49e467-734c-4222-ad58-4f790d044c9c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3a8eda21-e660-4c2a-88b8-16aa7393e9f2">Normální škola XY</string>
+            </items>
+        </part>
+        <part partUuid="4b9e373b-9a17-4388-9133-3168150f3be3" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0a25c6ec-de9a-4944-8632-069e8bec9731">Normalschule XY</string>
+            </items>
+        </part>
+        <part partUuid="b9e3cf8b-75d9-4005-adda-687e9d68920a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="86a19e62-b10a-4149-a710-94cf3de1272b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90300" type="ZP_PRIL14_SKTEMAT" uuid="13138cc3-a120-40a8-8dcf-3d29efaa1e17"/>
+                <string type="BRIEF_DESC" uuid="17ff7217-2275-4b8e-8614-83b276412836">škola základního všeobecného vzdělávání</string>
+                <string type="ZP_PRIL14_NOTE" uuid="84b571b6-4edb-47fa-b878-a47906939470">evangelická, židovská aj.</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="36261ed0-8667-443a-a6d0-231660f59806">normální školy (korporace), případně evangelické, židovské
+veřejnoprávní školy (případně jejich druh), soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="6136186c-3f9e-406e-97b9-671ff9f5c34f">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+    </parts>
+</entity>

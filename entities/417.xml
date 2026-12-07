@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="417" entityType="ARMY" entityUuid="17dce438-163e-46d9-ad94-6ba6e15ca413" state="ERS_APPROVED">
+    <revision>
+        <rev>3d029c27-0a3d-4340-aeea-c081ada1b7f4</rev>
+        <metadataRev>dd000b32-f34b-4cff-a380-8835738ddafe</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="e1193575-3ce9-49f8-bce0-8751694ef686" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="fc406600-618f-47ad-a3d2-0e32e6b64a1f">Sturmabteilung der Nationalsozialistischen Deutschen Arbeiterpartei</string>
+                <string type="NM_MINOR" uuid="c210d2ab-60f5-4852-a94b-8db6f2696d4d">Brigade XY</string>
+            </items>
+        </part>
+        <part partUuid="a30e5a53-ca35-45f2-b43a-f406200d920b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6b66ab5c-3a6c-40da-816a-6a3cc6a40d48">SA</string>
+                <string type="NM_MINOR" uuid="5dea9c62-08c0-40e0-825a-74e731768520">Brigade XY</string>
+            </items>
+        </part>
+        <part partUuid="2c7a7565-a0b9-485d-936b-270fdc9db39b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4164bb7d-98fc-4418-b458-469c68c101fa">SA</string>
+                <string type="NM_MINOR" uuid="700db381-e3f7-4b18-8503-9147720f9637">Brigáda XY</string>
+            </items>
+        </part>
+        <part partUuid="1eb17d65-6a5a-47f8-a16a-8a7c1b43bd07" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="c6a45b5c-7422-40e8-baeb-112f49a53899"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60610" type="ZP_PRIL14_SKTEMAT" uuid="f756056a-3265-49f5-9a44-b8e7f61760da"/>
+                <string type="BRIEF_DESC" uuid="35ce1827-ce9c-4a20-a7d4-92e084abb92f">organizační složka NSDAP - polovojenská organizace sloužící k prosazování politických cílů</string>
+            </items>
+        </part>
+        <part partUuid="85e04b92-ea45-4deb-a8bc-6e70b31bf4a7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="44c15404-d429-4346-995a-3a4121b26f0b">
+                    <entityRef entityUuid="e3712edc-2ee7-4ca8-8b1e-1678770e66dc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5650b4b1-54fa-4313-9817-ca2c7f3aba71" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6e16b452-a46e-4d0a-be04-da17f65d9a5d">
+                    <entityRef entityUuid="0b79e04c-72f9-4f56-9741-abacda87cce7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a8b931ce-a1bc-47a2-ab44-dc017c270ae8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="68c6ee9d-a09f-4b0b-9393-162127d48e87">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6317297f-1989-466f-a832-92f6f6b8f764" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f221d645-b928-4cbb-92e0-dd844795e46a">
+                    <entityRef entityUuid="fa332c45-5813-4c36-8ea0-bc79ba9607ec"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="828511c2-ba45-484c-b8f0-539f136069f1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8cf5c633-ad27-4ca8-b57f-1a991d28f791">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a0b82041-a4c7-4305-a9d1-2e4c19670765" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8a8b0a66-7f8a-4d10-9885-2dbf27ee46b4">
+                    <entityRef entityUuid="422f3d52-9dfa-4d1a-b9fa-9e0c13e779d6"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

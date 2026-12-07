@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="217" entityType="GUILD" entityUuid="371cafdf-e0c5-4e54-bb8a-9d95a2987c2b" state="ERS_APPROVED">
+    <revision>
+        <rev>4cd5395b-34cd-4228-bfb6-d62343a1ac9c</rev>
+        <metadataRev>7123f4fe-c146-4269-a48c-30e2f52ee8b3</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="13e6004f-0b41-48ea-a44b-351dda25bc1c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3ab85e77-d66a-4561-93ab-6cb565879238">Okresní starostenský sbor XY</string>
+            </items>
+        </part>
+        <part partUuid="5fbcbbad-39a5-497a-87af-7a6e90f5dbc2" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="2800f16f-b6b4-4128-b7e7-c89a58a4152b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_40220" type="ZP_PRIL14_SKTEMAT" uuid="b8850249-1f54-4111-be81-229ef33c7314"/>
+                <string type="BRIEF_DESC" uuid="de04ff53-39da-4209-bbbd-d6540a271835">regionální sdružení zástupců obecních samospráv</string>
+            </items>
+        </part>
+        <part partUuid="d4d6eb01-3d2a-4f0c-8e68-53b5ec95a21d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d529f139-b349-49d2-9ab7-9fc60b72a6f0">
+                    <entityRef entityUuid="1c995397-e332-4e52-b6c6-12ac8f4a4a77"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="499c9f32-6df8-4985-8e4c-995a107157ae" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5713690c-cb08-4ae1-a48b-a4ffe25cf86b">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9f4717e3-a51d-4515-b959-3348c5c63dc5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="47f50239-378e-4dd0-aab4-2443fa8dc398">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

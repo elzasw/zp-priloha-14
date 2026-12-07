@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="392" entityType="ARMY" entityUuid="30a505bd-15fe-47c7-a5be-b91f0b6b4d69" state="ERS_APPROVED">
+    <revision>
+        <rev>4d38c342-4db9-487e-a85e-d9462e34ed6d</rev>
+        <metadataRev>b5cbb6bd-db5c-4277-be2f-d21e3b46e7d1</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="52bf41c0-7323-4761-959f-e53a0f62b8ee" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="dead654e-bb9e-4955-9b06-4180fe9728f4">Sicherheitspolizei XY</string>
+                <string type="NM_MINOR" uuid="5bf6da11-c8fa-4b22-b4dd-665f4336fbd6">Abteilung V. Aussendienststelle XY</string>
+            </items>
+        </part>
+        <part partUuid="56e103c3-77e9-4c7b-9a58-8e3ee5c699fc" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ecde8f39-5a52-4442-a7ec-f4b78d8fe0f5">Bezpečnostní policie XY</string>
+                <string type="NM_MINOR" uuid="1b761396-66bf-4577-9a1c-0147dd79b07b">Oddělení V. Venkovní služebna XY</string>
+            </items>
+        </part>
+        <part partUuid="8798529f-1cf0-4f62-9103-2025e641568c" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MINOR" type="ZP_PRIL14_OBLIGATION" uuid="89701e91-cd31-4697-9ccd-ff84ac824e43"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60400" type="ZP_PRIL14_SKTEMAT" uuid="9b5655e9-8a4a-4b85-85a0-34ec06daec35"/>
+                <string type="BRIEF_DESC" uuid="c51fc6d5-4929-4317-a7cb-cb2144c39d96">složka nacistického bezpečnostního aparátu</string>
+                <string type="ZP_PRIL14_CHRO" uuid="8b9ebde2-fdec-44aa-b339-c0efc69a469c">1944-1945</string>
+                <string type="ZP_PRIL14_NOTE" uuid="e183bc57-3761-4ff3-bd82-e02fdbf56ad5">Kriminalpolizei jako součást Sipo</string>
+            </items>
+        </part>
+        <part partUuid="0a4efc9b-9dfe-477f-9e08-fe833e6b0c45" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="90daf9d1-5338-40bb-97e0-2ecbe930cbec">
+                    <entityRef entityUuid="59ffdefd-af75-4883-938b-d39c303c7730"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2215a84b-2367-4936-b6ef-6f0d2843838f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="18f5bb5d-aafb-49ca-b428-be6dabb40132">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1da9fcb7-b25d-4e75-9190-2f0478c8d2dc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d11f727d-2c72-4db7-b4ec-e07aebaab754">
+                    <entityRef entityUuid="fad16036-19e7-4d8c-a6e1-b8c75c636825"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b5a38fb7-2cba-4981-9428-7873198a1d57" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a03309b7-02b3-4f1f-8900-b8a3090fecab">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="13bf56f2-86bf-48a6-8d4a-28c695f8d2c2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5c68d70c-f38f-4596-804d-d28f8589c2dd">
+                    <entityRef entityUuid="a3525d2b-c183-4ebb-ae7e-2ad6c0890c98"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7d0b14c9-5ebe-4700-b04b-0dab135c7880" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b7eac592-0487-4036-81c2-3067ca205381">
+                    <entityRef entityUuid="45d3a5d1-2289-4f46-bd43-44640909f207"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

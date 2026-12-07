@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="198" entityType="PUBLIC_ADMINISTRATION" entityUuid="dc5576e6-2a6b-4e2a-945f-58cbaa869cab" state="ERS_APPROVED">
+    <revision>
+        <rev>b925869d-890f-4867-bf7f-87cae9928bba</rev>
+        <metadataRev>521066d5-1337-4779-89e7-6c5f940bdbbd</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="8fdcecbd-feba-40d2-81ba-00ba2c7f4064" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d8c1f8d4-af5c-49c8-93de-97ce43926669">Celnice XY</string>
+            </items>
+        </part>
+        <part partUuid="bd6e3e16-197b-4a0d-9c2c-cf34217d2a0d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="715821d7-a5af-4f02-beec-93b0fd006c9e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_30240" type="ZP_PRIL14_SKTEMAT" uuid="9b304317-a12a-455c-ad43-1a7ece6f1b19"/>
+                <string type="BRIEF_DESC" uuid="3473bec2-8f4a-44f1-8f56-531d05979fe1">kontrolní orgán celní správy</string>
+                <string type="ZP_PRIL14_CHRO" uuid="1327a74e-aac2-4164-bc73-942e0cdec66c">1952-1992</string>
+            </items>
+        </part>
+        <part partUuid="04ef661e-68b7-426b-ac99-26e8d8962e22" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="db1b759f-7ac0-498f-b3fc-140d5e08dd28">
+                    <entityRef entityUuid="240f70d1-a35e-454e-b458-409bca0a4153"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="69a7589c-e58e-4841-be4b-0083f8e5ef04" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e189b7b7-7733-4d1b-a485-1f15c62e7f1b">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4f2af6ad-6033-4d88-8806-5b126f2a57e9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e41f8f20-3e77-4edb-adf9-b54343b985a5">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

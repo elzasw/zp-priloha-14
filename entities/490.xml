@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="490" entityType="GUILD" entityUuid="7ce93223-e700-43d5-bb74-ad33deefa52f" state="ERS_APPROVED">
+    <revision>
+        <rev>de34599e-f37f-4f91-af23-26d1c1249b21</rev>
+        <metadataRev>84610512-3500-471e-bff3-aa8075124831</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="88a9fece-8b6d-4e66-b049-be83c2d1b399" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="981429f2-94ef-4345-adb7-937868845652">Deutscher Heimatbund</string>
+                <string type="NM_MINOR" uuid="633ae428-8f30-404b-ae70-2d6173a69326">Kreisverein XY</string>
+            </items>
+        </part>
+        <part partUuid="0654bcfb-2dd4-4ed0-801f-670ce5481443" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="aad310eb-98b6-431e-82fa-5ea282ab5774">Svaz domoviny</string>
+                <string type="NM_MINOR" uuid="1c61a49f-ca66-49b6-a3ef-7c932b604c77">Okresní svaz XY</string>
+            </items>
+        </part>
+        <part partUuid="a984fa38-3286-4777-ae32-2d4da707681d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="92161eb1-5c17-40cd-b9cb-df02a155c5f8"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60800" type="ZP_PRIL14_SKTEMAT" uuid="177caa98-4c73-45f5-b46b-66dca422d812"/>
+                <string type="BRIEF_DESC" uuid="4947711a-cc1c-4957-9ef0-2e59738d6961">organizace politicko-vlastivědného sdružení</string>
+            </items>
+        </part>
+        <part partUuid="911807ad-b497-442f-84c0-7d68b374604d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4f60bd68-0570-47ae-96a0-d48daa645918">
+                    <entityRef entityUuid="8b680a93-edfc-46d3-8100-eaee27144e90"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="15157c26-41fd-468a-a684-51001a0909cc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="82b57e69-28eb-4ac9-a6b9-be4f7539d836">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b0fdc299-e367-4c4c-89d7-e33fcdb1776b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="01336e6f-9207-44b0-83cf-c5ab8946402f">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="cf23e4e9-7452-403b-ac1c-e0d8432790c0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="00af6b06-42eb-4921-a667-122baccf4355">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c1444cf8-f84f-4955-a170-c1da41fbc393" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="127c09fa-aa3e-4437-a46a-570ae18055b5">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

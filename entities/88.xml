@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="88" entityType="PUBLIC_ADMINISTRATION" entityUuid="c003b704-d423-4a2d-bcd9-72d2a080b61b" state="ERS_APPROVED">
+    <revision>
+        <rev>96a81ee1-a396-4ab1-aecb-d26f467a89d0</rev>
+        <metadataRev>43d8f375-e21c-4665-9254-963f9239916d</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="f812fd62-737c-41f7-8ced-8d9161cb8613" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2c7edff2-f4eb-4b13-851d-e95d97c30ebc">Okresní pozemkový úřad XY</string>
+            </items>
+        </part>
+        <part partUuid="c5f28336-1403-48fb-affc-b52c84e21051" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e97c67b5-8a9d-48b0-9a4f-93306cffc40b">Okresní úřad XY; Pozemkový úřad XY</string>
+                <string type="NM_MINOR" uuid="ba5b50a3-ef9e-4332-bff4-a8ec64969ad1">Referát Pozemkový úřad XY</string>
+            </items>
+        </part>
+        <part partUuid="14c13e6c-c5ff-4863-a420-a18f815248c1" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="530ac83e-a6dd-4a06-bbdd-c4fd0d3e4a47"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10350" type="ZP_PRIL14_SKTEMAT" uuid="9f846a89-238a-401b-b482-0d70023b0a93"/>
+                <string type="BRIEF_DESC" uuid="56e9d20f-3a1d-464e-82d9-f40622ca4b93">regionální orgán pro správu zemědělského majetku a jeho převod na soukromé a právnické osoby a vydávání restituentům, řízení pozemkových úprav, aktualizace bonitovaných půdně ekologických jednotek</string>
+                <string type="ZP_PRIL14_CHRO" uuid="c729e81c-97ac-410a-8434-97381d3bd9fb">1991-2003</string>
+                <string type="ZP_PRIL14_NOTE" uuid="26c65314-d96f-44b5-97ea-b53c9428e448">VAR "Pozemkový úřad XY" platí od 1. 1. do 28. 2. 2003; VAR vedlejší část "Referát Pozemkový úřad XY" se vztahuje k entitě "Okresní úřad XY" a platí do 31. 12. 2002</string>
+            </items>
+        </part>
+        <part partUuid="a93032f6-81f8-4a18-a039-91c1c6815c14" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="55dcd730-b5c2-42a6-9f56-258662bc088a">
+                    <entityRef entityUuid="d90d225e-05c7-433d-8229-a56bbfa5f627"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5ef276fd-e038-422a-b116-924811c77509" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="dd291f17-c2eb-47dd-a0de-c357220662d3">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6954f9b3-5872-48b7-9650-6310ee3d2b13" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9dba6c02-530b-437f-a339-289182c7ebd0">
+                    <entityRef entityUuid="89b1fc6f-21b6-487f-839c-fbd3c236bfbd"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1bbd8039-ba2f-49e8-a72c-dd5b67e5c964" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a3ce2239-e3b4-4ce8-9832-f53e39556ae0">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

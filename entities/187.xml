@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="187" entityType="PUBLIC_ADMINISTRATION" entityUuid="3af4e639-f902-4519-a5d3-674a052e46f0" state="ERS_APPROVED">
+    <revision>
+        <rev>a9e287a6-4ff8-456f-846a-722c4bc71663</rev>
+        <metadataRev>a39114d6-a999-4a7b-a915-4291cee07c84</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="ba7ef21f-f110-409d-8035-5bbaaddd2ad0" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="869a2dab-b82d-49ca-b895-1e48a294cfa3">Kontribučenský fond XY</string>
+            </items>
+        </part>
+        <part partUuid="5b2ddee0-6594-4a84-9737-c7d471cc5c62" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="28d14374-de42-4afd-9a98-7b96648e63a8"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_30100" type="ZP_PRIL14_SKTEMAT" uuid="f8910995-40cd-4364-a47a-6244ddfdb307"/>
+                <string type="BRIEF_DESC" uuid="61072953-3dce-4cec-8306-4bc5e2cf8524">orgán pro správu naturální povinnosti a peněžního fondu</string>
+                <string type="ZP_PRIL14_CHRO" uuid="2f8efbe7-6116-4282-b644-b1afe7d2093a">-1864</string>
+                <string type="ZP_PRIL14_TS_NOTE" uuid="ecfde605-2b2d-4cae-b028-cf7a6991ee58">po roce 1850 nutno též 030204</string>
+            </items>
+        </part>
+        <part partUuid="c1dd1b7a-e80a-4237-8275-994b29104e37" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ad1f072e-f90b-411c-a759-15c6d343c07b">
+                    <entityRef entityUuid="f201c613-cc9b-44df-82b0-55549901172c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1f39eca5-c0db-458e-82be-6b76356a9055" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2a7f371a-7709-4668-97db-01dcf4437d7e">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

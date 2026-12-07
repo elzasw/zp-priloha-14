@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="125" entityType="ARMY" entityUuid="062bce43-1ba7-4402-a368-3e637a25f90a" state="ERS_APPROVED">
+    <revision>
+        <rev>ceaf382b-6d65-4d55-8fc6-5f229ca59ebd</rev>
+        <metadataRev>0af05d52-aab7-47cc-824b-b8428b82e9d1</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="62c407d0-5729-44ab-bb3a-108591582440" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="dca17910-def8-4999-b39a-e2c7ff21e120">Bezirksgendarmeriekommando XY</string>
+            </items>
+        </part>
+        <part partUuid="591530a2-9936-40a9-b759-ec1751599900" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="34c997e1-2afa-4b9b-b318-e92a33127bb5">Okresní četnické velitelství XY</string>
+            </items>
+        </part>
+        <part partUuid="282b1fb1-7a5a-428f-a229-eace748e0c38" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="bb78932a-68ea-4e70-be19-2deed5a3e240"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20310" type="ZP_PRIL14_SKTEMAT" uuid="3f12aee6-2624-4a70-bbbc-555cb10df697"/>
+                <string type="BRIEF_DESC" uuid="a399e8b1-b553-48cd-8caf-e8c82a81df64">orgán státní správy pro zajištění veřejné bezpečnosti</string>
+            </items>
+        </part>
+        <part partUuid="a7fba498-c86f-4d0b-87e1-aa16f824a658" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="773b8c07-69d2-48ba-aafe-274c50d86519">
+                    <entityRef entityUuid="7c4cfeb9-1ae4-4b37-85e0-413485b32960"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="81812b68-c4de-4f03-a067-68b075efcdb2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="33538824-a407-4983-a812-4b89f904ffbb">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6c05445f-2fa0-4d15-abd7-1ebb4bbd0aca" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0b80fbf4-e4f7-467a-a339-91668548e1cb">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

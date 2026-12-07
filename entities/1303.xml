@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1303" entityType="GUILD" entityUuid="587ce86d-0630-45a0-a486-2b75ee1ada55" state="ERS_APPROVED">
+    <revision>
+        <rev>0e9d4ce3-4e9e-4702-994d-291dba980b0c</rev>
+        <metadataRev>b505b79b-f202-4b10-a5f2-0a091161a899</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="ed7826e8-3c94-4e38-af3c-2e39ce1578d0" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c717289e-7e49-4de4-955f-804f720220d1">Spolek výtvarných umělců Mánes</string>
+            </items>
+        </part>
+        <part partUuid="6ff5d105-41df-4e60-9dba-9c3ca25f5bdf" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="96872eed-e776-4b48-9a90-18a89c19ee8e">SVU Mánes</string>
+            </items>
+        </part>
+        <part partUuid="631b6c48-5bb4-4509-8d94-05e87ca64ecd" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="058ded25-8718-4472-aa9a-6b5da55f1e3d">Mánes</string>
+            </items>
+        </part>
+        <part partUuid="930704d6-7868-46c2-a320-e8385933cd33" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="a643cf5a-c2aa-4838-8c03-75925326039d"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_201100" type="ZP_PRIL14_SKTEMAT" uuid="c8008a5e-4f48-49d6-bb92-29c0474de40b"/>
+                <string type="BRIEF_DESC" uuid="bc921261-a0f8-4ef8-bbd2-87189660d5da">zájmové profesní sdružení</string>
+            </items>
+        </part>
+        <part partUuid="f2e55a96-71ee-427a-8892-f332ba085ca3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="156b6d26-072e-4006-8e31-69f8ce9da45b">
+                    <entityRef entityUuid="0328f9f6-e3df-4efc-9077-e02753505ca5"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="df15ddea-790c-4b8b-b78a-0508d9351399" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0ac9601f-667d-4084-8783-7e8af8dcaca9">
+                    <entityRef entityUuid="d1c3478c-f835-41d9-a92c-915aeb8bbea9"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d811a5dd-4ccd-4d1c-9d06-292905da8825" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="421404b8-13b4-42e3-852e-55dcf8ea5a8d">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

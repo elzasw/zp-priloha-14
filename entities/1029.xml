@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1029" entityType="GUILD" entityUuid="025ecc07-5200-4cd5-bc6f-7566d7edc714" state="ERS_APPROVED">
+    <revision>
+        <rev>ba36005b-af51-4af4-9e50-2ce91ab18f32</rev>
+        <metadataRev>427d3072-a757-4e60-a18f-5270010b0990</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="10c76abe-98ad-4a4e-a00e-2555bfba1a1d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9e7b428a-a3a6-4647-984f-622c8fd28356">Revoluční odborové hnutí</string>
+                <string type="NM_MINOR" uuid="215295a6-793e-41dc-96eb-47345fdddc0c">Ústřední výbor odborového svazu ‹přesná specifikace názvu› XY</string>
+            </items>
+        </part>
+        <part partUuid="68508996-1287-477f-bcc7-5671aaec27b7" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6598da10-2e91-4f32-8705-9d10cfffbea9">ÚVOS ‹přesná specifikace názvu› ROH XY</string>
+            </items>
+        </part>
+        <part partUuid="ed58d0b4-bbb1-4273-a68e-f1f6f7863bad" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="56cab0ad-8031-4941-8149-5defe10cf804"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_180310" type="ZP_PRIL14_SKTEMAT" uuid="348591c8-6a10-4f91-9a5e-9839efb8a63e"/>
+                <string type="BRIEF_DESC" uuid="2fe7f393-3e41-46b6-9851-700f1984038f">monopolní organizace zajišťující ochranu práv pracujících</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="54979748-64c0-4006-90d9-8bb9fa48c59d">zaměstnanci (např. kovodělníci), případně obor činnosti svazu (např. kovovýroba)</string>
+            </items>
+        </part>
+        <part partUuid="cdf0363e-dd6f-4e9a-994b-0af5f60dd689" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3df4ec74-9bb1-4310-b5df-c835ecd4bb8e">
+                    <entityRef entityUuid="6c876642-6e2e-43df-afff-0ad064da3369"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="817016c4-1b9c-4acb-ae8d-b4f188f182f5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0179ebe0-79cc-49d8-8b49-6d07dcd145b8">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="edba39ad-addf-44eb-a369-e9f80c467dcc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="58f3c331-f6b4-4f2e-9bf8-8a1f5d04556d">
+                    <entityRef entityUuid="87da92e2-e645-4144-92ce-e3f1860585b8"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c077fad3-67ec-499e-905f-697688afd090" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b241e122-88bf-4d5d-91bc-401f14b15514">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6c4b1f2b-5327-44a1-ba2f-a8b539e7d47a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6f638a54-3510-4f6e-8044-9934a59c47d6">
+                    <entityRef entityUuid="dfdba2e2-0b39-4dee-93e5-b39e99dfcc07"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ad171969-ded7-43bf-9768-da68153772c2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f8183a5b-b2ea-4ec8-8e6d-c50ab310d520">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

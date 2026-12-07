@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="200" entityType="PUBLIC_ADMINISTRATION" entityUuid="51ca29ac-5901-4705-8a0b-1b4a508c6340" state="ERS_APPROVED">
+    <revision>
+        <rev>cf8d6e6e-2c65-4136-a9d7-26899e665476</rev>
+        <metadataRev>3a09373c-d5f7-493d-8f3f-1ab1a66f7629</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="3c1a4bdd-aebb-40bc-9540-741d809b70c7" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="03cc4e5e-3ca1-484c-8e55-ca20601e9efd">České království</string>
+                <string type="NM_MINOR" uuid="7c84efd3-e5b2-4dfb-8ec1-db5bbfd122a9">Královský vrchní berní úřad. Rektifikační kancelář</string>
+            </items>
+        </part>
+        <part partUuid="eb04e40f-3aa4-44ca-8ea4-e5b08b51b85d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f94f9446-268d-4021-9d50-4bdc75c67b76">Nejvyšší berniční úřad. Rektifikační kancelář</string>
+            </items>
+        </part>
+        <part partUuid="97b882db-307e-4431-b636-362f0c64fada" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="982b7c58-8adf-4fe3-b6e4-398c0bc4a87e">Königliches Obersteueramt. Rectifications-Canzlei</string>
+            </items>
+        </part>
+        <part partUuid="ceda6e76-7873-47f9-b9a9-2d5abfc867e3" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="bfb4ec31-f915-4979-9ac6-65e108e20d26"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_30300" type="ZP_PRIL14_SKTEMAT" uuid="8909023b-1dbd-4345-a507-693e4ad2f2e9"/>
+                <string type="BRIEF_DESC" uuid="8f9e9a41-8bd5-4f5d-bf37-9a7888bfa9a1">orgán pro správu katastru pozemkové daně</string>
+                <string type="ZP_PRIL14_NOTE" uuid="12703dec-dde8-4c56-946d-e8887eb748e8">tereziánský katastr</string>
+            </items>
+        </part>
+        <part partUuid="63e959d9-4594-4e65-a6ce-3c0e82d78916" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="742def72-d609-47d9-9efb-2e0e6b1aeb44">
+                    <entityRef entityUuid="ba07967d-3f17-4432-8974-14b71d55c6c9"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="fbe84579-ea85-4ea0-a994-10f53133cbd3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f113be47-f39a-4f96-ac86-9f62ab53df85">
+                    <entityRef entityUuid="87da92e2-e645-4144-92ce-e3f1860585b8"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="fabf48f8-8b26-4dd4-b60a-ffa48a2f60bf" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bd794b87-d30c-4a27-b803-ad117706285f">
+                    <entityRef entityUuid="f6950a74-4f25-46d6-a1d3-5c6d4495e82a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="db9f8035-49a1-4556-9f4c-2477034bf9c8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="93594d22-f4dd-4865-b278-3228bbeb9a79">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="bd04763b-58ee-4e46-8b05-1e0ed25fec20" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d8f5d568-0463-46ab-97d6-0fac1f50fc55">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

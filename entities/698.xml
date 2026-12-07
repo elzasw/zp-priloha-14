@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="698" entityType="HEALTH_AND_EDU" entityUuid="090e2e4e-2f21-4af8-a0d7-b8d69ed56d33" state="ERS_APPROVED">
+    <revision>
+        <rev>3eedfb37-cd2d-40e3-8d2c-96daba9088b6</rev>
+        <metadataRev>fa8d7f45-28ce-474e-bcc3-c5198ae12305</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="6a1ae379-d84c-40c3-a21c-543669c79724" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="482de1d5-d2f8-4d02-818d-16bbe0b82a5d">Škola práce XY</string>
+            </items>
+        </part>
+        <part partUuid="7bf002a1-baef-40fa-aca3-044728e4822b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="59562ea1-b490-48de-9d37-6af02519405d">Arbeitsschule XY</string>
+            </items>
+        </part>
+        <part partUuid="70132038-6034-4fd6-aced-4ca9987ba5f6" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="97384860-d463-43be-93c0-46d883516d6a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_91300" type="ZP_PRIL14_SKTEMAT" uuid="2f6cebc4-0a61-49d9-a167-2132d9914d86"/>
+                <string type="BRIEF_DESC" uuid="61c0d078-1613-4f47-9321-76f1ff763d0f">škola zájmového vzdělávání</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="81c71bf2-5e52-416c-8759-2fa6b6606872">veřejnoprávní školy (případně jejich druh), podnikové školy
+veřejnoprávní korporace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="f6053986-92fc-4070-ba3b-332b5007c245">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="a271d342-475f-4354-8907-7a3ce5328345" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0fe06c97-4e04-4e8c-a802-b41ba987cb4d">
+                    <entityRef entityUuid="02d474eb-1b7a-4609-8396-50e3a6bb51b4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5e91bf44-bfbd-464a-a0f2-5ebcd79ba13b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6ab8d35d-9556-4317-a9d5-287545ab599c">
+                    <entityRef entityUuid="36b8ef8d-2c83-49d9-9bb7-948d43ce2bba"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

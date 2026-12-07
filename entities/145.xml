@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="145" entityType="ARMY" entityUuid="c9109a92-d6f8-4aa9-90f3-3017bfaac42a" state="ERS_APPROVED">
+    <revision>
+        <rev>c79d53a1-efba-419c-8b5d-b36c0a2c5298</rev>
+        <metadataRev>5ac6533c-8756-4186-b666-c5c422c3d0b0</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="ecbfd9b1-f2f5-4569-bca6-05b44884fd25" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a8016f10-63f0-45e3-9657-c503ad2b8f67">Vězeňská služba České republiky</string>
+                <string type="NM_MINOR" uuid="29331d37-c8bc-4aea-9a98-2a850d3098ac">Vazební věznice XY</string>
+            </items>
+        </part>
+        <part partUuid="ec3d969f-3ed1-410c-9d90-f262762ea38f" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MINOR" type="ZP_PRIL14_OBLIGATION" uuid="b24a49bf-6cf1-454a-8a7a-18e29c1a7959"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20340" type="ZP_PRIL14_SKTEMAT" uuid="8dcac951-db18-45e3-8fbc-0f6b12ed70c3"/>
+                <string type="BRIEF_DESC" uuid="216161fd-8030-4b44-8b55-3b8e0dd5700f">ozbrojený bezpečnostní sbor zajišťující výkon vazby a výkon trestu odnětí svobody</string>
+            </items>
+        </part>
+        <part partUuid="80e4e74d-0848-47cb-9263-75a6f741145e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b1ad16aa-28eb-4939-8fba-404b9a350cda">
+                    <entityRef entityUuid="72ecc710-6b44-42de-a8af-ace15a14ed2d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f74c2e25-1cfe-45b9-9891-99313011fc5e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="dc356857-6fec-4b66-adb3-65a6130931b7">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

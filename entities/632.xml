@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="632" entityType="HEALTH_AND_EDU" entityUuid="1a0b9694-5e64-47bb-a261-2c9fd2635df6" state="ERS_APPROVED">
+    <revision>
+        <rev>e32db033-00d5-4a02-ab54-4c1ab93e933b</rev>
+        <metadataRev>414a9245-72c2-424d-bf00-ab55b505ffa0</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="2b3b03bf-0b18-4261-ae48-2c0aab4784fa" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="927b5d2b-326a-4a2a-990b-8e1d15113289">Zemědělské odborné učiliště XY</string>
+            </items>
+        </part>
+        <part partUuid="57437362-7877-4e35-ab91-5014a249893d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="89a5a792-1adf-42bf-a78a-bcea1221eb63"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90830" type="ZP_PRIL14_SKTEMAT" uuid="993f170a-9d0b-4770-96f4-2eebaead9343"/>
+                <string type="BRIEF_DESC" uuid="75c6bbfa-9025-4d59-88e2-f23c4647be0f">učiliště odborného vzdělávání</string>
+                <string type="ZP_PRIL14_TS_NOTE" uuid="dbc086a7-e03a-42eb-a2a8-98579e2bceca">nutno též TS 091100</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="b212a9b5-b591-400c-9270-8f2ec9fad8be">veřejnoprávní školy (případně jejich druh), podnikové školy, soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace
+příspěvkové organizace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="29b15861-74ae-4be2-97e0-9455f6f7aeae">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="84121868-dd30-49d9-83dd-99bbbae2e080" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="01ae052a-bb2d-42af-9b16-6e690d59a359">
+                    <entityRef entityUuid="237911cb-1f86-4a57-a067-e06ed71f5090"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2b00d162-05b6-4007-8e1e-aff813d3b764" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="08dd9593-da33-4031-85f8-9847ee18b429">
+                    <entityRef entityUuid="d110f55c-f17b-47aa-b772-a58a7a1275df"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

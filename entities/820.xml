@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="820" entityType="HEALTH_AND_EDU" entityUuid="41cf2c4b-24e3-4c71-ac54-05a4efcd0a19" state="ERS_APPROVED">
+    <revision>
+        <rev>3b17c7a8-ba3c-4edf-81bc-7332e4ade74a</rev>
+        <metadataRev>c1a7cec0-a90a-4888-ae2e-58a8db996be9</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="fcc6c07e-d8bb-4ddd-a54b-dff1f25bd2ab" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d546e32c-0d50-4f2b-b645-4cb1f9772928">Krajský ústav národního zdraví XY</string>
+            </items>
+        </part>
+        <part partUuid="2eb222aa-6d8b-49b1-91b8-702a4dc1dea6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b67512b0-3a5b-4d87-8890-51f9f168a980">KÚNZ XY</string>
+            </items>
+        </part>
+        <part partUuid="0cccd276-7dbb-449e-bf5d-361afc918313" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="f806a2c5-d7b4-4589-9fb6-a4ea9e948206"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160110" type="ZP_PRIL14_SKTEMAT" uuid="789a6873-04eb-4933-a59d-4096b7419b42"/>
+                <string type="BRIEF_DESC" uuid="4a2eaf3f-be2f-46a6-a4f0-e662ba342702">zdravotnické zařízení s řídící působností</string>
+            </items>
+        </part>
+        <part partUuid="55869a77-233e-4988-90c6-591f6219c605" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3cace527-593e-4196-9168-e5be04182e94">
+                    <entityRef entityUuid="4a34024d-e3b1-40e0-bf11-e582888084bc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0eaf984c-662e-4223-b1e7-2c1db264c687" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5448522b-afe4-4134-8b9b-2e178831d0d1">
+                    <entityRef entityUuid="cdcf07e8-97fd-4840-9e05-9f80962823e3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="98c79868-1877-4f02-ae4f-ad0197990933" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f368310b-ce5a-46f5-afec-4103ae495c6b">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="57002e23-59dd-432d-afa6-7a0f7171451b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2ac35625-0006-4f1d-8444-d91c86b04f4f">
+                    <entityRef entityUuid="cf1b16ff-2154-45e3-a12d-95959a5c0312"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

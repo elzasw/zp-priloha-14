@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="348" entityType="PUBLIC_ADMINISTRATION" entityUuid="226685b5-f069-411b-8c2e-e2252be4d5ec" state="ERS_APPROVED">
+    <revision>
+        <rev>3cb4eec2-c265-4d4e-aa0f-b3640332308e</rev>
+        <metadataRev>f5722597-7817-4b82-9e1a-3cfff5349106</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="d173ea10-57f1-4a57-a5ed-ed7ad65a2919" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0b657607-3c89-47b4-ab89-57c2df2587b5">Staatliches Gewerbeaufsichtsamt XY</string>
+            </items>
+        </part>
+        <part partUuid="4a4e1826-c877-4ef0-986f-c6899a1111fc" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6b26a483-5fb9-439c-bcc8-524186dcd639">Státní dozorčí úřad nad živnostmi XY</string>
+            </items>
+        </part>
+        <part partUuid="984ddbb3-e5e9-4f93-9006-589ca5285dff" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6857b0ea-4c00-41e6-a49b-9c60daba376d">Živnostenký dohlédací úřad XY</string>
+            </items>
+        </part>
+        <part partUuid="60dc4b05-018e-44ea-bec4-4f83c382df7b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="ff2307e5-c442-4040-a93e-e91bfa4456ec"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60100" type="ZP_PRIL14_SKTEMAT" uuid="e8a27857-9a8a-4223-97f2-afcec196dd01"/>
+                <string type="BRIEF_DESC" uuid="46317655-7ef5-4940-ba2c-5e073858b073">úřad německé okupační správy pro živnostenské záležitosti</string>
+            </items>
+        </part>
+        <part partUuid="73a9780e-e8f0-4397-b793-8aa7b76ceeba" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7d0dbfb7-bd80-4a14-b176-379b30b9786d">
+                    <entityRef entityUuid="3391bee4-b900-41f6-bc41-d08a37a3013e"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5e7d4ef3-5444-4e44-ab5b-2b76ae2a0d67" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3dc615c3-5106-42a4-ac60-00d989f50617">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="47a39e04-bb39-4249-84cf-6f9eca0cad7b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="928cd89c-a43c-46f4-91b3-6be53e8bbbfd">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e4006255-8085-46df-84d7-aa0d75ab1977" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c42b2878-8024-42ef-9e78-8a2d97de184e">
+                    <entityRef entityUuid="a3525d2b-c183-4ebb-ae7e-2ad6c0890c98"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

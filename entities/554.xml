@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="554" entityType="PUBLIC_ADMINISTRATION" entityUuid="02f7b6b2-d38c-47a9-8ee9-538246cbcf50" state="ERS_APPROVED">
+    <revision>
+        <rev>5f7f4d34-8199-4364-ba04-c28a63bd047f</rev>
+        <metadataRev>ad38fcf4-60a3-4e26-8b9a-78d5e5831897</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="07957fbc-c1ae-4367-9c9d-deeb3fb0a8d3" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="03eacf94-2555-48fd-9032-16e80708d29c">Tábor nucené práce XY</string>
+            </items>
+        </part>
+        <part partUuid="f449312f-bad4-4550-b67d-5e54ff0fa16d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ea14955b-315d-4a6a-b0b1-c984d1ba1c39">TNP XY</string>
+            </items>
+        </part>
+        <part partUuid="2a7cd77c-cf80-44ba-90bf-b714e02bbc5b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="e6ab6202-7d53-4d7c-bd8c-15416945165d"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_70850" type="ZP_PRIL14_SKTEMAT" uuid="50d650f1-493c-43cc-8968-99892028a64a"/>
+                <string type="BRIEF_DESC" uuid="8b598823-a7f2-4418-9f84-c585b6a232e8">orgán zajišťující výkon trestu</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="c3e19308-707b-4ce7-a51e-247b7d6dca2f">veřejnoprávní korporace, případně
+samosprávné korporace (veřejnoprávní),</string>
+            </items>
+        </part>
+        <part partUuid="4f3283d0-0e09-41f6-9e2a-5f6764faf993" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c05ffb4b-5d4a-4f38-bbfe-2b105d030337">
+                    <entityRef entityUuid="c33e679b-990d-4b88-8897-8847b599a912"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e02c096f-bf70-4c62-b59b-0c91d026ed6f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="49a8d46b-a7f3-4912-b255-14db3bbefe25">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="451" entityType="GUILD" entityUuid="c158b384-6c4d-421a-af46-2de8d585d672" state="ERS_APPROVED">
+    <revision>
+        <rev>0a87cbd5-5e52-404b-bd39-16ea37399414</rev>
+        <metadataRev>80b22692-b8f0-47f2-a810-1604505de738</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="814ec1bf-b029-4a07-afd2-7dcafd5504b2" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="61cc40cd-bdea-4670-a921-4364112948b3">Kraft durch Freude</string>
+                <string type="NM_MINOR" uuid="949f6ab2-51e0-4c38-9300-9e1b5607d82d">Kreisdienststelle XY</string>
+            </items>
+        </part>
+        <part partUuid="9ae95253-84c6-4005-8aac-9270fe7a079e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8bae0f85-251b-4f1e-af5b-60fafc106a88">KdF; NS-Gemeinschaft; NSG; Radostí k síle</string>
+                <string type="NM_MINOR" uuid="86b960f7-67c3-4f7a-8f64-6da43c4268e3">Kreisdienststelle XY; Okresní služebna XY</string>
+            </items>
+        </part>
+        <part partUuid="56c69e43-3890-4fb1-b41b-d6ece11d265f" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="3f703401-7122-4865-968a-7bca4c052c60"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60620" type="ZP_PRIL14_SKTEMAT" uuid="74558f82-eb2b-4def-bdb5-ff75569a196d"/>
+                <string type="BRIEF_DESC" uuid="f403febb-0cce-4128-a441-2492668e76b0">organizace zajištující cestování a kulturní vyžití německého obyvatelstva</string>
+            </items>
+        </part>
+        <part partUuid="7f12e6f0-90e0-4819-8d40-72a48b117314" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="930ff147-131c-46ad-abca-542e24ac7296">
+                    <entityRef entityUuid="151403ef-d585-4c52-a95d-dc63dfe2ea4f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1fe1b8e7-fca7-4883-b9b6-af24fca26ac8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f91d5010-3ce1-42df-b17f-ef5f10ee967d">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="598658e8-cd6f-4a73-ae81-10c2b94ac07c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c1cc7d9d-58f2-4156-b3e8-c6ababcbf38f">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="32ed54fb-6ef5-4805-a220-b68a388e1e9e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="03c420ac-d3c7-4b19-bc6d-0285b901c48a">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="be083436-8d46-4511-9971-8ba6a53fd195" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b35abae6-51dd-4919-beb7-4c3b89f8f129">
+                    <entityRef entityUuid="3a4704da-6a52-4bb1-a93a-3ebcd5e025d8"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

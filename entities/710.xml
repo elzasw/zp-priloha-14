@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="710" entityType="HEALTH_AND_EDU" entityUuid="9121b7c9-c0f0-4f5a-b11a-70a943c3530d" state="ERS_APPROVED">
+    <revision>
+        <rev>486a5adb-d4e8-4065-9fa1-83c1eedc09b0</rev>
+        <metadataRev>c6e1a650-d121-44ec-bc2e-58eefefa4077</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="669b35bc-7172-47ff-b556-8b3ca8bd97c9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3917aa42-5ba2-4ce1-9127-62fc05e97b48">Krajská pedagogicko-psychologická poradna XY</string>
+            </items>
+        </part>
+        <part partUuid="a454964a-9788-4ce1-bb08-a3d09ee17130" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="f9817b70-6d30-4661-a75f-6e9b38764db5"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_91400" type="ZP_PRIL14_SKTEMAT" uuid="82096b3a-3c83-406b-9ced-0860c4053c00"/>
+                <string type="BRIEF_DESC" uuid="d0886e77-74a2-4e32-9814-95cf6afc27b7">specializované poradenské zařízení pro školy</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="2d356f23-9e82-479d-9d12-f34caef9fba5">veřejnoprávní korporace (případně jejich druh)
+příspěvkové organizace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="73b33873-63b7-476e-b241-2102afbcfc1f">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="633eeedc-3303-4f49-aa88-970c377ef035" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="67cac3cb-6abd-4ee8-ae88-ebe0abf94065">
+                    <entityRef entityUuid="0a657e2f-3208-4707-a818-a7f4892bcd7d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="781d6cc9-28b0-49f6-bd8e-f14dfdda77e4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="105bc7d0-a5d3-4bd4-97d7-677ad792f7bc">
+                    <entityRef entityUuid="cdcf07e8-97fd-4840-9e05-9f80962823e3"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

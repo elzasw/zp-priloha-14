@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="8" entityType="PUBLIC_ADMINISTRATION" entityUuid="cfd8e595-ddaf-4f16-9b58-4f56be413aa7" state="ERS_APPROVED">
+    <revision>
+        <rev>c0d6f98c-713d-41d7-a366-dfddc4cce400</rev>
+        <metadataRev>9701f4d2-bb77-47cc-9910-fe3ae25c55c2</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="9a221e4c-5073-4f0f-9e41-f454b10ccf68" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a67b1bcd-6725-44dc-a0e0-5634b95a5961">Rakousko-Uhersko</string>
+                <string type="NM_MINOR" uuid="5dfb266e-4283-445b-9d86-0aefd498794f">K. u. k. Reichskriegsministerium</string>
+            </items>
+        </part>
+        <part partUuid="a4fd7d98-bef2-4b5f-92b0-d56725299c5f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e1b4de7e-a44c-49c4-ac95-da6ce10f21c9">C. a k. říšské ministerstvo války</string>
+            </items>
+        </part>
+        <part partUuid="8e4ed0bf-6a7e-4f61-b7d5-1406ebc78bfe" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="e0c46ba6-a716-4376-ad15-e2e7da804a82"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10100" type="ZP_PRIL14_SKTEMAT" uuid="1f614d15-63cf-4654-83be-a39de61f9a72"/>
+                <string type="BRIEF_DESC" uuid="d823945d-00bf-4717-8f7a-1c28815ec7de">ústřední úřad pro vojenské záležitosti</string>
+            </items>
+        </part>
+        <part partUuid="d6f2692a-ff3d-4095-af07-b581bd51a384" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6d29946d-6604-4c28-902e-01894ce11a17">
+                    <entityRef entityUuid="38e34661-cb5b-4019-8522-4dc8f88084eb"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="76f4d5c9-e867-4e0e-a943-1f132610fe60" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="47166d55-415a-42f4-98e3-f21bd1cf5060">
+                    <entityRef entityUuid="d69c7d67-636d-4ee8-8998-3ad91050aa2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ece3094d-66a9-4726-b2dc-52a712aba1b6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b06015bc-4f2b-461d-a364-3d77114007e7">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d763e752-78c0-4cb8-ba76-962e2e9ca663" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8780933c-8d66-4274-ae83-a8d9ee09bf22">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="89e33658-7a9f-4d52-9d88-f98b06aeb166" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9001220f-7a4d-4b79-b81a-eccde7b272f8">
+                    <entityRef entityUuid="f29a3154-5eea-4c19-a632-95f092b9d2a5"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

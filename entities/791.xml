@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="791" entityType="COMPANY" entityUuid="c8232700-2100-4c28-89c2-1305fed1543f" state="ERS_APPROVED">
+    <revision>
+        <rev>f490ffd9-1768-4a15-ac2b-a3cc00846cd1</rev>
+        <metadataRev>47664d4a-3da3-4dac-8024-d844849eb5af</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="b9743203-2227-442e-a0a3-00c2d1bb7273" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="81b242d5-eb0f-41d7-b322-1ddcb11f8a5a">Projektový a inženýrský podnik XY</string>
+            </items>
+        </part>
+        <part partUuid="7c7b42fa-6d1b-4d97-bece-92bde994283b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="882a0b52-b9b9-4ff8-bc4b-556475d2b9bc"/>
+                <string type="BRIEF_DESC" uuid="58e3d337-3d7f-4ccf-b44f-b1a385e4a4db">nevýrobní podnik v oblasti projekce a inženýrství</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="a8724762-3a75-42c4-9868-bedb80deee6b">případně podle zaměření: např. zemědělské projektové podniky (korporace)
+soukromé podniky, případně další druhy podniků (státní ad.)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="c09cc392-0609-4e98-a8c6-bd3c0aeeac22">inženýři
+inženýři architekti</string>
+            </items>
+        </part>
+        <part partUuid="44fe7e2c-9f04-426f-afdd-023f9014e230" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="00bba912-ac4d-4150-b16b-95325d2bda8c">
+                    <entityRef entityUuid="4999fe05-cf36-442e-9ecb-b850094de7db"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

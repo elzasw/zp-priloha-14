@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="407" entityType="POLITICAL_PARTY" entityUuid="d22b77e2-16a6-4858-9bfb-7580da155a44" state="ERS_APPROVED">
+    <revision>
+        <rev>f14edf31-fc61-497e-a1d4-0c971020189c</rev>
+        <metadataRev>bbb31a7a-face-4fe8-997c-e5ff37df7cc8</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="f4b00392-a4b7-428b-b58d-7c9fbca07a27" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c33fc5d8-55e4-48d8-868b-2ec106cee011">Volksdeutsches Lager der NSDAP XY</string>
+            </items>
+        </part>
+        <part partUuid="afa5adfd-9c3e-41e3-adec-b4d85a322373" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="b1f26d6f-a683-4a10-8731-b4905cb01467"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60610" type="ZP_PRIL14_SKTEMAT" uuid="aef035ed-0c8d-4de4-bb2a-793050299b67"/>
+                <string type="BRIEF_DESC" uuid="90636aa1-a563-45f6-a305-5c48c935fef1">zařízení sloužíci k ubytování německých přesídlenců</string>
+            </items>
+        </part>
+        <part partUuid="7fbde1e6-b9cc-472f-89b4-b8c89c9bc4f4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a72672db-ed5d-4727-a5b6-633e851dc26e">
+                    <entityRef entityUuid="b8d2966c-df01-410f-9337-c67ba51e14b3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ed386ae8-7c31-4f18-9053-c52968f5b7b1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d1f09f80-f1a0-4ee7-bffe-25dd57a06a36">
+                    <entityRef entityUuid="0b79e04c-72f9-4f56-9741-abacda87cce7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3a4f2b09-6915-44fc-be32-7e76eb76d7ae" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="eaec1fc5-cdbc-4ac2-99a4-03fe83bb0427">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a9d3dba4-0949-4c52-acc7-b76e7bbc55e8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="05999563-e3f3-4049-97a5-e41e3acf78fc">
+                    <entityRef entityUuid="5dbcab1b-086e-419f-849c-0435662f7812"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="02cb3f5e-8395-498f-8888-f9ccda2945cc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e60b6313-2928-4ee1-a0cf-84139a3c1339">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

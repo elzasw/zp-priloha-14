@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="236" entityType="ARMY" entityUuid="9e4f75a7-23b7-4cf7-8039-f1a51c46fb93" state="ERS_APPROVED">
+    <revision>
+        <rev>943049b7-b438-4737-bcfe-c13d71308191</rev>
+        <metadataRev>b9c35509-2c36-4a9e-bbbe-d30a160f9eec</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="ee130cd2-143c-4757-8777-979fcb6e9172" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ba55310d-f3e2-4d69-b8c0-65e8610d2c14">Městská policie XY</string>
+            </items>
+        </part>
+        <part partUuid="389fe9ca-f482-473c-9827-eb1ee0d789cd" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3cce76d4-866a-45e3-8ae3-878fe475a1ef">MP XY</string>
+            </items>
+        </part>
+        <part partUuid="ef91418e-f951-433e-a094-f18fdbe45f23" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="7a560ba1-d83b-444a-9508-eb3d5a9e1ba2"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_40430" type="ZP_PRIL14_SKTEMAT" uuid="1fb3f369-ac55-465d-bb13-3ea3ddf2106c"/>
+                <string type="BRIEF_DESC" uuid="534f375e-4e73-484b-9bf3-255e573854b5">orgán městské správy pro zajištění veřejné bezpečnosti</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="7dc29f23-1740-4f69-b5e4-411cac967cac">obecní korporace</string>
+            </items>
+        </part>
+        <part partUuid="05e94b44-d9a5-40ba-a3e0-7f730141e1eb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0543db89-9897-4cff-9007-0adabd796109">
+                    <entityRef entityUuid="167acb4a-fcdc-4c90-836c-a1d13245cec8"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4e6f13f2-a496-4592-9238-b50a5e1b0bfa" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="67500f48-f47c-45e8-be7d-edd36d0fb138">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

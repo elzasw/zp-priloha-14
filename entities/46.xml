@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="46" entityType="PUBLIC_ADMINISTRATION" entityUuid="eac01418-06bc-4361-a5a9-6e1617f9a5e0" state="ERS_APPROVED">
+    <revision>
+        <rev>8c484cfa-bb12-489c-8095-172cad02e2e4</rev>
+        <metadataRev>ab9247a5-d710-4848-b252-c7168f097f52</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="0038f9de-effc-4952-a2d5-327c0fb10f00" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c5c22c08-0f40-45ff-b59a-5d959d40aad8">Československo</string>
+                <string type="NM_MINOR" uuid="7ea7c02e-ad34-4fd9-af07-17715f26b239">Osidlovací úřad a Fond národní obnovy. Oblastní úřadovna XY</string>
+            </items>
+        </part>
+        <part partUuid="6fb00819-6c66-4fd1-9ef4-ff473c4ecf99" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="147528a8-35ee-4f70-86b5-9ba4dfabf22a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10300" type="ZP_PRIL14_SKTEMAT" uuid="977ef6b4-d0f7-48bb-9829-c52c96782652"/>
+                <string type="BRIEF_DESC" uuid="74112993-e002-4e1a-8ff6-620e487fd8e7">regionální orgán pro řízení vnitřního osídlení a správu konfiskovaného majetku a jeho přidělování</string>
+                <string type="ZP_PRIL14_CHRO" uuid="0f60ab07-2ef7-4025-82ec-562cd7d0c3db">1946-1950</string>
+            </items>
+        </part>
+        <part partUuid="9b733c59-f3be-400d-a87c-0a9fb08d18a3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bc4e8156-ea50-4019-91df-2cd116aadf32">
+                    <entityRef entityUuid="2a9dcda5-2866-4054-8d75-114401df36fc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="123b98de-ce8f-4157-916a-dbff89058951" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0a773527-92cf-4515-820c-f4a361cff582">
+                    <entityRef entityUuid="f0d5d3b5-396a-4820-b3f5-04b735282e8d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="94c0a580-f24d-44fa-b18a-d3bffe10e763" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="82d4f18c-ba60-4f97-bbe9-8060763863d6">
+                    <entityRef entityUuid="d69c7d67-636d-4ee8-8998-3ad91050aa2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="70535dae-e366-410d-a3cf-7b0f900a7dda" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a8949f66-ac9e-4539-8af4-f582e99554de">
+                    <entityRef entityUuid="748ef1f3-01fa-4e49-b4e8-b6a58f979aac"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5b236278-f3cf-4766-8174-e95e6c278b87" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3f149de8-459a-4776-8915-d9cffb1bb5f4">
+                    <entityRef entityUuid="b97b7925-0b78-4c21-a467-ecc05a62f319"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="def1d1e6-5a62-48e8-b7f3-b9949fc73e09" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="545c925d-925f-440b-93ab-b4902d6af3ad">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1c8272ce-4163-463c-ad9c-328a43a00cee" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="22ae8e41-f976-411d-a095-bd315b33e288">
+                    <entityRef entityUuid="9efa1281-3ef7-4d34-b7dd-bd8ab312f52b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1120095c-616d-4026-be7f-7bf1e367f9a2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d27fd5ca-4d78-47f1-b5e0-4ae1eb8a3dea">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

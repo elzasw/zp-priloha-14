@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="781" entityType="COMPANY" entityUuid="3f7b5556-76dc-4f22-882a-ea94b6fe2c4e" state="ERS_APPROVED">
+    <revision>
+        <rev>903f160c-6799-432f-bf54-c95b169bc99d</rev>
+        <metadataRev>e0832dcb-9054-48cc-87dc-5b2420ffae06</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="6a2c5459-8318-4b4c-9c58-29a0d2616ca4" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="094427b1-e2f8-481e-b346-465f7dc10f93">POLDI OCEL, s.r.o.</string>
+            </items>
+        </part>
+        <part partUuid="fe33a9b1-8ec5-4cbb-89e7-67eefb2ab047" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="c1d1c3a8-43d8-4470-8323-882bb69d1762"/>
+                <string type="BRIEF_DESC" uuid="8ffbc83b-3af3-46e6-910c-b3ae97071d21">výrobní podnik ‹dopsat zaměření›</string>
+            </items>
+        </part>
+        <part partUuid="4d2ff056-8f52-4d2c-aaf3-25765524d121" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ccf4ccf7-aa67-4ade-9bbe-dd39a30716fb">
+                    <entityRef entityUuid="3e9c0cbf-d711-42da-96f8-e051da8a7e5e"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="75aa01e4-6fb8-475b-92e0-4d3db430d5f1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e984a273-fdff-4450-8101-84aed92fcd45">
+                    <entityRef entityUuid="dd986be1-bac0-47c2-937e-d54ed4d2c8cc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7c1a60dd-c125-4a00-a8cd-1e82ca9dcbc5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fcbfeebd-873f-42ab-88df-ada7b6b1dd3d">
+                    <entityRef entityUuid="f67740bf-8a8e-41c0-9dd5-5467f809f845"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

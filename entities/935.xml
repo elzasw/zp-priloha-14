@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="935" entityType="CLUB" entityUuid="8a9453b7-03b0-4b41-8c5b-94528c8abdbc" state="ERS_APPROVED">
+    <revision>
+        <rev>4e6e1e48-e893-4567-b22e-f87e76212f7e</rev>
+        <metadataRev>30b8aa02-0438-4b20-bd05-2d3c82905063</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="c228edc8-f78c-4722-ad2f-1fde452e64c9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="89eb3027-e0a0-461e-b6e2-1ce95e11bd58">Místní nemocenská pokladna XY</string>
+            </items>
+        </part>
+        <part partUuid="4363b227-c848-415a-9c39-18d9374d99da" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="265134d4-3ef9-494b-8523-8ee9d545bbe6"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_170200" type="ZP_PRIL14_SKTEMAT" uuid="260de146-2561-4d7d-95ad-442ea7ea1ed3"/>
+                <string type="BRIEF_DESC" uuid="830c0ae9-0893-4328-968d-757f55e3ab50">regionální orgán poskytující nemocenské a zdravotní pojištění</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="bbebb93c-aa1f-43eb-a607-e98f99b32ebf">veřejnoprávní korporace (případně jejich druhy)</string>
+            </items>
+        </part>
+        <part partUuid="17ec01d6-8979-43dc-8d2d-6bee56043f90" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="62d9d67c-20ed-4cef-be36-2b7ddec83193">
+                    <entityRef entityUuid="c8e6d0f4-89bb-44f9-891e-dc2c7b1abb90"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="95e54326-5cd2-4977-a013-783079969b39" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="73684093-b38c-4ea1-8972-ec95b9ff809a">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="187ce7a3-34f4-42eb-8af5-64601d848b5b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="675e4a24-3ed5-46a2-847f-17666194142b">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

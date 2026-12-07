@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="258" entityType="GUILD" entityUuid="07397911-ac26-41cc-81e8-c078b1f19f7d" state="ERS_APPROVED">
+    <revision>
+        <rev>c41540ad-288a-4e2d-8651-d5719bb4fcbd</rev>
+        <metadataRev>78315302-8e9e-4912-94ad-08a5e26d6506</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="b85c622f-3a5e-42b3-bbf1-3b12f006ad98" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6c283397-8b8f-47ff-b896-a0bac5e42c2e">Handels- und Gewerbekammer</string>
+            </items>
+        </part>
+        <part partUuid="8fcd94d6-5bfc-486e-a764-ba5ed57c7db6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8208818b-e242-4bd1-81b7-379bf9d0253c">OŽK XY</string>
+            </items>
+        </part>
+        <part partUuid="04cfd519-bf6f-44f6-88dd-3f5411cd90cf" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="81e49037-50ef-4007-8753-04a5b7456bf7">Obchodní a živnostenská komora XY</string>
+            </items>
+        </part>
+        <part partUuid="aaf2be40-ed92-4fc2-97b0-ab4dd6907308" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="527f896d-48e7-4346-95d3-92c3c2338a43"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_40620" type="ZP_PRIL14_SKTEMAT" uuid="172c2807-ee69-4295-a785-ffb6a2ef2c6e"/>
+                <string type="BRIEF_DESC" uuid="35d3e225-f9a4-4147-a087-978d7225454c">profesní sdružení hájící zájmy obchodu, průmyslu a živností, poradní orgán ministerstva</string>
+                <string type="ZP_PRIL14_CHRO" uuid="5e480114-7d23-44ed-9223-13e91dd24983">1850-1938</string>
+                <string type="ZP_PRIL14_NOTE" uuid="d20dfc6e-c24c-4b32-9bee-c2cb56fbeb2a">pro komoru, jejíž činnost byla v roce 1938 přerušena německým záborem</string>
+            </items>
+        </part>
+        <part partUuid="74158714-3888-4b0c-8bea-f39882b2b5ed" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1bd2fff4-8c09-46e2-89e6-8da603c539a9">
+                    <entityRef entityUuid="a41a40a6-3b33-4cc3-be92-4db9337fdf41"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1ed800f6-d2ef-493c-bb8c-dabf09c40bb3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2bd0f423-a8b4-4275-9172-5fe98bf99b5e">
+                    <entityRef entityUuid="ce1a6480-2d76-4b67-b011-11588ccd9ba0"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="258d2f13-d602-4d9e-b0b2-b725d0cc5f1b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ade66d8b-b706-401d-bb7f-20727ec41952">
+                    <entityRef entityUuid="748ef1f3-01fa-4e49-b4e8-b6a58f979aac"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6dd4d1e6-c1d3-418c-8b09-896071c191f3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="92749cf5-cdee-41da-abf0-694cc0a7b170">
+                    <entityRef entityUuid="4e7cdef2-757c-4248-8752-c0623f79f728"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ec5307ff-9c00-4b1f-82aa-4f120f419503" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4a751df8-3cfc-4704-8140-1fd82befff5e">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

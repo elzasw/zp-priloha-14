@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1501" entityType="CHURCH" entityUuid="2889df1c-8cff-48b4-8863-12edeb9fda19" state="ERS_APPROVED">
+    <revision>
+        <rev>73e08395-63f9-4f18-a8fc-77b4b3f4d9ac</rev>
+        <metadataRev>3bdeb43d-52cf-4429-8e7a-4868da492b42</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="0c412ba4-bed0-40d3-b270-c5110a3722ee" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="03641b1b-6823-4323-8598-8d9e4eca153b">Katedrální kapitula XY</string>
+            </items>
+        </part>
+        <part partUuid="b0fca8fb-2638-4c88-a88c-25b9c8100c27" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="5ee6f6b7-532f-4ae6-a533-df2f4e85fe5a">Capitulum Cathedralis</string>
+            </items>
+        </part>
+        <part partUuid="bb9f6cdb-b304-43ab-b52b-897c1c5c0b4d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="96b4b32a-3993-4181-a05c-40c2c7cf7166"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250120" type="ZP_PRIL14_SKTEMAT" uuid="308fcf5f-2e7c-4ecf-988f-8854903e0ac6"/>
+                <string type="BRIEF_DESC" uuid="826156d3-3c41-48d1-bce4-a7af1c9b5c0e">sbor kněží pečující o katedrálu</string>
+            </items>
+        </part>
+        <part partUuid="c6b65c7b-3fa0-4bff-ac55-562a26994b52" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a45fb747-fcf6-465f-b0b8-caf5fe54eddc">
+                    <entityRef entityUuid="816e504b-60a6-4c71-9e6c-d449ed886739"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="db0151df-9c11-4001-b487-76f48dd7eab9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="34b83747-f38c-4775-adca-a147067dd48f">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3f7d71de-01da-45d5-beb4-0a53b6285117" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="36af1152-e3a9-49be-8120-629d90d3c05b">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0f866cb3-46c8-4053-8bd3-06cbcf318498" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b87d630c-7235-413b-807c-d7d7714ed49d">
+                    <entityRef entityUuid="724ca7c4-e049-43bd-97ce-49ed422b5370"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

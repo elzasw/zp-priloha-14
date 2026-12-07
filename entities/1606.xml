@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1606" entityType="HEALTH_AND_EDU" entityUuid="7eb99d86-5f06-44ef-8e03-c307dc3f008a" state="ERS_APPROVED">
+    <revision>
+        <rev>6b6b72e9-38cd-41f8-b9aa-17655e986fb7</rev>
+        <metadataRev>aaf5a6cd-b70b-41a4-a838-8a8bafeb63be</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="b8fd0010-7e3f-437b-ab2b-f4c6a5f9e5e1" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="82986259-f811-4efa-963d-d2dfcf083558">soukromý archiv AB XY</string>
+            </items>
+        </part>
+        <part partUuid="d00ea6a9-1e2a-4149-bdb9-fe957a6d8de4" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="30862431-d760-4717-94fb-01b70c50eccd"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_280900" type="ZP_PRIL14_SKTEMAT" uuid="ef012267-a8c6-45c3-a34b-367f622e62aa"/>
+                <string type="BRIEF_DESC" uuid="5e087de6-4d4e-4af2-bdca-994cbd109c76">soukromý archiv</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="20739854-1189-4b37-b2f9-1efd8e665b91">soukromé archivy (korporace), případně jejich druhy
+akreditované archivy</string>
+            </items>
+        </part>
+        <part partUuid="39653a7c-749b-4863-a6c0-06f1870546ee" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f6d9f93b-9013-47a9-90b1-d7fc66aea2df">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

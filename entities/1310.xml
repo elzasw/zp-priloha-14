@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1310" entityType="CLUB" entityUuid="21c1ac5f-42d0-4625-a0c2-3e07d6cd36c1" state="ERS_APPROVED">
+    <revision>
+        <rev>58d36ee3-3e6a-497b-8815-13f1d8abde25</rev>
+        <metadataRev>3c626f88-c14c-425a-9922-d7b7daaf8748</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="ba18ded7-659a-4858-b87a-7a46085e5c51" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="438c5446-8259-4b61-a3d9-a381e8480870">Verein für Geschichte der Deutschen in Böhmen XY</string>
+            </items>
+        </part>
+        <part partUuid="567d7c11-e486-425d-bf1b-fa8449ebb297" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="073c0950-c679-4dca-8a52-c2d04e5a13f1">Spolek pro dějiny Němců v Čechách XY</string>
+            </items>
+        </part>
+        <part partUuid="6b9b991f-6c1f-401d-95a9-ba38c58bfd1d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="cc24781a-8734-4f1d-b652-3ca283ada68a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_201600" type="ZP_PRIL14_SKTEMAT" uuid="c764a693-50e1-437b-be1b-ba0162897793"/>
+                <string type="BRIEF_DESC" uuid="904c8a06-5d77-422e-84eb-486fd30d8443">odborné sdružení</string>
+            </items>
+        </part>
+        <part partUuid="19c8977c-7a12-450d-a661-2f8419f44652" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="28d69601-0970-4dd4-a1ba-0728a78c41d5">
+                    <entityRef entityUuid="fa2c745d-91b3-4323-b59a-5fa39d1ba5b2"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="45b332c4-f958-462a-8dd2-582b1b6e6d58" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d42e11ce-1941-4cf8-a4ff-88df2ad2db53">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="fe8fed41-a6fa-4b25-b4b5-961eb0ed11cc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="39a17437-2272-4c8b-9639-234827877237">
+                    <entityRef entityUuid="1afab6b6-9414-4288-b81e-6680760d1346"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e7174e3f-f7bf-4786-a66b-14ab93307bac" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bc443c3e-c712-44ad-bc0b-b9e45166a9ab">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="166" entityType="PUBLIC_ADMINISTRATION" entityUuid="705aa945-77bd-4a23-ae20-f9994966022c" state="ERS_APPROVED">
+    <revision>
+        <rev>3919144d-360a-4e48-b4dd-f01cc13edfe1</rev>
+        <metadataRev>331f62be-26c4-4aad-ae9b-8c6b2de9984b</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="0d12b7d8-4a4f-4723-a37f-8ba7dffaacd5" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="720d63b1-68b4-4134-bbff-00b89f8c8235">Povodí ‹řeky› XY, s. p.</string>
+            </items>
+        </part>
+        <part partUuid="5e0dda3b-f453-4d51-994b-921f19db4de9" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="802cb6af-6fa6-420f-9e01-a68970596709"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_20500" type="ZP_PRIL14_SKTEMAT" uuid="9b0a8a71-3f5e-4d58-b06b-ebe831cb0928"/>
+                <string type="BRIEF_DESC" uuid="8beafcd4-db57-428b-8931-8c07dff920e5">podnik pro správu a údržbu vodních toků v povodí</string>
+            </items>
+        </part>
+        <part partUuid="bd91af9b-948d-45f2-a9b1-6721fcc1c485" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="21533415-6bed-4ebe-99ca-0b91999cffeb">
+                    <entityRef entityUuid="9f0ffc7d-1c0c-43b9-b059-f19136a07fd2"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e7ed6141-22f2-42bb-9fa8-807c423a1f94" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="027764ef-072a-49b7-92c7-50eaf0274bad">
+                    <entityRef entityUuid="00587091-b4ba-4de0-99a0-f27130ab9545"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

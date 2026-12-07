@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="485" entityType="CLUB" entityUuid="abec7ec7-de0e-4173-b870-1ef091c5fe65" state="ERS_APPROVED">
+    <revision>
+        <rev>3835853e-ed75-4b18-8c22-a90949287f47</rev>
+        <metadataRev>9df91e9d-487e-4d08-990b-e41309372c4e</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="047362b6-93cb-4a9a-b09e-c038a952ffca" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a6eb6e52-ad42-4b57-9ede-0450b473e862">Nationalsozialistische Turngemeinde XY</string>
+            </items>
+        </part>
+        <part partUuid="c0b55dfe-698f-41c3-87e2-9d5db3fce7dd" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e6be9a67-9c03-4758-aac1-8b9c9f882472">NSTG XY</string>
+            </items>
+        </part>
+        <part partUuid="99f3fd7a-ff4c-4824-9c6a-bb6cf17dfdd5" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="183e0ffc-e329-49bf-b542-916e0836aa94">NS-Turngemeinde XY</string>
+            </items>
+        </part>
+        <part partUuid="5c1f4a93-2a95-4365-9817-1311e59612ec" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ffd890f4-9aa4-4c5b-af31-c61fa42190ab">Nacionálně socialistická tělovýchovná obec XY</string>
+            </items>
+        </part>
+        <part partUuid="2705001b-1b96-431f-908d-caf44a3b40ad" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8582c7d7-e851-4759-a418-b4648cfd680f">Národně socialistická tělovýchovná obec XY</string>
+            </items>
+        </part>
+        <part partUuid="a0d832da-97b7-40cc-937c-cfc895ec6965" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="931db7b1-bf9d-4136-b9ee-530d045de9dc"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60800" type="ZP_PRIL14_SKTEMAT" uuid="918eb024-9452-4c6b-acb7-3dd46eecd8da"/>
+                <string type="BRIEF_DESC" uuid="5dbfd6d2-be27-4d0b-9889-517c658bbe8c">německá tělovýchovná organizace</string>
+                <string type="ZP_PRIL14_NOTE" uuid="e7523dfd-1b2c-4032-84b0-3e2b3d11fd6e">jako předchůdce je možno uvádět Deutscher Turnverein XY</string>
+            </items>
+        </part>
+        <part partUuid="3048d09e-87ce-41fb-8652-d1abbf440098" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fb011893-aeac-4641-a544-b12c265ab6da">
+                    <entityRef entityUuid="d175d16e-4030-4e1f-acb7-b58976f4c4d8"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0ebb9d6d-9eee-4f34-ac04-a9bd4c3b676e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8a535716-0956-4372-8567-d219d4150a46">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="508fbabb-cdc4-4e6a-878e-9c085491a8d3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="31545d72-225d-4d31-8217-1d181a6fb9af">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

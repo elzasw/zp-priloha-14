@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="642" entityType="HEALTH_AND_EDU" entityUuid="f0f4a137-ccf9-4171-96fd-26ef002817f1" state="ERS_APPROVED">
+    <revision>
+        <rev>6915769e-d76c-4ebc-90b6-d59e480c916e</rev>
+        <metadataRev>46230138-264f-4eed-aabc-d0323f78341d</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="9395d303-e02f-4eb8-b0ba-512f38a32e6b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8f77d9fb-3926-41d5-9f6a-49e9606108f5">Obchodní akademie XY</string>
+            </items>
+        </part>
+        <part partUuid="8354ed9e-a191-4549-abdd-7d2bd8a8d88d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ec2ce4f7-e797-4cc3-8ffc-d97b0d85baad">Handelsakademie XY</string>
+            </items>
+        </part>
+        <part partUuid="ba67cb6d-1bc6-44e6-8c5c-c845da6d1e99" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="f3b237e4-35db-463c-b3f2-86e57dae1d24"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90840" type="ZP_PRIL14_SKTEMAT" uuid="dd2583f2-6bff-4767-8c91-f308a95e7088"/>
+                <string type="BRIEF_DESC" uuid="8ebac053-fc2f-463c-b92d-cd3157951b54">škola středního vzdělávání</string>
+                <string type="ZP_PRIL14_CHRO" uuid="73e68cf6-1cd7-48b6-be7f-0cec5bd4bc09">-1949</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="ab485e22-3a92-402c-a475-4bb0156dae16">Hospodářská škola XY</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="555dda67-359e-476f-88ab-f0ff5046841d">veřejnoprávní školy (případně jejich druh), soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="e6fcb74b-2457-40ee-b147-4505cbdee0b4">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="fbd66e03-b9d6-4801-bf08-796bbfad3ba8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="df823ab3-0953-4721-8db7-d3258f9353e7">
+                    <entityRef entityUuid="dd1d3934-9c00-472f-95e2-8fc582826f77"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0441348e-155f-4dad-aa52-6c6dc69648ff" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="aa1acf95-95ef-4e99-b76d-0822dac663eb">
+                    <entityRef entityUuid="5718b11b-b625-43fb-8a26-3ac3f5bb2fea"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="abbad828-7a9d-4f1b-b554-71a3a1d1ed72" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3f8a3f1a-f944-45e9-b8e6-8346cf5476a2">
+                    <entityRef entityUuid="ef417038-8a5a-4216-b4d2-4bb8de0bef82"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

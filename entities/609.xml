@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="609" entityType="HEALTH_AND_EDU" entityUuid="65328d8d-e35d-40e0-88a2-be0357a24508" state="ERS_APPROVED">
+    <revision>
+        <rev>b715b4d8-4318-42bd-90c0-4bdd244ac29d</rev>
+        <metadataRev>0665adf8-f497-43f2-803b-8773e2cdcedc</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="23a20838-5905-415e-b5c7-eb080cf4b4fe" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="06a36e8e-fdd7-45d6-90af-9e9ce4d2c98b">Real-Gymnasium XY</string>
+            </items>
+        </part>
+        <part partUuid="dac3705e-0aaf-4745-936e-23aee9a3c054" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b6d5b18d-149b-4e00-95e0-a4f939965d36">Reálné gymnázium XY</string>
+            </items>
+        </part>
+        <part partUuid="a91d09e8-0c0f-4d28-8ffa-b25c9d9c1109" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="afed067b-eb17-4045-85a4-b5e490758d22"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90700" type="ZP_PRIL14_SKTEMAT" uuid="8a25c162-c1fb-42c5-a327-4ecc478c7d1f"/>
+                <string type="BRIEF_DESC" uuid="84e648ad-3898-4216-a7e8-5cd8fd3a7ef4">škola středního vzdělávání</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="a3992874-273a-4155-b303-2389d8a4c466">reálná gymnázia (korporace), případně druhy reálných gymnázií
+veřejnoprávní školy (případně jejich druh), soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="69263015-f075-465b-9015-6cdcb9e15c40">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+    </parts>
+</entity>

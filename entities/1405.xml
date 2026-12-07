@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1405" entityType="GUILD" entityUuid="e0c87732-0bd0-4356-a1e7-d6528962c144" state="ERS_APPROVED">
+    <revision>
+        <rev>c9a950d9-e8ce-49e1-b229-a0f97dac4cef</rev>
+        <metadataRev>4884b5ae-75c0-4d1e-b726-712a483788fe</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="4e4659fd-9d0a-486c-894c-4790608d8e65" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f0e905ef-d0ad-48b0-8c9a-7b95c12b5c86">Český myslivecký svaz</string>
+                <string type="NM_MINOR" uuid="62edd833-907c-4dec-ad87-d0ae78fb2666">Městský výbor XY</string>
+            </items>
+        </part>
+        <part partUuid="f7b2d6bc-0e3f-45ed-b71c-92fe32a06b6d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="473d973e-c651-4d46-892b-b124756d5fe5">MěV ČMS XY</string>
+            </items>
+        </part>
+        <part partUuid="057fe9ae-ce02-413b-ae83-66e258dd93aa" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="938fb860-e1af-439c-a886-2617810e45ff"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_211100" type="ZP_PRIL14_SKTEMAT" uuid="7ef75fb7-4c6f-4a70-976f-e0a583b68147"/>
+                <string type="BRIEF_DESC" uuid="d8283771-e7b1-4d4c-9d7e-950f597fe281">regionální řídící orgán mysliveckého svazu</string>
+                <string type="ZP_PRIL14_CHRO" uuid="80f321dc-4fd0-4aa4-8e21-c2755cece6ca">1969-1992</string>
+            </items>
+        </part>
+        <part partUuid="92f8b85e-3ae8-4b03-afcf-48e62fb42c5c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="aeaf80fb-3790-491e-8389-c7b61d2d5afe">
+                    <entityRef entityUuid="e31d683f-1e9e-4b5a-8019-183e63905d6a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0cf2f078-0950-4e8d-8364-09749a024a53" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fd9a480a-4f8f-4434-8186-31b8605f11e7">
+                    <entityRef entityUuid="0edd2e57-0139-4042-aed3-357b86b3f4d7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6365a133-f2b5-476f-b9db-ce5619f5db60" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0ac69a97-f6fd-416c-8c92-edfbdd277343">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="350ee9d6-cdb2-4854-a2d5-5bd70ad0d2fb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4f8606a6-5812-43ae-bd7b-2e6a72cb16fa">
+                    <entityRef entityUuid="9af485f0-2f05-4ed2-91e9-32247d702af7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1c58c068-3d7b-4dfa-badc-0cd29f791ca7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d6825182-bd4e-4cea-a91b-7357977bbba7">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="da07fe24-994c-4ac4-9747-c006cf5e8d99" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="72fd014f-cf0c-4d9e-b7e9-8a130150874a">
+                    <entityRef entityUuid="23e17da8-4f62-4074-a2b3-91839f286287"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

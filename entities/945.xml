@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="945" entityType="CLUB" entityUuid="80416774-9684-4810-961c-982a6c95d250" state="ERS_APPROVED">
+    <revision>
+        <rev>b1fd3e50-9865-4edb-8544-2e0dea3d4e68</rev>
+        <metadataRev>b71ebe41-5408-45f4-b954-e3f024f9cd13</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="59775d7f-ea0c-435b-b396-4d537ac6cef4" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="61988376-6172-4b8e-a86d-099321925fd3">Penzijní ústav firmy XY</string>
+            </items>
+        </part>
+        <part partUuid="f24ed797-ad10-46aa-b670-0285fc30ad36" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="95d4b194-ef04-4093-8867-b326784e6f4c"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_170300" type="ZP_PRIL14_SKTEMAT" uuid="baaa2be6-b722-4196-854f-6ac5b5e65e74"/>
+                <string type="BRIEF_DESC" uuid="a22d5176-2428-407c-96f5-db3c090ad048">orgán poskytující sociální, zdravotní a nemocenské pojištění</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="3fb2005a-3f86-4184-891c-6e572898bc44">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="88289b7b-34be-445c-b730-a2782714e606" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8cbb5e40-3659-4a4b-b549-ab32e50f0f68">
+                    <entityRef entityUuid="1a847266-c93a-46ff-ad81-19c82c88223a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="902f5bac-f2f0-41c2-9967-9543355a2d14" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="af533093-3da0-41b8-8fed-44ab5ab607b1">
+                    <entityRef entityUuid="135b2252-848f-442d-bc22-a57e525b6c44"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

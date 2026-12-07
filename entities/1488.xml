@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1488" entityType="HEALTH_AND_EDU" entityUuid="f19f5f23-265e-49e5-8959-ec4a0375d81b" state="ERS_APPROVED">
+    <revision>
+        <rev>eb283a3c-6615-4086-a64c-391a1134996b</rev>
+        <metadataRev>1204be23-44cc-48ff-998e-1e0482f56933</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="97a7410c-111b-4168-91d1-20713eba9346" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="da5932f3-9657-4bc1-9c87-3d8bafeb5c16">Název periodika</string>
+                <string type="NM_SUP_GEN" uuid="3f6c733f-11bb-4f47-94d7-d37fce750da5">redakce</string>
+            </items>
+        </part>
+        <part partUuid="e075f0c0-a120-4704-b99f-cd1eaa7b9517" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="d2ab7ad4-891c-4554-86f6-85fb799da054"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_240900" type="ZP_PRIL14_SKTEMAT" uuid="22efc561-964c-4c21-a963-8172db8dacac"/>
+                <string type="BRIEF_DESC" uuid="a71f8379-0d55-4826-aeb6-33dff43838c5">orgán pro řízení obsahové a věcné náplně periodika</string>
+                <string type="ZP_PRIL14_TS_NOTE" uuid="bf0b383e-71f7-4082-bb09-183fa3e299ed">rozlišovat od TS 151320</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="e76492c6-0c55-4d31-932e-e97800a10593">periodika (pravidelně vycházející publikace), případně jejich druhy
+veřejnoprávní korporace, případně jejich druhy
+obor nebo entita zaměření - např. sport, tělovýchova</string>
+            </items>
+        </part>
+        <part partUuid="ebdb0950-5c5b-4721-9698-5466d190368d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2d6d3b80-1e72-40cb-9a37-78fd3f5d1dbb">
+                    <entityRef entityUuid="deec4090-51d8-40e1-a0de-0ae67feffd42"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c0cccc0e-f9f6-482e-b89e-1e76a95c6d46" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3439ebd6-78a6-47eb-b1ae-574d5b05d42f">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

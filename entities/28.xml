@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="28" entityType="PUBLIC_ADMINISTRATION" entityUuid="46a824c4-9f84-470c-8cf2-838018366321" state="ERS_APPROVED">
+    <revision>
+        <rev>e54915ce-a3b2-4918-9b97-1a852995aef7</rev>
+        <metadataRev>9d7fa016-f478-421f-83d7-a5e8903ee6b9</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="70a98bbe-42b6-428c-9c3b-890d2a3372bf" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="67af69f0-b38e-40b2-8519-a612171a7a56">Československo</string>
+                <string type="NM_MINOR" uuid="6ad0ef65-c7dc-4f0f-91ad-9ec96a8a7291">Federální výbor pro dopravu</string>
+            </items>
+        </part>
+        <part partUuid="f2678c26-27e8-4412-ad4a-17a73a7332c6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9eb06e77-336f-47e5-8def-09ac7df48a52">FVD</string>
+            </items>
+        </part>
+        <part partUuid="6f34a4eb-ee94-47af-8abb-dce43dc6ef96" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="a8a67be4-d4da-4b41-962e-eab73c0b93f1"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10210" type="ZP_PRIL14_SKTEMAT" uuid="9ba652cd-a611-4e66-85e2-ca6da37bae29"/>
+                <string type="BRIEF_DESC" uuid="018491e6-fb1f-4d4b-80f6-48249ee37d13">ústřední úřad s působností v dopravní legislativě, mezinárodních záležitostech dopravy a stanovující dopravní politiku</string>
+                <string type="ZP_PRIL14_CHRO" uuid="daeb53ca-74df-4fa8-bcbd-95cd0759e5e4">1969-1971</string>
+            </items>
+        </part>
+        <part partUuid="f9573c78-2d64-42c1-92ab-b5a32d99d95b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="aaaddaf2-0269-420c-a28e-e981630bc8f9">
+                    <entityRef entityUuid="9c50059d-24f9-49ce-a00f-c56937af9f9b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8463caad-525b-439e-a780-413291daff82" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="033ebe92-7603-4976-981f-05d5c4e77309">
+                    <entityRef entityUuid="87da92e2-e645-4144-92ce-e3f1860585b8"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3a92764b-22aa-474b-a344-b792daba032f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b5f4f1a4-94b3-416a-8655-a65c4a956dc6">
+                    <entityRef entityUuid="dfdba2e2-0b39-4dee-93e5-b39e99dfcc07"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="00cec60a-a2b6-4fab-8568-8433df8d144a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6666e431-d097-46ab-a577-4e41dcde595d">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="839131c2-cf88-4332-89da-cfa950225b6a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9d3c9431-fe77-49bc-ae70-2f52406b1835">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

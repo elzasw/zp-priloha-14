@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="405" entityType="POLITICAL_PARTY" entityUuid="53c4b810-22f9-4927-9adb-f0d14f97780b" state="ERS_APPROVED">
+    <revision>
+        <rev>3e93235a-597e-4385-bd0c-fbd477b81add</rev>
+        <metadataRev>00964bec-f9c6-4839-bd95-99f103944fa1</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="0e84d871-5450-4f54-835d-b28eb3f5ef45" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6435e885-20f2-4900-95a1-efb5c596dcd9">Der Beauftragte des Reichsführers SS als Reichskommissar für die Festigung deutschen Volkstums</string>
+                <string type="NM_MINOR" uuid="4a634cc5-8f04-46e7-b055-7952bd7115a5">Aussenstelle XY</string>
+            </items>
+        </part>
+        <part partUuid="eb047e44-066f-4026-a7b4-4de596b03f04" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="41e9a3cf-d25f-4038-a028-e5cf030b8384">Der Gauleiter und Reichstatthalter als Beauftragte des Reichsführers SS Reichskommissar für die Festigung deutschen Volkstums</string>
+                <string type="NM_MINOR" uuid="a331dbde-69f7-46de-860a-22fc12d6d1c4">Aussenstelle XY; Pobočka XY</string>
+            </items>
+        </part>
+        <part partUuid="9687db87-ec10-4920-8d42-1d62839d09b7" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="63981a2c-b8cd-4fb9-8a56-56f39d4fca0c">Pověřenec říšského vedoucího SS jako říšský komisař pro upevnění němectví</string>
+                <string type="NM_MINOR" uuid="4f13a693-fd31-4cff-a3d6-6bc1c2a6f94a">Aussenstelle XY; Pobočka XY</string>
+            </items>
+        </part>
+        <part partUuid="a8926d2c-f91b-46ca-8bfc-efe15b2bbe7f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d95ec426-88ac-4d4b-b536-719d89e50e79">Zmocněnec říšského vedoucího SS jako říšský komisař pro upevnění němectví</string>
+                <string type="NM_MINOR" uuid="9ac64aec-5466-4e71-b6f3-de27eb8ba906">Aussenstelle XY; Pobočka XY</string>
+            </items>
+        </part>
+        <part partUuid="52334129-8f0f-4034-a1c4-c1fbcfde9950" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="17eaf51a-ba97-44a2-a411-958cdbcac016"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60610" type="ZP_PRIL14_SKTEMAT" uuid="662bd537-c052-46a7-8e07-757076fa3e59"/>
+                <string type="BRIEF_DESC" uuid="61a7c620-b4b6-4d93-b77e-3eaa8b95a9ff">pověřenec zajišťující repatriaci říšských a etnických Němců ze zahraničí a převody majetku německým vlastníkům</string>
+            </items>
+        </part>
+        <part partUuid="884e2e09-dc33-4b21-b1a0-17975129ed2d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8b854301-8f60-4e29-915e-17653d203753">
+                    <entityRef entityUuid="436bb57a-0f27-4c62-a1b2-0bddfceb2a40"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="46f5a3ab-2eca-4a10-9720-b321c45da77a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="26931a0d-0dc0-4b62-b526-653b64d35831">
+                    <entityRef entityUuid="7f029483-b98d-480e-b7bb-7527bff5b9e6"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c4b1d35f-63c9-45a1-ab1f-b3076a93ce82" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="058d3426-0cb2-4b12-b207-0ebc2a7f719f">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="360912c6-e2ca-4bdb-a1f8-451d23857d05" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a94030a8-6009-41cb-be19-f1488ced2b78">
+                    <entityRef entityUuid="d2810fcc-68dd-4335-9054-540e73924d5d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="00b66c0b-e2a7-485c-aa2e-642019c3b545" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bb9d7e1d-5c28-4a9b-b70b-95af94a6d568">
+                    <entityRef entityUuid="b52b3158-ffa6-4763-bfcd-630a34b14a71"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8f5642a1-238a-4372-a312-b99c135d95f8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7fca48fd-7b31-4bef-a082-d0ef15484103">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="59c89a45-bc8e-4b81-9b3f-32855f69545d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d8a8beb0-1d83-4e1d-b17f-172e60c93eb1">
+                    <entityRef entityUuid="a3525d2b-c183-4ebb-ae7e-2ad6c0890c98"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

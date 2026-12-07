@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1286" entityType="CLUB" entityUuid="dbfd2f23-c4ac-4a68-ad4d-b32e48fbfea4" state="ERS_APPROVED">
+    <revision>
+        <rev>2ec4e4d5-1a7a-4862-b70f-05ccf68168a9</rev>
+        <metadataRev>ccdc8d0e-4af8-4e7e-a1fe-b7207a5df2d6</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="9431ce24-2c45-4d84-bdd0-094e2279baa6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8fa2a6fd-f998-4625-8ea1-928d27d79ca2">Národní jednota severočeská</string>
+                <string type="NM_MINOR" uuid="0e6b602a-9bbb-4f54-92a9-76ee74a9eea8">Okrsek XY</string>
+            </items>
+        </part>
+        <part partUuid="17b9a4e6-6a7e-44d9-883c-17af2b7e2d11" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="e4cde914-d502-4793-a9ed-ab60c8f7767b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_200900" type="ZP_PRIL14_SKTEMAT" uuid="1457b0fa-971d-4d30-b56d-16cf85ca6e97"/>
+                <string type="BRIEF_DESC" uuid="7bcd9980-9d07-41bb-8239-32266c21a7fe">regionální řídící orgán národnostního sdružení</string>
+            </items>
+        </part>
+        <part partUuid="a8456b2d-a62f-42eb-9feb-96a9114471ae" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="909eefc9-e34b-483a-8986-49a68f9d8714">
+                    <entityRef entityUuid="6027b8af-e1aa-41f8-b6b0-fd4fc1115e9b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3eec1201-2474-4fb2-8253-32bdb6ae8120" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5e36f913-fa99-4ff4-af97-22ba87625847">
+                    <entityRef entityUuid="0ce175a3-c4cf-4fc7-8636-99c1d2a42e08"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="29a286c7-b417-48cb-96a1-4488a0f8a18f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="cd91b9dd-cff8-4d1e-b266-671ecd4d5e59">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

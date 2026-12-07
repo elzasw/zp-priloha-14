@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="761" entityType="COMPANY" entityUuid="ecd34fb0-599a-4fe8-a1ac-332e84adbe27" state="ERS_APPROVED">
+    <revision>
+        <rev>b61b3a5d-3aed-4b4b-b3d5-01aea9f511ba</rev>
+        <metadataRev>d16c2d1a-7898-4709-b895-afa2b8af3265</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="66a6346f-68bd-48ac-9336-1029afbe4773" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f5d3db22-2235-4447-a7b7-f2300a2799d0">Hřebčín XY</string>
+            </items>
+        </part>
+        <part partUuid="40a0d539-663a-441a-a602-ab9d8d71e69d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="ca880aba-7cad-4b1b-9d25-26de027f43ea"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_140621" type="ZP_PRIL14_SKTEMAT" uuid="83f785aa-daf6-4c41-a241-ac217bcadcac"/>
+                <string type="BRIEF_DESC" uuid="e6f5a012-66a2-412b-a3c2-0b40f3584afd">chovatelské zařízení</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="aef4b4e2-a873-476a-bf01-16d1a90a8f41">chovná stanice</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="226ae183-f79c-48a5-8692-8cac15eb0b24">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="1260199b-3077-41c2-8c8b-565a56a1fc3b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b8cb8d7a-0b45-4c15-ada2-f2fdecc74eeb">
+                    <entityRef entityUuid="a687ebd0-824d-41b0-b93e-552f6be7bb76"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="68af54f6-52cb-44c7-b0a7-c2b8eb181831" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ba51b675-ff6c-495b-a070-f408751bd91b">
+                    <entityRef entityUuid="c753747e-0187-49ff-b2c5-62979ae5c878"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

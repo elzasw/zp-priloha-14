@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="886" entityType="HEALTH_AND_EDU" entityUuid="ccfba2ff-698e-4506-9ebe-3e1d10e663f0" state="ERS_APPROVED">
+    <revision>
+        <rev>8aed4c52-f909-417f-b545-5c9193f1ed8c</rev>
+        <metadataRev>361fdebf-3b37-49ec-81ee-bca37ef950e2</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="6190e934-16a8-4f4d-b733-152617da85ec" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e6b55134-fb27-458b-86bb-4fb825a38e42">Zemská polepšovna XY</string>
+            </items>
+        </part>
+        <part partUuid="3d72c022-7c17-4c7e-bd6a-bec264e4e6c7" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="f62a63e4-6f03-46f0-9960-ca866ff1043b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160500" type="ZP_PRIL14_SKTEMAT" uuid="3cb6e852-c1e0-4baa-aa7a-32b83760f51f"/>
+                <string type="BRIEF_DESC" uuid="7f4db7cd-2b92-41ce-a7ad-7dafb8a4c0be">zařízení pro výkon ústavní a ochranné výchovy</string>
+                <string type="ZP_PRIL14_NOTE" uuid="84e860c1-d533-4717-a967-cd74791f906a">popř. doplnit další specifikaci</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="9168a44c-d566-4822-a2d4-a6b1f2c7f0e8">polepšovny (korporace), případně jejich druhy
+veřejnoprávní korporace (případně jejich druhy)</string>
+            </items>
+        </part>
+        <part partUuid="2c512cc1-5112-4738-9c96-6fc585de0394" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8cc262cd-d645-4243-b1c1-f8c612182035">
+                    <entityRef entityUuid="36f3c283-8b16-45f4-980f-53b0a10d9b19"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

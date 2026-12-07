@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1499" entityType="CHURCH" entityUuid="cb5eecce-6627-4b0f-b9e3-828109e8155b" state="ERS_APPROVED">
+    <revision>
+        <rev>e6ced281-53ec-49fd-a51a-970a298bf890</rev>
+        <metadataRev>06b13f63-021a-4438-a63b-3704d637869c</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="42fe1570-bbeb-4615-95fd-4243808dbb9e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="66c13413-d5a2-49f3-b3f8-210468d8d6e7">Interdiecézní soud XY</string>
+            </items>
+        </part>
+        <part partUuid="240fe7a2-8d70-4d5e-8919-80be654e4fa9" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="ac802b0d-9dc2-403a-8e25-fb56e02f5f7e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250110" type="ZP_PRIL14_SKTEMAT" uuid="d8336f9b-ecb7-4b9f-982d-945957366379"/>
+                <string type="BRIEF_DESC" uuid="0e5c7a2d-f6f3-4523-9215-5330885a70eb">společný soudní orgán několika římskokatolických biskupství</string>
+            </items>
+        </part>
+        <part partUuid="470e21ba-84f3-4765-ae1e-abd80d0f0993" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="938a5d71-18ef-4620-99c5-57cbb867eb3e">
+                    <entityRef entityUuid="f6194c0f-52f7-4712-8e07-a789516091a0"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5dd0d074-cfb0-4260-9d51-3563b6fbe610" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="528a5d1d-9557-45d2-8114-f947a12e18ff">
+                    <entityRef entityUuid="748ef1f3-01fa-4e49-b4e8-b6a58f979aac"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3d48ddc7-a3d4-4530-8ee0-dfbabdfe8d7b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="936ad416-4696-411a-9fb8-d382be0843f3">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ee219347-94d5-475f-9e32-caefa81c9fd8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c07d768a-996c-4c27-a48f-c82ea30633f8">
+                    <entityRef entityUuid="724ca7c4-e049-43bd-97ce-49ed422b5370"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

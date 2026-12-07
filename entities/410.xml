@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="410" entityType="POLITICAL_PARTY" entityUuid="4d2f2228-b1e5-4e8d-aa7d-ed9fa2422670" state="ERS_APPROVED">
+    <revision>
+        <rev>9dcef979-1bde-461b-a1a5-8b8af9d78abb</rev>
+        <metadataRev>88e3f113-1c9c-4461-acd1-8232dbfdeee4</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="12f2cd33-7c72-4be1-917e-f85d5ca5c908" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8308f88e-b788-4623-953a-b9e9e8ce3f06">Nationalsozialistische Deutsche Arbeiterpartei</string>
+                <string type="NM_MINOR" uuid="c827271c-ee75-424f-bff4-e8bb71991159">Der Ortsbeauftragte für die Volksdeutschen Lager XY</string>
+            </items>
+        </part>
+        <part partUuid="dd0f35c2-fe69-43fb-868d-e88fcf11a4b3" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="66560343-decb-4a0b-9228-7803dfa76e11">NSDAP</string>
+                <string type="NM_MINOR" uuid="b1caebbc-c54f-4be1-aa74-17458c776420">Místní pověřenec pro tábory etnických Němců XY</string>
+            </items>
+        </part>
+        <part partUuid="8b50b26e-f67f-48d9-9912-c859d3c602a6" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="5536c668-b8ed-428a-a3a6-9704415f528b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60610" type="ZP_PRIL14_SKTEMAT" uuid="47bb0223-d16f-4d8a-b837-9e1a607644e1"/>
+                <string type="BRIEF_DESC" uuid="821f32db-e62a-458b-b7ee-6e1c4b61358b">místní pověřenec pro tábory etnických Němců</string>
+            </items>
+        </part>
+        <part partUuid="f148658a-50ec-41ed-add5-a45c88290dc6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="23cdaa13-bfa8-4292-8818-944f2fbdf9ff">
+                    <entityRef entityUuid="b8d2966c-df01-410f-9337-c67ba51e14b3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="816af389-e438-4ddf-8447-ad3ce8086b6c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fd4f5dbc-f251-4c6f-bb55-9e8e71517d6e">
+                    <entityRef entityUuid="0b79e04c-72f9-4f56-9741-abacda87cce7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f41d1f8c-66eb-4b9b-aaea-764adfa6d1df" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2c66d731-3f54-4713-a707-c0f5d0395ba2">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8074df3a-a219-4adb-9223-7f2d21e5784c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6829647e-a4e9-4133-9434-213da0988e4f">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e5e40652-d92e-430e-9d79-d112590d66f9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8980488c-b104-496b-8c4f-6084e59ee4bb">
+                    <entityRef entityUuid="d2810fcc-68dd-4335-9054-540e73924d5d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="98166038-e99a-4552-b18b-8d05a53bb0fa" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f01e8289-fc1c-44df-8206-3ad0244d5113">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

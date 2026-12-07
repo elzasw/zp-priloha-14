@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="547" entityType="COMPANY" entityUuid="36ef1db9-5593-4ef4-a14d-b11d1cb24109" state="ERS_APPROVED">
+    <revision>
+        <rev>0d4fb9bf-ea94-478d-975d-fc7188d0d308</rev>
+        <metadataRev>f6ca33c8-2c0f-40df-817b-8255ed45bb10</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="c6a72ce1-800d-4a1a-8a5c-999e28b0b6b0" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="66a30847-9f61-4108-bfcd-38955894989a">Advokátní kancelář AB XY</string>
+                <string type="NM_MINOR" uuid="3f7aa3a5-1214-414a-bccf-226e66ec155e">‹titul jméno příjmení›</string>
+                <string type="NM_SUP_GEN" uuid="c77f5ad5-c0bf-48d9-a256-16b6361df09f">advokát</string>
+            </items>
+        </part>
+        <part partUuid="98dd8496-f601-4b18-a461-e4fb969bca1a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="5b10bd37-e52f-4510-95b1-ed2db8b4cb35">AK AB XY</string>
+                <string type="NM_MINOR" uuid="648c5a9e-7f7f-43b7-a2f1-c36231b32713">‹titul jméno příjmení›</string>
+            </items>
+        </part>
+        <part partUuid="290d0e4d-508e-4b5b-beb1-cdc34453bf20" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="a8350029-fb75-4962-92ca-97da3bef7602"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_70610" type="ZP_PRIL14_SKTEMAT" uuid="eaa4c9ca-a679-4c69-9d64-0bffce53643d"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_70630" type="ZP_PRIL14_SKTEMAT" uuid="b80282ff-b794-4002-a2fc-1d508a25b0bb"/>
+                <string type="BRIEF_DESC" uuid="69dbb9f4-ac2b-4e35-b5b6-98b5c57b3566">poskytovatel právních služeb</string>
+                <string type="ZP_PRIL14_NOTE" uuid="f0f4f4d3-c52b-4ddb-9384-5d988c8c175c">určeno pro samostatného advokáta (v novější době s vlastním IČO), který může zároveň vystupovat pod advokátní kanceláří; název AB se uvádí, pokud není totožný se jménem a příjmením daného samostatného advokáta</string>
+            </items>
+        </part>
+        <part partUuid="bebee767-a8dd-4968-a088-137f0e741bde" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7bb4697a-38de-416e-9587-e5c76a70070d">
+                    <entityRef entityUuid="c6df6a57-e9c5-4e05-9014-250daa8990cc"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

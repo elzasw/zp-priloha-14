@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="574" entityType="HEALTH_AND_EDU" entityUuid="a518613e-1529-4ca4-a112-9ef6d93e03de" state="ERS_APPROVED">
+    <revision>
+        <rev>2f3bfb9f-85fe-47a2-8d86-58f1f2ecec20</rev>
+        <metadataRev>a84800c7-e1ca-4c6c-a757-706aaf8a8408</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="cf793684-bba5-4447-90aa-142d877035c6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ece28dcf-f6dc-4bb5-86f7-2c04e5b803df">Kinderheim XY / Kindergarten XY</string>
+            </items>
+        </part>
+        <part partUuid="50cae5fc-ae8a-4e41-8874-f4ac44ba0d27" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="868c51a7-a9ee-47ac-9527-e0d9b991a5d6">Mateřská škola XY</string>
+            </items>
+        </part>
+        <part partUuid="cbb1f274-536b-459b-a3e2-ad699f6c17ad" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="c6d6fe4b-a512-483c-a79a-2145bcbb010b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90200" type="ZP_PRIL14_SKTEMAT" uuid="77bc1474-6352-4aa0-be0c-e0939ca9656b"/>
+                <string type="BRIEF_DESC" uuid="f8c0b954-7f3c-4bb1-bc3f-f60a5c78c5cb">předškolní vzdělávací zařízení</string>
+                <string type="ZP_PRIL14_TS_NOTE" uuid="28747f9d-08c7-4d66-91ce-8e5a51be432d">je třeba odlišovat od TS 160240 (Jesle)</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="9ea76533-8296-40ce-9748-1b4fbe466537">mateřské školy (korporace), případně druhy MŠ
+veřejnoprávní školy (případně jejich druh), podnikové školy, soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="fc7d9118-5509-4cda-bf75-4d3b1a6b3a98">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+    </parts>
+</entity>

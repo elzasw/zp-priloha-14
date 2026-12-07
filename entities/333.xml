@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="333" entityType="PUBLIC_ADMINISTRATION" entityUuid="88f9fd19-13d1-4f7a-8133-fcdc0fd9ed92" state="ERS_APPROVED">
+    <revision>
+        <rev>79674949-80a4-431d-b7cb-baa071ff8ae1</rev>
+        <metadataRev>7d8bbe22-0dc3-4f28-b844-9e20df46043c</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="55db2f25-4c14-49a7-ae75-9eee904e8394" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d1e39afd-a50c-4e4b-b979-7f092fdfe3ef">Landrat XY</string>
+            </items>
+        </part>
+        <part partUuid="36178eaa-0512-4272-ac65-3dbe39aa94ad" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2544eece-c1da-4cca-8b6e-63a8b7e588c9">Landrát XY</string>
+            </items>
+        </part>
+        <part partUuid="3e7d0178-e232-4b2c-9502-cf775d75b4f9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="22fb8f3c-258c-4af1-a406-ab9b514a980f">LR XY</string>
+            </items>
+        </part>
+        <part partUuid="c294d6ce-d3b6-4317-8138-22b8d940e31c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="5bc9ff9c-c587-4635-87ee-b0c9445a79fd">Landratsamt XY</string>
+            </items>
+        </part>
+        <part partUuid="27a0a17c-e042-4868-ac07-b6475f3de2bf" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="88348f93-8db2-4040-acf1-0650c143d662"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60100" type="ZP_PRIL14_SKTEMAT" uuid="f819b390-fc67-4769-8aae-890a152900f2"/>
+                <string type="BRIEF_DESC" uuid="bc9b617a-8565-4bb3-90fd-721067ecc7ed">regionální orgán německé okupační politické státní správy</string>
+                <string type="ZP_PRIL14_NOTE" uuid="77f3d93c-8134-46c6-945d-d22430c43f06">pro období po 20. 11. 1938</string>
+            </items>
+        </part>
+        <part partUuid="9d372007-b261-4fe2-a575-081d84ff02f4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8956bebd-c793-460f-b6af-3266c20cb639">
+                    <entityRef entityUuid="36626b27-22f8-4682-8f76-71391e630abd"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b8a68337-b03b-451b-9e79-9d666c7e54db" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0cf0b73e-a343-43ba-bfde-97cf7e70364f">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0c0857a2-32ae-4cc5-9726-3748b5b38de6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ac5f708d-cc21-4a9c-b912-39d5751f2663">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

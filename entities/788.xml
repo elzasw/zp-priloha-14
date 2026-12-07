@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="788" entityType="COMPANY" entityUuid="9ab4e0f4-47b3-4c20-b69f-86c3c8eab08d" state="ERS_APPROVED">
+    <revision>
+        <rev>035b7f78-8804-46e2-a755-6839ab8e49c5</rev>
+        <metadataRev>ebd3e819-1f56-4364-88b2-100ba67b0874</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="aef8ac72-3dec-4bd3-be9c-f7f45985d259" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="de28d0ba-98db-4565-932c-d40d2531d75d">Elektrárna XY</string>
+            </items>
+        </part>
+        <part partUuid="8d13d5d2-8cca-43eb-857b-8e867aee9cc4" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="84902ffe-b3eb-4ff1-95c3-6067ced7240e"/>
+                <string type="BRIEF_DESC" uuid="c4fdf38c-2d5c-4bdc-a833-928b6d49dbb2">výrobní podnik v oblasti energetiky</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="80d1b7d2-c598-438b-9966-665c942e34f8">soukromé podniky, případně další druhy podniků (státní ad.)</string>
+            </items>
+        </part>
+        <part partUuid="18196fa0-c092-4cda-a13e-a1f38cc98d94" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5a7d79c4-8f85-4b59-8ed9-35b3be7a833e">
+                    <entityRef entityUuid="181f46cf-abd4-41be-afeb-dc8634a20f66"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4b75cd50-5e30-4372-ae3e-481165e6a983" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7b8b425c-72e5-4238-b6ea-2e19f1347e76">
+                    <entityRef entityUuid="8ca1f197-c07a-4134-9efc-943ffe4b2e5e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

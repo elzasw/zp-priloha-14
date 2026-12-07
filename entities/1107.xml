@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1107" entityType="POLITICAL_PARTY" entityUuid="e360f7aa-04e4-40e8-93be-3b4118dca553" state="ERS_APPROVED">
+    <revision>
+        <rev>4a8b9a29-1245-4319-8ed4-4ae7c0f990df</rev>
+        <metadataRev>cf5e1355-c149-4e72-9b94-80beabf3b754</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="bc47546a-9555-47fe-bdc8-9ec07ca7210e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="73ffd392-627c-4a1b-bdcc-7382cb863851">Deutsche nationalsozialistische Arbeiterpartei</string>
+                <string type="NM_MINOR" uuid="074ed9a6-990b-418e-b05f-10f0ee33a55e">Bezirksverband Ostböhmen in Trautenau</string>
+            </items>
+        </part>
+        <part partUuid="3c03c840-1a30-4af9-9201-1ca2d1bfcdcb" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f20218c4-e5bd-4454-8f9b-79026d33112a">Německá nacionálně socialistická strana dělnická; Německá národně socialistická strana dělnická</string>
+                <string type="NM_MINOR" uuid="c6450b14-6830-43e8-9c1e-a2917e4cda5e">Okrskový svaz Východní Čechy v Trutnově</string>
+            </items>
+        </part>
+        <part partUuid="83b2d80c-71f9-4eab-b7e7-2e9e39b3c2a2" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="d36361cc-833d-4d80-b680-be2be61597c1"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_180600" type="ZP_PRIL14_SKTEMAT" uuid="6b702003-6ea6-44ae-bcd4-4d6272022602"/>
+                <string type="BRIEF_DESC" uuid="180a9425-cca6-4d0b-93b5-9219a5c68d8c">regionální organizace politické strany</string>
+            </items>
+        </part>
+        <part partUuid="ed6d7614-01fa-44bf-94e4-bfc2d6c056fb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d8bdf115-97eb-4388-8459-e588f15e2c08">
+                    <entityRef entityUuid="0b79e04c-72f9-4f56-9741-abacda87cce7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1121d8ed-74c4-4b84-9338-ed25a417aa6e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bf68f89f-b16d-4573-b35f-b2fff0004e93">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3777eb61-a638-4395-b033-0903068b404f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b4603311-2e61-495f-a58e-54bde18c7a0c">
+                    <entityRef entityUuid="748ef1f3-01fa-4e49-b4e8-b6a58f979aac"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="579f6ccc-7e19-4194-ac9b-64ecfc433fba" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="48295dba-6ce1-400b-abd5-372ca26d2d46">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3012f1db-f50b-4b09-a836-07d1abcb53b2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7090c14e-23e3-405a-9798-fd6a32ae73d1">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

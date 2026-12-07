@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="858" entityType="HEALTH_AND_EDU" entityUuid="033644b0-ec8d-4e3c-a4e0-8ae15e8da671" state="ERS_APPROVED">
+    <revision>
+        <rev>813b0ca6-b245-4c95-a017-a6f2f2de5769</rev>
+        <metadataRev>9f5a0675-e63f-45fe-a589-ac33999ccf50</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="7027f8ef-10e2-469d-9356-d4c6b3043f8a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="33f7b7bc-9c9a-4e7b-a0cf-a0c04cf0b230">Nemocniční středisko XY</string>
+            </items>
+        </part>
+        <part partUuid="82d335d3-2c7d-4702-9cfd-392db953e563" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="47845e81-d554-4ec9-8fb7-4e630b1a57e3">Starobinec pro Němce XY</string>
+            </items>
+        </part>
+        <part partUuid="14fc040e-de08-4d02-8919-7a2eb739b741" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="6329f308-e16b-4e24-8213-463048d4776a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160250" type="ZP_PRIL14_SKTEMAT" uuid="0203b293-caea-4c02-8383-66ac26642715"/>
+                <string type="BRIEF_DESC" uuid="4d9fc8b8-0594-411c-9790-ec047c7869b4">zdravotnické a sociální zařízení pro neodsunuté německé obyvatelstvo</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="4d7ba40a-fbbf-4f8b-8c36-42e02c4abac8">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="f180cdaa-d97b-4a25-9798-34eab59be354" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0e65724f-bf3b-4a3b-968a-12478232f3da">
+                    <entityRef entityUuid="a7e1fb7e-5336-45c6-82e3-fbc62265f6ef"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

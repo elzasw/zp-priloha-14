@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="817" entityType="COMPANY" entityUuid="929e5ca4-ed39-4f4d-9fa6-42b5f976e282" state="ERS_APPROVED">
+    <revision>
+        <rev>416963cb-e760-4a90-83bb-6c553a842f96</rev>
+        <metadataRev>7e71cecf-e551-47e2-852a-b8a9273702af</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="a0a43159-40bf-4fa0-b942-b79a7d652fd9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a8a8e3b8-da60-4739-8e10-d79e2e22cf20">Komunistická strana Československa</string>
+                <string type="NM_MINOR" uuid="bf1867be-a02d-42fb-87d4-28fd789ebed6">Tiskové podniky</string>
+            </items>
+        </part>
+        <part partUuid="0710a40a-ee88-4798-adc3-dfca0a7ec9e3" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="229e129b-2a90-474b-b369-b4aab7118960">KSČ</string>
+                <string type="NM_MINOR" uuid="cbbd9d7a-cadb-4090-ad58-97cb638f107b">Tiskové podniky</string>
+            </items>
+        </part>
+        <part partUuid="41bb9401-a1fd-4848-927d-5bd5befe8b50" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="4a8411ce-b9bf-4f09-b2ce-a937bf976bbd"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_151320" type="ZP_PRIL14_SKTEMAT" uuid="59530556-9779-4530-93f5-439078ffc0dd"/>
+                <string type="BRIEF_DESC" uuid="357a38f7-d020-420c-98ed-41a9e78d6714">nakladatelský a vydavatelský podnik strany</string>
+            </items>
+        </part>
+        <part partUuid="17b90fd4-6784-4809-bf41-3b6a3849fd41" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ed424245-6296-491b-a9f7-0c745d7dea3e">
+                    <entityRef entityUuid="f4cd3a29-381c-4bda-b9ad-4a0f39143d30"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5b1175d9-f3a9-46a3-9f5d-d68382a422e0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bca45973-5cbd-40be-83ba-8c4bec32766e">
+                    <entityRef entityUuid="a4d23c4b-0ac2-4daa-b7e5-5a918007c5d6"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5710d921-af4b-4745-a75a-d5f72b680278" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="dd10168b-3658-4ccf-bd14-5552d2ffc3b1">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="35175adf-41ba-4a6a-a41d-2e86e6d4d574" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fa9e6add-5b19-4910-8ba9-01d5403a20ac">
+                    <entityRef entityUuid="8ca1f197-c07a-4134-9efc-943ffe4b2e5e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="811" entityType="COMPANY" entityUuid="d6dd0637-fb06-4a9c-99b3-51b681509013" state="ERS_APPROVED">
+    <revision>
+        <rev>9614b5db-12be-4b3a-a0f9-4f45f59b0919</rev>
+        <metadataRev>ebfa2c7f-8324-452c-aae4-61816cca544e</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="dab74f8f-fa2c-4f4a-b45d-2e847937edea" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c32c87a2-ff48-459b-8c8e-ba347d3c8938">Česká státní pojišťovna XY</string>
+            </items>
+        </part>
+        <part partUuid="ef7fbd7b-5f29-424b-8116-4feacc252dd5" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="2fa60f7b-0c30-4517-a3ef-47fa7738d97e"/>
+                <string type="BRIEF_DESC" uuid="a951700f-c34f-4ec3-9c2b-0fa1048ede97">finanční instituce poskytující pojištění</string>
+                <string type="ZP_PRIL14_CHRO" uuid="a20ea324-6dad-4e59-9033-65ab7ff3648e">1969-1991</string>
+            </items>
+        </part>
+        <part partUuid="70ffede9-f597-4ca3-af59-8b44c2147358" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="97d18236-0d60-406e-aac4-0bc5ee524047">
+                    <entityRef entityUuid="114a776e-e9b4-4aa2-bea2-9da1ce0016c5"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="caf4c257-6678-4098-9cc2-b0b2c6fabeb4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="18f1f5c6-0a2e-481a-9ec6-eeff7c0e8753">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

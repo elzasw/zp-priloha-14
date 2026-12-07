@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1602" entityType="HEALTH_AND_EDU" entityUuid="9a0512a0-28d0-477f-a997-cba5c8b309aa" state="ERS_APPROVED">
+    <revision>
+        <rev>53aa5046-22d4-48fe-96bf-33c4f900ca39</rev>
+        <metadataRev>f5012c05-e3d9-422d-92bb-22e21a626588</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="86c35576-b932-4c40-a58a-0cb1957ef96a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2804afde-8c2a-4dbd-ad0d-f6841b6dba79">Sdružený podnikový archiv XY</string>
+            </items>
+        </part>
+        <part partUuid="5f4cf639-b8ef-41da-a1f3-be16de4edd3d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="dea89e2a-395c-4dd6-931e-5957131cdee8"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_280600" type="ZP_PRIL14_SKTEMAT" uuid="156a1aa1-bc67-4092-9546-62c2588e2d53"/>
+                <string type="BRIEF_DESC" uuid="5be71a28-bcf5-4d27-8a67-984e5d83b571">sdružený podnikový archiv podniků XY</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="dd92400b-5cc6-49ac-b7fe-05c51dc4e157">veřejnoprávní korporace, případně státní korporace</string>
+            </items>
+        </part>
+        <part partUuid="97278b58-d12c-47ff-bd47-7b582a616574" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c2deaae8-baa5-4d26-9a2d-a3cab1284751">
+                    <entityRef entityUuid="9491df73-0bef-4132-9604-141e8ac6fb86"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="23cad661-f32e-42b4-b6b7-271f44326239" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0463c70c-8a37-46e5-9e44-2036cff2a6ad">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

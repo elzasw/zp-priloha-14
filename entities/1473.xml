@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1473" entityType="CLUB" entityUuid="cca74f79-e3ae-456f-8bba-4796678f4313" state="ERS_APPROVED">
+    <revision>
+        <rev>aa209bbb-bd97-465d-95d0-eea0bf413d6b</rev>
+        <metadataRev>aa9f3358-abaa-44f9-9cd8-4caad01c8e3d</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="98c0849a-bc32-4ef5-bfba-6fdc9c40ea45" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="05943ae0-08ae-46ca-a31d-ae4b1549dc41">Sokolská župa Švýcarská</string>
+            </items>
+        </part>
+        <part partUuid="ac43764c-3366-4891-b911-dfcab0168742" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="03501d71-a56e-44ef-8c86-c8579d435f73">Verband der Schweizer Sokol-Vereine</string>
+            </items>
+        </part>
+        <part partUuid="a03c2e31-831e-4588-b890-228fe69ab34c" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="c38d1f05-c324-46c8-9c6b-2fe7b55bfbf2"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_230000" type="ZP_PRIL14_SKTEMAT" uuid="e3199430-46ac-461b-aa4d-497ac2fb09bd"/>
+                <string type="BRIEF_DESC" uuid="bb2e136c-af4c-4c4d-8c66-ceed107c9b57">řídící orgán zahraničního krajanského sdružení</string>
+            </items>
+        </part>
+        <part partUuid="4c288ea9-60a4-4679-8f98-0b472eb6c102" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c4e34ed3-9d6c-4d2f-b0ec-95a6649dcb59">
+                    <entityRef entityUuid="fcff895f-90b7-416d-9c6f-1c0bfacd2cfc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f2883d8a-0242-4769-afbb-e59097409f42" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5bd168b4-f88e-4fa5-9d82-0cbd7e779de1">
+                    <entityRef entityUuid="8b680a93-edfc-46d3-8100-eaee27144e90"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="097b6cae-52a6-4e3e-88e8-54a2be27e8f7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="836a25a3-8830-48f9-bf74-00287224b984">
+                    <entityRef entityUuid="6d97ca75-9227-4ab0-b0fd-9a0384ef9abe"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="bff40c77-c660-47fd-a61e-ab8ded7db435" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e740a2b1-3471-40d0-b1fe-40ea900b6acb">
+                    <entityRef entityUuid="32c1d7b5-d679-4cb3-aa0e-c1f556de2f7b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4a2f5afd-0c4a-487d-a830-4b1b9df69f6a" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2039460e-d3c5-4147-80b8-171881d9cb84">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

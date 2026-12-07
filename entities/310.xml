@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="310" entityType="PUBLIC_ADMINISTRATION" entityUuid="b0e8ca32-9cca-4d6f-9c31-3cc788f55935" state="ERS_APPROVED">
+    <revision>
+        <rev>0049dffb-3cf9-407d-bba9-004b53466e8f</rev>
+        <metadataRev>a65d3476-b083-464f-8c8a-26b709c02a70</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="4ff01863-44de-48c6-b874-ef6f0d0c0935" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="49812fd6-bb6d-43c9-8429-e9a3be95f8ea">Okresní plemenářská správa XY</string>
+            </items>
+        </part>
+        <part partUuid="20c8aa89-d358-4640-84de-7a7508b68d86" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="cfb87dcc-7ba7-43f4-a780-97fe9fca9c3e">Hlavní inseminační stanice XY</string>
+            </items>
+        </part>
+        <part partUuid="2831fec9-e2f3-45eb-819c-e1db5b147836" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4a9dde39-36fc-4655-b24c-50ac1967db13">Inseminační stanice XY</string>
+            </items>
+        </part>
+        <part partUuid="513efc3f-2578-43a0-996a-139d1a92952c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2890ea50-2b26-4311-b591-d0723d03d67c">Státní plemenářská stanice XY</string>
+            </items>
+        </part>
+        <part partUuid="a9ac6a23-fd43-4d30-b322-f2eecb6ee214" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="5c6e56c5-90c2-4465-b12d-650623a956af">Plemenářské středisko XY</string>
+            </items>
+        </part>
+        <part partUuid="e32692cf-e0b5-4e0f-a48a-1c3f4f6f5d14" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="94bd5bce-7d89-474a-8dcd-5e9d068110f2">Středisko plemenářské práce XY</string>
+            </items>
+        </part>
+        <part partUuid="78a62fb7-7532-4bc9-98d5-34e7d85ae809" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="fa680ca5-b225-47f0-a98c-65ee41cf449e">Okresní středisko XY</string>
+            </items>
+        </part>
+        <part partUuid="6f6fbca7-0378-44c0-b65f-47869d1778ae" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="8ab33fa2-f046-4e0c-8b5a-82b038deebfb"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_50630" type="ZP_PRIL14_SKTEMAT" uuid="390bf28f-cb5e-4eb2-a0d8-dde3a906bcdb"/>
+                <string type="BRIEF_DESC" uuid="ee0bc896-d19f-4815-a391-0dc7c9649dbe">korporace plemenářské služby</string>
+                <string type="ZP_PRIL14_CHRO" uuid="f18514a1-9523-4388-a93b-6a512d016108">1950-1988</string>
+                <string type="ZP_PRIL14_NOTE" uuid="04d8f526-e2ee-4be5-9b48-0d36d53a33b0">Okresní plemenářská správa XY - datace použití jména: 1960-1963
+Hlavní inseminační stanice XY - datace použití jména: 1950-1952
+Inseminační stanice XY - datace použití jména: 1952-1955
+Státní plemenářská stanice XY - datace použití jména: 1955-1960
+Plemenářské středisko XY - datace použití jména: 1964-1967
+Středisko plemenářské práce XY - datace použití jména: 1968-1973
+Okresní středisko XY - [datace použití jména: 1973-1988</string>
+                <string type="ZP_PRIL14_TS_NOTE" uuid="5ff4c07b-ce54-4172-a44a-0a7b86ce85d7">nutno též TS 140621</string>
+            </items>
+        </part>
+        <part partUuid="18483e7a-5a35-48ed-a30b-e355614c4d22" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="802c19a1-b337-42b0-9d49-66eac3414ba3">
+                    <entityRef entityUuid="d6fec643-9e3c-40ea-bcc2-37c3e98517cc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0e0da21d-8fbc-4555-a516-d50d05624015" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d349a5f9-0bf8-4b09-89e3-0eb26f7d960e">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0e8c1baf-de1e-4d13-b0b6-2c272afb78b7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="60543cdc-287d-435b-9a32-5e3ff85ab925">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

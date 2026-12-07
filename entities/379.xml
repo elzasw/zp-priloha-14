@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="379" entityType="ARMY" entityUuid="3eb24d19-13ac-4cd4-b0eb-0ff2272eb871" state="ERS_APPROVED">
+    <revision>
+        <rev>095053a3-0a0f-41b0-a25a-537f4adf9c94</rev>
+        <metadataRev>043ccc76-038b-41e0-ab0b-b63eab75cfa7</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="da230bc7-f2e5-47cc-8174-61aad84e5f20" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d715431b-6ea4-4d7c-b4bc-892173ea039b">Sicherheitsdienst</string>
+                <string type="NM_MINOR" uuid="5e13d323-770d-460b-8fa6-06ed9ce6629b">Abschnitt XY</string>
+            </items>
+        </part>
+        <part partUuid="df0ed229-cd87-477b-8be8-584723fe7678" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e9d3e76d-2e01-40b3-be09-5d3c3250fdeb">SD XY</string>
+            </items>
+        </part>
+        <part partUuid="7c747165-537e-4db2-9436-bb8dddb4b54e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="de1cb78c-f61e-4453-991f-6d26e6ff3f5a">Bezpečnostní služba XY</string>
+            </items>
+        </part>
+        <part partUuid="37034487-dd30-4aab-8bf9-2d7056e01814" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="83c368ae-9c27-411e-94d8-fa291a330329">Sicherheitsdienst des Reichsführers SS XY</string>
+            </items>
+        </part>
+        <part partUuid="9895babf-053a-4079-8dcb-9258176e44d8" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="dd543050-2317-43c3-82eb-3652d9653e8d">SD-Leitabschnitt XY</string>
+            </items>
+        </part>
+        <part partUuid="8b5ee700-4c1e-4a99-a6bd-bf0388b90e4a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MINOR" type="ZP_PRIL14_OBLIGATION" uuid="14b5f148-bee1-4ba5-a72b-99b54071f1ee"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60400" type="ZP_PRIL14_SKTEMAT" uuid="d0144d3c-5231-4e6a-852a-b084399d11f2"/>
+                <string type="BRIEF_DESC" uuid="fd1b641c-3ac5-4b02-835f-cfd829f67d8a">zpravodajská služba SS a NSDAP</string>
+            </items>
+        </part>
+        <part partUuid="8a4fd40d-f330-4ceb-a50a-8fe1b4861828" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b415b64a-775d-4012-adfa-78a447f4919e">
+                    <entityRef entityUuid="211055d7-7c7d-4afa-b6a2-69f23afe6fcf"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ef788b8e-663f-4952-8c69-080c67215ce2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a888accd-b327-4608-972d-2bf529ea30d8">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="09bbbeb6-b2ad-4f9d-9a37-a567f292edd4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3a3e07b2-d25b-47cd-8667-cedfb641e46a">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="79388683-c552-4db6-ac4a-cd82b46961f0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="37493a41-13f4-458e-b40d-647953cf5728">
+                    <entityRef entityUuid="a3525d2b-c183-4ebb-ae7e-2ad6c0890c98"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

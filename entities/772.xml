@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="772" entityType="COMPANY" entityUuid="1bd175d5-9406-48ba-8f7b-26c27ff2b7e4" state="ERS_APPROVED">
+    <revision>
+        <rev>baa1b2b8-0344-4dc1-8aa5-d8ac16b25306</rev>
+        <metadataRev>c19d8767-ccdb-4c17-a2af-768eb1269d21</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="f91ead54-601b-4761-a6f8-260d713db942" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9b3a8b68-ec21-4a38-a58d-5223d9cf3baa">Technolen, n. p.</string>
+            </items>
+        </part>
+        <part partUuid="a1e4a35f-fd71-4a4e-84ee-c6b72bbd3644" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f544b7be-d656-4be4-a7de-32d7ee2c03f3">Spojené továrny lněných a technických tkanin, n. p.</string>
+            </items>
+        </part>
+        <part partUuid="0513d557-9523-4b69-ba55-ff6ca325eea9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d89fefd9-5d2e-4d40-8cef-6f1f4fe3b31d">Technolen, spojené továrny lněných a technických tkanin, n. p.</string>
+            </items>
+        </part>
+        <part partUuid="89a776ae-6b94-4335-98bb-491969170c6f" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="7c8db932-fbd6-468c-a05f-e7694ee051bf"/>
+                <string type="BRIEF_DESC" uuid="17d68eed-9c35-4aa4-9f7b-0d5182bb8a13">výrobní podnik ‹dopsat zaměření›</string>
+            </items>
+        </part>
+        <part partUuid="57bde83d-1bd4-4267-90e9-bd781a9c5deb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5cdf96b7-423a-4a17-997a-ae493130962b">
+                    <entityRef entityUuid="179b668b-32e6-4a0e-8ca4-35fd796fd75b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e1fb16b6-b014-4c24-be6c-5d0657c3ae1b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bb08767b-da9c-4cdb-899a-9e488c55c3a3">
+                    <entityRef entityUuid="cb0c1a7c-2146-4b4a-9925-dccb98b8444f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="44fdf38d-5691-475c-b2c0-ff1a9b6f8dbe" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e80f1f37-038c-46cc-9779-d49374ff1bc0">
+                    <entityRef entityUuid="8ca1f197-c07a-4134-9efc-943ffe4b2e5e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

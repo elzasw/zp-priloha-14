@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="573" entityType="HEALTH_AND_EDU" entityUuid="90a1a5cf-cff0-41eb-becb-577a6dc17adf" state="ERS_APPROVED">
+    <revision>
+        <rev>54253328-8ffb-4c0a-875f-0194c8329fe5</rev>
+        <metadataRev>557d8703-f90f-42b0-befa-0100cae412c9</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="522710d1-5346-4be2-9189-d352e7c259a9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="49e7ef40-7788-4f96-ba2f-556a0d94dd70">Mateřská škola XY</string>
+            </items>
+        </part>
+        <part partUuid="72c27683-750c-4b2f-b3a9-c038d8e9b4ea" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f00d1020-9d0d-4940-b3f4-70a91df8dfba">MŠ XY</string>
+            </items>
+        </part>
+        <part partUuid="0b40c7d0-dd1a-4fd4-9f6b-e3a2fb0b229c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="1e1b6ab2-dabc-44f2-bcc2-e4b0258e7f2b">Kinderheim XY / Kindergarten XY</string>
+            </items>
+        </part>
+        <part partUuid="fb9ca3df-76fb-45c6-ba37-9b8cc2ac8378" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="8ea6f8b6-ed72-4959-8485-07bb79c0f019"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90200" type="ZP_PRIL14_SKTEMAT" uuid="dd75456a-d326-405f-b12e-bac750527f6a"/>
+                <string type="BRIEF_DESC" uuid="ecbdb38b-77e3-4b06-94bd-4cbc74fd5457">předškolní vzdělávací zařízení</string>
+                <string type="ZP_PRIL14_NOTE" uuid="06825842-4c41-4f8b-9864-f2322440d529">také opatrovny, mateřské školy při nemocnicích, podnicích, lesní apod., mimo zvláštních pro postižené apod.</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="cdcc1093-67ba-4f1c-8df9-215de55f4941">mateřské školy (korporace), případně druhy MŠ
+veřejnoprávní školy (případně jejich druh), podnikové školy, soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace
+příspěvkové organizace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="30679144-8bad-4aab-82b0-3865352af94f">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+    </parts>
+</entity>

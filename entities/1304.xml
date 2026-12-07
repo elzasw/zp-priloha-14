@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1304" entityType="CLUB" entityUuid="2a0d6627-f16e-4c43-9746-73dfc7ad473f" state="ERS_APPROVED">
+    <revision>
+        <rev>d654a892-4c27-4fee-9294-b8b0f6a997e9</rev>
+        <metadataRev>d4145967-5aff-4264-b532-54f51de86567</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="8dc7a6ad-63ce-4b06-b758-a802c39fa0b1" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="1ddb9ae0-0079-437f-98b3-712a9b3accdf">Komitét pro ‹specifikace›</string>
+            </items>
+        </part>
+        <part partUuid="86482a14-794a-4d42-9314-958438ceb8e8" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="011204d8-383d-41a0-af83-d41d6328f5d1"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_201200" type="ZP_PRIL14_SKTEMAT" uuid="647ee9be-9186-4e9b-9911-821931f11728"/>
+                <string type="BRIEF_DESC" uuid="5929f837-295e-4165-be27-04025f048210">místní zájmové sdružení pro podporu konkrétního záměru</string>
+                <string type="ZP_PRIL14_NOTE" uuid="2a0a690b-633b-4d51-a0cd-690f6b6860c4">postavení pomníku, uctění památky, umožnění studia, postavení dráhy apod. (vyjma školských)</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="92944564-1305-4d75-a19d-2d456896e825">hospodářská sdružení + sdružení pro dopravní výstavbu, případně jejich druhy (pro stavbu železnic, silnic)
+korporace podle územní působnosti, např. místní, oblastní korporace
+výbory, případně jejich druhy
+veřejnoprávní korporace, případně jejich druhy</string>
+            </items>
+        </part>
+        <part partUuid="d35c3adc-b1d7-4a67-9293-5d01b8cb17be" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="283d1431-8b02-4749-92e4-a42093b708b8">
+                    <entityRef entityUuid="cedc66dc-8791-474f-bd11-5ce9e85ef9aa"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c715538e-d604-409f-b85a-80317ff0e684" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0bb7eba6-2108-44fc-83b7-77519618b129">
+                    <entityRef entityUuid="74654d7b-34ca-45b8-96eb-0c257596b382"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1da57083-5aea-4503-8f15-e328de9ac919" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c18b986d-3b27-4967-9572-0f9928fc6368">
+                    <entityRef entityUuid="341909dd-53cf-408c-8aa7-6fa182b0ab7c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5b73a296-e720-49ba-98c5-cff3ea624bb0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e9a29d56-71a4-403a-9abe-a3a1ddb2c066">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1373" entityType="CLUB" entityUuid="f4056b79-c5e8-44f7-a8c9-33ffd471cd96" state="ERS_APPROVED">
+    <revision>
+        <rev>09f49860-29a5-4083-8011-91de53b1bd35</rev>
+        <metadataRev>6b75d909-ad7a-4a23-b0fa-46fc26093cc1</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="a168b019-eb87-4c44-996e-b54c3bffd505" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0a86fe9c-cbc4-459b-aca2-adb707c91377">Svaz osvobozených politických vězňů</string>
+                <string type="NM_MINOR" uuid="edea6e64-fab0-465a-b669-a8a78076ca4c">Okresní výbor XY</string>
+            </items>
+        </part>
+        <part partUuid="c5b739d9-22ac-4b55-a302-38b08b30aa28" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="36e3c792-41c0-4fdc-91ee-d2eafbcf0973">OV SOPV XY</string>
+            </items>
+        </part>
+        <part partUuid="1730e93a-5ba8-441a-8b17-8a2ec125beaa" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b546acff-9d60-4bf5-8598-a1d8fdefbd86">Svaz bojovníků za svobodu</string>
+            </items>
+        </part>
+        <part partUuid="06360e76-2bb9-4f7e-b581-f5907c58f3c6" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="6a65f339-0ce5-47a2-9a3e-9056d2911073"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_210600" type="ZP_PRIL14_SKTEMAT" uuid="91a36fbb-8f65-4b7d-848d-f486a1de0f98"/>
+                <string type="BRIEF_DESC" uuid="c97eaced-a786-49d0-a747-4dd044a17a13">regionální řídící orgán sdružení politických vězňů</string>
+                <string type="ZP_PRIL14_CHRO" uuid="449611e9-4a33-441f-aa96-7c2b77ee700d">1945-1948</string>
+            </items>
+        </part>
+        <part partUuid="3e426bbd-46d8-46ff-ad5c-7ed6ba05e314" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0cb05b19-60e7-4dc2-8a65-72198d1e678d">
+                    <entityRef entityUuid="e6836a38-eba1-4ef5-a21d-1dd58ec3cc2b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="411a27aa-cc0d-4ba1-801e-0ad57022d534" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ce3cfe2b-261a-4d74-8022-d436fd8070c5">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b26261e1-b6d7-44b0-b6b6-a1fa1eee83fb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="53698778-5374-46e4-89bd-9297672b49a6">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e0c5efd5-b747-47e0-8945-255935cf9f86" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="15a1059a-e320-45f2-95ca-4a68ddd7c1c3">
+                    <entityRef entityUuid="99ff3412-d649-4ce9-96dd-707ed6a5948c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="45a0c473-16ee-4d4b-aa16-b9468ff5eda6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7f43c773-8171-4f97-88da-e539dc80c6a1">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ceea8873-f3c2-4e3f-aac2-c7ee66fae144" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a9bc871b-2221-4149-9c5c-c76a4bd4c6f7">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="908" entityType="HEALTH_AND_EDU" entityUuid="28e53697-f657-4184-a35b-1eb2cf697ec0" state="ERS_APPROVED">
+    <revision>
+        <rev>5e0ef81c-0d26-4522-ae83-f3afbfe4f427</rev>
+        <metadataRev>597f3384-682f-49e3-b3fd-712d30d0ea5f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="7652f0e2-3249-4568-8056-483e2dcc0fd7" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0599c2be-cdc8-4413-b4a9-ad743e35afe5">Ortsausschuss für Jugendfürsorge XY</string>
+            </items>
+        </part>
+        <part partUuid="1da3d9e1-36fd-4f18-80d8-3304fe90c0c5" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7434b73c-1acc-4854-b16b-b8d371cc1024">Místní péče o mládež XY</string>
+            </items>
+        </part>
+        <part partUuid="489ca386-58a0-4049-ba12-791a66a35f7a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="22316e2a-23b0-4a40-891d-9420715ee707"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160700" type="ZP_PRIL14_SKTEMAT" uuid="f5b89479-03a3-4ae4-8db9-05ea4cae8e00"/>
+                <string type="BRIEF_DESC" uuid="07bc49bf-750e-42c1-8315-fbcd4af32144">korporace pro sociální a právní péči o děti</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="28d1d8a2-7afb-4561-9f31-affcde84be08">veřejnoprávní korporace (případně jejich druhy)</string>
+            </items>
+        </part>
+        <part partUuid="8e8d3947-16de-4d31-b14b-f7ac6e30da1b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="53ffd701-6e3e-4ea0-8dd0-c507307a24cd">
+                    <entityRef entityUuid="b65956d6-d241-417e-b01c-6549a879a95e"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="91d1977d-cd86-4253-a3a0-3f0e59940ada" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d949c146-c569-415c-80ee-d3e5c7215e86">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

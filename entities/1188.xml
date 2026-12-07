@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1188" entityType="COMPANY" entityUuid="44ad4e26-67e7-476c-ad98-63ef4e553fd9" state="ERS_APPROVED">
+    <revision>
+        <rev>44f8ddba-b617-4b8e-a9b5-1f6603650145</rev>
+        <metadataRev>5ea1147d-db5d-4cdd-964e-9f205e138e08</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="f892d784-aa33-4e8a-ac91-54f812a0deae" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="5ba87cde-c85a-4b99-9003-4c3cd5f90485">Meliorační družstvo XY</string>
+            </items>
+        </part>
+        <part partUuid="8e07b85c-76c8-48b6-9875-70f7b82de152" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="16f07924-fce7-42e4-ba6a-d172fd595cd6"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_190600" type="ZP_PRIL14_SKTEMAT" uuid="c02a3e0c-39ee-4499-abac-d42f2a105d5c"/>
+                <string type="BRIEF_DESC" uuid="3d90850f-7c9a-4a2e-8ab9-ad5540f75775">společenstvo založené za účelem regulace toků a meliorace pozemků</string>
+            </items>
+        </part>
+        <part partUuid="2c395b53-14e9-44fc-aa11-7e6039e738a8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3a05dd5f-d418-4fc4-8812-efe7a794c24e">
+                    <entityRef entityUuid="d205a831-209f-4f77-b23a-ac74b3c7899a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="397066a5-951a-45dc-86fd-bc2286481d7c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6196a754-2529-480e-b60f-b5f19f9edf8c">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ade9df3f-cbcb-4808-bcc8-bb2379069d98" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="55e45ada-14ec-42a2-9434-8ecda5dd315b">
+                    <entityRef entityUuid="f27a11b7-ad92-403b-a0ba-9171d580fd9a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

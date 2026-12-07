@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="889" entityType="HEALTH_AND_EDU" entityUuid="e25bd41b-c9c7-4eed-b83a-07f5196d7118" state="ERS_APPROVED">
+    <revision>
+        <rev>269455be-d78a-4f50-8e27-4744f5c9d436</rev>
+        <metadataRev>fe6534ec-be70-4120-beb1-1b41eac39c67</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="6d981a54-5291-4a91-b4ce-63dac67707e1" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3dcc9a6c-8077-4b0b-98f6-6fecb9c30b2b">Baráková kolonie AB XY</string>
+            </items>
+        </part>
+        <part partUuid="794c4b04-e257-4cf5-921f-3ec3f254d8ce" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="26dd1cee-8ebc-49f2-bd83-8a40cdb982f4"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160500" type="ZP_PRIL14_SKTEMAT" uuid="a01ffb8d-0b08-4469-9bc6-e037214f2a00"/>
+                <string type="BRIEF_DESC" uuid="fca22b90-37f0-4edd-98b1-2fddabc96e2f">zařízení nouzové sociální péče</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="743aed1a-09ea-4cfc-ac7d-511c547d9ff2">uprchlický tábor</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="e4a22a0e-7fa2-46f7-b9b3-b236242e9fcb">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="c99f6c07-db87-450f-bb99-a416a776dbf2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a11cda7b-3047-4aba-be1e-8ad35e8d4547">
+                    <entityRef entityUuid="79e09039-0293-42d4-b97e-16d228718447"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

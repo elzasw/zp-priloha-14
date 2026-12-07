@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="569" entityType="PUBLIC_ADMINISTRATION" entityUuid="7412de9b-b3f1-4f8c-9572-77660a69f96c" state="ERS_APPROVED">
+    <revision>
+        <rev>0311b734-e0d9-45ce-b609-ad7f22acc0f4</rev>
+        <metadataRev>488b1bd5-96dc-40bd-ae1c-5ef400ab1783</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="bc6c03e2-7a02-4abd-889c-fbcec749c5de" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2954e471-04ef-4ac4-8e2e-6bdf401c8023">Distriktsschulrat XY</string>
+            </items>
+        </part>
+        <part partUuid="098f0335-3cd7-4acb-b048-416848790d80" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7157beac-e14c-4a2e-bdbb-75d97bf3f2e5">ÚŠR XY</string>
+            </items>
+        </part>
+        <part partUuid="15b7f90e-8c83-46ef-bee2-3c73c5b22422" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="683c6149-b991-418c-8da8-aa26ad57808c">Újezdní školní rada XY</string>
+            </items>
+        </part>
+        <part partUuid="9f85c6f3-921d-4635-a6a3-e6fadc2fe125" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="be2c9fd7-1e33-4ca6-b886-235afdc7dbb4"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_90100" type="ZP_PRIL14_SKTEMAT" uuid="e96148e0-da9d-4283-ac98-c0b9e76a49f6"/>
+                <string type="BRIEF_DESC" uuid="76822999-651a-4eab-991f-7a8929c5f848">regionální orgán školské správy</string>
+                <string type="ZP_PRIL14_CHRO" uuid="39a633e4-ab46-444b-8a76-5781f57383e7">1936-1938, na území protektorátu do roku 1943</string>
+                <string type="ZP_PRIL14_NOTE" uuid="51a22976-5208-4be8-9365-32b290cef9b4">pro újezdní měšťanské školy</string>
+            </items>
+        </part>
+        <part partUuid="c7bbd678-c85f-47bb-b06e-437d0d291676" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a4835510-0caa-4751-9721-f9f4de47bb85">
+                    <entityRef entityUuid="37f1471e-59ba-4a38-a98e-d00fec334b07"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b99c44a3-aa36-4356-b3ee-616d99c8a76d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="14859f04-9f35-498a-bdbf-6054671f45cf">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2fe2dc16-0ba9-4c8e-9953-6ad38ae5b8d7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="668c04d7-e2bd-4a3c-93d7-61c83b55f036">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c640b4bc-4104-4590-a02e-7339fa527a52" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a4d4db5f-20c7-4202-8bc8-8e4360c331e9">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

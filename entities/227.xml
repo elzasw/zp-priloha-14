@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="227" entityType="PUBLIC_ADMINISTRATION" entityUuid="d64a9631-b4f2-47b3-ab74-8e11464466bf" state="ERS_APPROVED">
+    <revision>
+        <rev>97ca59d5-a55c-495f-a57f-65ce06d6050b</rev>
+        <metadataRev>44ed036b-2195-42bc-9df0-e7732dd183aa</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="c2a11975-6739-41df-a54e-fb453f8645b1" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b317f244-b99c-4f36-8cf5-6c1250e0f749">Oberbürgermeister der Stadt XY</string>
+            </items>
+        </part>
+        <part partUuid="0c95f1ef-3971-4d18-93de-7d685a36c38f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7b790c1b-76ef-4d9c-baa7-95e41ee93bc0">Úřad vrchního starosty města XY</string>
+            </items>
+        </part>
+        <part partUuid="9100462c-18c7-473c-924d-5e72f72368e3" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="c0cdf49e-f259-4354-a36b-d1813b6049f7"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_40300" type="ZP_PRIL14_SKTEMAT" uuid="e111a666-c229-4b08-9d4e-29b210b884ce"/>
+                <string type="BRIEF_DESC" uuid="bce0d6fd-af15-42db-a90c-2ef8766364ff">úřad komunální samosprávy a přenesené státní správy městského okresu</string>
+                <string type="ZP_PRIL14_CHRO" uuid="457762d1-0410-432b-b822-653ac6c23ccd">1939-1945</string>
+                <string type="ZP_PRIL14_NOTE" uuid="fa8af5fe-3647-4923-a598-fa3e57a92b7b">správní orgán pro městské okresy na základě Nařízení o členění Říšské župy Sudety na městské a venkovské okresy z 29. 4. 1939</string>
+            </items>
+        </part>
+        <part partUuid="3ec51a0e-ff18-46d5-b9f7-79cf5686ae0b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4e4025ad-676a-4b83-9982-9309145f3428">
+                    <entityRef entityUuid="f11d8f4d-fb36-41a4-af79-c60ca6ab27cd"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5da23746-3d7d-4ae2-baf4-f63aeaec445c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8e3812d2-3388-4d4e-9ec9-e9345ed9db41">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b0927b8a-c52d-4d91-91b2-9b48c7c7cec2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c89c43fa-293e-4da8-8bb6-fc95c51744b3">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6e98b5ff-8169-4f0e-8359-2e359bfcb3b6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e82c84c5-160d-498d-9b7b-943ce73b6553">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

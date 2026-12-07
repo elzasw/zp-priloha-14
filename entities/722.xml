@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="722" entityType="COMPANY" entityUuid="316583d0-9fbb-4eb3-bc46-ad8e37e777cb" state="ERS_APPROVED">
+    <revision>
+        <rev>7b60da62-3d4b-4e6a-8cf9-a1beb6cd70b1</rev>
+        <metadataRev>3fb69887-1e87-4135-9f19-792b9475e1b8</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="1edddf87-7fa9-44fb-919c-2578ea5ca349" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="15d23263-bb3b-4198-9b9c-72c4c77f18b1">Labská paroplavební společnost, o. p. s.</string>
+            </items>
+        </part>
+        <part partUuid="a050c85b-bd63-4b96-8a95-1b9c94706b99" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d99dfb9f-2798-44be-88cf-9f1c3a00d233">LABSKÁ PAROPLAVEBNÍ SPOLEČNOST, o. p. s. v likvidaci</string>
+            </items>
+        </part>
+        <part partUuid="9f8f9038-c081-47b8-860c-97cec277dbac" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="99bcd23b-dead-4b31-9120-e92569d3d4f0"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_100240" type="ZP_PRIL14_SKTEMAT" uuid="d71b638f-604e-4326-b8a0-977ed31b024d"/>
+                <string type="BRIEF_DESC" uuid="a467b10a-c264-4f95-8558-f685ff07969a">provozovatel lodní dopravy</string>
+            </items>
+        </part>
+        <part partUuid="8869c934-19d7-4ac3-8f54-c1ae0ca74599" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5223a7e8-b54b-4da3-8903-99b9c4fef598">
+                    <entityRef entityUuid="422a3ad6-5d7f-4834-a38f-529681edd02c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="03197d45-d1b0-481b-834d-6e7880974176" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="beee2d4b-60a7-450a-a552-498175618f7b">
+                    <entityRef entityUuid="68157e0c-bec3-4b3d-b5db-aed3a59fd289"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="91cdfcb6-1f4b-4f89-ae8f-1613ef076af7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c5f04c01-51d4-4ea0-9b86-8a79c8ef2cfd">
+                    <entityRef entityUuid="7df6b3c7-267a-4a5d-a861-66cd2e3c1146"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="87aa6122-2c43-4583-a2fc-85bd8a3d583d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a0cf0a68-4832-40ab-8981-6c2bace2ae7a">
+                    <entityRef entityUuid="1fd0d4b8-97b1-4e96-8972-b256c26af611"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

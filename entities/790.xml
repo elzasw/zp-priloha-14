@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="790" entityType="COMPANY" entityUuid="fc5f4c7e-b3c2-4a69-b0fb-c3db9d0df74f" state="ERS_APPROVED">
+    <revision>
+        <rev>068018f7-8085-4cee-a8d3-dfc59e101635</rev>
+        <metadataRev>b72b23e3-877e-4a3f-8f6d-ca0ebb7c677f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="26afa5cb-5e54-4e5a-8a7a-aedb9aa47fe7" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="2186c2cc-68ea-43a9-94bb-5cbad30261c0">Lihovar XY</string>
+            </items>
+        </part>
+        <part partUuid="78a6fb95-0076-46b6-91c8-532908753b52" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="83f8479d-5661-4f69-b42d-4e962a9ec8d9"/>
+                <string type="BRIEF_DESC" uuid="8b05f7e7-5f29-4f27-8bbe-52b7ffcdb055">výrobní podnik v oblasti lihovarnictví</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="22a68582-5f58-4c1b-a257-b629e4e6294f">soukromé podniky, případně další druhy podniků (státní ad.)</string>
+            </items>
+        </part>
+        <part partUuid="0fd01c94-6c09-4d86-b1fe-e00b72e7b0c6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="350c0295-cb86-4c0d-90b3-ce1f9f3561f1">
+                    <entityRef entityUuid="29f33dc6-6c8f-4367-876e-46d58bede174"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9d51ca5e-8e72-4031-873b-4be350a8fd10" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="234364c9-34d2-427c-b95c-df8e54d5fb52">
+                    <entityRef entityUuid="8ca1f197-c07a-4134-9efc-943ffe4b2e5e"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

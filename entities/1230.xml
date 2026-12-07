@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1230" entityType="CLUB" entityUuid="ed43c974-6300-4199-ae11-835f3ea0cd1a" state="ERS_APPROVED">
+    <revision>
+        <rev>2a040cb4-83b4-4782-a68a-3dc4d499c95f</rev>
+        <metadataRev>ea2a4236-ad9a-45e2-9b5c-f6ad4209c420</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="ab008090-02a3-42bb-a910-daaaa94b15c0" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9ccf5dbe-81ee-47bc-b999-bdaa3529f07c">Young Men's Christian Association XY</string>
+            </items>
+        </part>
+        <part partUuid="6f1cadd3-efbd-4ac1-9664-eb98d0b31d01" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9b2501bc-83f4-4885-927a-92fafb25b8ca">YMCA XY</string>
+            </items>
+        </part>
+        <part partUuid="f3fdaca0-4d72-4f25-acb3-c122752339af" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="cfcb3a92-59a3-4852-bb27-befe75279963">Křesťanské sdružení mladých mužů XY</string>
+            </items>
+        </part>
+        <part partUuid="32462faa-de03-411c-91b0-232545a95f69" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="54b4efee-87fd-4417-9de4-caf8b0af6f6e"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_200300" type="ZP_PRIL14_SKTEMAT" uuid="ef1d0d85-7db0-4cb5-9fdc-add5fef7f134"/>
+                <string type="BRIEF_DESC" uuid="60f6f37b-8eb0-448f-b656-56acc7c58782">místní organizace zájmového mládežnického sdružení</string>
+                <string type="ZP_PRIL14_CHRO" uuid="4204446c-971d-40ff-aa75-cb6a5316fa2c">-1951</string>
+                <string type="ZP_PRIL14_TS_NOTE" uuid="2054f28c-6a1d-4d37-a2ba-2d7884298c32">nutno též TS 201000 a 200402</string>
+            </items>
+        </part>
+        <part partUuid="588a707e-8a8c-42b4-96e8-6fc78eca0eff" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="40fa04ee-3c17-44a7-ae64-378c642b0e90">
+                    <entityRef entityUuid="07264a9b-2a9a-4efb-8564-2ee3e6ba63c9"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e4a82f7c-f7fb-4aab-b707-bc5579edaf71" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="112063ad-8eea-442c-bc6c-540bc7f1f2a1">
+                    <entityRef entityUuid="0edd2e57-0139-4042-aed3-357b86b3f4d7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="85be993c-fbf9-4247-969e-a6b55cdbd721" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="17d936d6-f67f-47a0-9ad1-bbf8a40cfe6a">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a68f08b0-2f1c-4d3c-9593-b0c3f9513992" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="515cc75c-0f9e-49c6-8b81-2bc816a57748">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="cda288cc-a27c-4725-ae6c-77bf39608eb2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="daabef89-547f-4be0-8177-e80098077256">
+                    <entityRef entityUuid="3b9073ae-0a33-42f9-a835-27a45810a589"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="13e7adb1-888b-4cd9-bb13-29af66235a7d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3efcea19-487a-40b5-9ee2-5658918eee63">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

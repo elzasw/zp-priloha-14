@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="677" entityType="HEALTH_AND_EDU" entityUuid="cdabdbb0-e0dc-43b5-a6f2-0d59aa7dd40f" state="ERS_APPROVED">
+    <revision>
+        <rev>c132ed70-64d7-4b6d-b2f8-001e5c426f62</rev>
+        <metadataRev>82f2958d-f6d5-4613-b668-a7c2f846eb23</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="26f3deb6-6db1-4d94-8f3e-af8ec57a06a8" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="466d64f7-9e8b-4e5b-81e6-225120295f92">Základní odborná škola XY</string>
+            </items>
+        </part>
+        <part partUuid="070d15ac-0cd4-4cbc-9451-cf0d528e0921" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="1feb1255-65ee-48f9-a33f-8ce71d5d5b28"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_91000" type="ZP_PRIL14_SKTEMAT" uuid="71664f04-c7f8-479b-8f89-2f86b647936d"/>
+                <string type="BRIEF_DESC" uuid="20dde729-808f-4127-9810-9616e1589e25">škola odborného vzdělávání</string>
+                <string type="ZP_PRIL14_NOTE" uuid="e10beb2b-7ee7-41ad-aa85-d29f38d08b88">zemědělská, rolnická, hospodářská, lesnická, truhlářská, textilní ad.</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="4eab3607-2842-4d7b-99f8-150a61ea4c39">obor a zaměření - např. zemědělské školy (korporace)
+veřejnoprávní školy (případně jejich druh), podnikové školy, soukromé školy
+veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace
+příspěvkové organizace (případně jejich druh)</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="fae37ef5-9504-4b92-92d5-56bb7a666dc5">úřady (korporace veřejné správy)</string>
+            </items>
+        </part>
+        <part partUuid="c9b05862-7680-4d4b-8193-301999462e43" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="208ea1f5-bba0-47f3-9891-9af85dbad06e">
+                    <entityRef entityUuid="ce542e0c-9464-445a-8823-e6b347aa1121"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

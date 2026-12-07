@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1461" entityType="CLUB" entityUuid="ea426125-f1ad-498d-a12e-a3ef44e88a49" state="ERS_APPROVED">
+    <revision>
+        <rev>65aafa74-b5fa-4d4c-b4ff-734d6456ce72</rev>
+        <metadataRev>00c0cb60-cbe8-476e-8c42-7489b64f8ddb</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="62f03d34-15ef-4cdc-8edb-a051d9e66723" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ecfc6df3-ef20-4698-bbeb-89ac42f033f7">Junák – český skaut</string>
+                <string type="NM_MINOR" uuid="d151ed1f-2bb2-4afe-a6b1-72eccfd1a64f">Kraj XY</string>
+            </items>
+        </part>
+        <part partUuid="b08673a8-2c27-48ef-ad44-d892d0bde95e" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="ca60d686-e5bd-4c56-b38c-58c444ffa2a1"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_220100" type="ZP_PRIL14_SKTEMAT" uuid="7b9bf612-2c0e-4d00-9c07-b2180ff9ed5a"/>
+                <string type="BRIEF_DESC" uuid="abaa63ab-6033-4559-87a9-44965c5db817">regionální řídící orgán zájmového mládežnického sdružení</string>
+                <string type="ZP_PRIL14_CHRO" uuid="f77e97a5-cf1a-4c64-97d1-240ad89433ae">1990-</string>
+            </items>
+        </part>
+        <part partUuid="e514c94c-537a-40b6-a5f0-bcc035bf514d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4f89b38f-9077-4290-9144-1c336e9e4ec5">
+                    <entityRef entityUuid="07264a9b-2a9a-4efb-8564-2ee3e6ba63c9"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b6e8b002-93ba-41ab-b172-8a57b6fe043d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d71e0c4c-d322-484f-98c7-83dabdb4c1b0">
+                    <entityRef entityUuid="6bd3da1a-629f-48a3-94ca-30f4c789451d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3bde76f0-bb6a-4ca2-a747-0fc8548be42e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="add85937-74d2-4ea8-a044-319a8c2d51fa">
+                    <entityRef entityUuid="0edd2e57-0139-4042-aed3-357b86b3f4d7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a87cbb95-cc5f-4596-ba73-7b97454c6550" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="52ce1e9d-26ac-4966-afcb-678b62c2d169">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5f6ad1da-c4d9-43cc-9527-ae8b4fe02ff7" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="45406cff-9cfc-466f-a6a9-f9cbbfc9714e">
+                    <entityRef entityUuid="cdcf07e8-97fd-4840-9e05-9f80962823e3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="cbc49964-89d6-4559-9056-1bc71adbd904" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ad4050b9-433e-4236-973c-bab2d3751716">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

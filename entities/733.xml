@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="733" entityType="REGION" entityUuid="d522110d-b494-4b93-b8d1-0835675a1a63" state="ERS_APPROVED">
+    <revision>
+        <rev>6a856cc5-06a2-47bc-aa28-d7b532308e41</rev>
+        <metadataRev>480ab72e-82e4-492b-81fc-ac50ae7d97ee</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="852ca695-4524-43ec-bab2-44864d66b967" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="43326509-febc-4678-9759-15b3a664be26">Gut XY</string>
+            </items>
+        </part>
+        <part partUuid="1e4cf8fd-31f9-4c7e-8711-02beada75079" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="ada8eba6-3cce-4597-9bcf-6d64278b63a8">Velkostatek XY</string>
+            </items>
+        </part>
+        <part partUuid="e11f16ed-17eb-4e38-bbdb-57319b37c45c" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="d85f46ba-43c6-4758-99ef-922c41b15ae7"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_130000" type="ZP_PRIL14_SKTEMAT" uuid="443730fc-4f31-4012-a775-2b9940b0401f"/>
+                <string type="BRIEF_DESC" uuid="bb76b4d4-d54b-4eec-afd2-6a984a4b9ead">instituce patrimoniální a hospodářské správy</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="13fef384-36b3-4cf2-ad87-d88662ab50a6">panství</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="f23079ce-65d5-401f-b17f-189e9cba2d6e">veřejnoprávní korporace - do 1850
+patrimoniální správa - do 1850
+úřady (korporace veřejné správy) - do 1850</string>
+            </items>
+        </part>
+        <part partUuid="0eaf4770-27b1-47d8-8711-dd57803b7b09" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bb96e00d-ef43-4203-83bd-68ec01a984b3">
+                    <entityRef entityUuid="5de6abf3-04f9-4abc-b520-02941d36a483"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ff685a44-b52c-4e96-8ad9-54a7e9001147" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="103e9821-02ab-4174-b709-5c10621c673c">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

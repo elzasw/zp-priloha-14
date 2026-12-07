@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="478" entityType="GUILD" entityUuid="b09a726a-3ff4-4ea6-8ea6-ada21cc34025" state="ERS_APPROVED">
+    <revision>
+        <rev>15869ecc-b25f-4618-9ef4-b44181760113</rev>
+        <metadataRev>a4638359-7240-4f90-b9d0-1e26cdca589f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="7f799e6e-f0b2-4839-a1e6-d7ff0b5f6fed" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="43843fef-cf10-4c65-8ef5-4620e2a79bd9">Industrie-und Handelskammer XY</string>
+            </items>
+        </part>
+        <part partUuid="8371d48c-4e45-4000-9788-4d23f3f65315" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="eeaaa3dd-ee21-4859-b08f-4643dd53d2b6">Průmyslová a obchodní komora XY</string>
+            </items>
+        </part>
+        <part partUuid="12b8ca00-4047-4023-95b7-d98ec358ad0a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="66b6df8f-c854-42dc-ba08-1e0753f000f2"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60700" type="ZP_PRIL14_SKTEMAT" uuid="edc52c21-54c8-4c4e-997a-45577ce1d016"/>
+                <string type="BRIEF_DESC" uuid="3b3de4eb-d767-46c1-a8a9-003051615e5d">profesní sdružení podnikatelů</string>
+                <string type="ZP_PRIL14_CHRO" uuid="617676c0-5c67-4de6-9dc4-a6c293f0f5e8">1938-1942</string>
+                <string type="ZP_PRIL14_NOTE" uuid="4285642d-aa60-48a3-8889-02edc5c7cf53">chronologický doplněk se vztahuje ke sdružením na území Říšské župy Sudety</string>
+            </items>
+        </part>
+        <part partUuid="42855733-81a5-4c20-bf99-7b71dc52ff29" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4bb463b4-a583-436d-add1-791cd885b190">
+                    <entityRef entityUuid="a41a40a6-3b33-4cc3-be92-4db9337fdf41"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="fe77ba84-6e31-4522-ba04-2c60ecb46e30" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="50a3ebfc-f59b-4927-ae7d-90d795ff42c9">
+                    <entityRef entityUuid="4e7cdef2-757c-4248-8752-c0623f79f728"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="604c41bd-1169-4e82-8aac-69f9535dba0b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d2496edf-00f0-4e86-b0c8-e92e4cc57a2b">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

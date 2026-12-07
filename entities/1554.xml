@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1554" entityType="CHURCH" entityUuid="d48dcce3-217e-47b2-a3d4-b86e893dc377" state="ERS_APPROVED">
+    <revision>
+        <rev>0161bd37-3c03-48cf-ae86-ff530afbbcfc</rev>
+        <metadataRev>998cb798-5ba6-4911-a0e2-b0d24f2c258c</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="acb312d0-25ac-4236-be26-f731158081a0" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3794c6f4-0ee6-4964-90b0-da2ddd59c25b">Evangelická církev helvetského vyznání</string>
+                <string type="NM_MINOR" uuid="8e045c1d-6604-46b8-854e-0edb5fb4b5fe">Farní sbor XY</string>
+            </items>
+        </part>
+        <part partUuid="0a938143-a537-477f-a000-c95bcc501b7a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c09343bd-ab22-4c92-af7f-13837adc963e">Evangelická církev helvetského vyznání; Evangelische Kirche des Helvetische Bekenntnisses</string>
+                <string type="NM_MINOR" uuid="5004beac-58c9-42cd-b419-c919c5822790">Farní úřad XY; Filialgemeinde XY</string>
+            </items>
+        </part>
+        <part partUuid="a18dcd44-34b2-4672-ab94-6208961d6ab0" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="04a24f20-33e8-4e77-b519-880413d6e8bf"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250800" type="ZP_PRIL14_SKTEMAT" uuid="dd9e210f-6d0d-44b6-8d45-5709f833955e"/>
+                <string type="BRIEF_DESC" uuid="aaf9649d-36aa-476f-a87b-f3b36fa423ce">místní organizační jednotka církve</string>
+                <string type="ZP_PRIL14_NOTE" uuid="5382ae9f-25a2-4c06-8c2f-1cb196249106">českojazyčné sbory před vznikem Českobratrské církve evangelické (1918)</string>
+            </items>
+        </part>
+        <part partUuid="38d2dcea-bd55-4dad-b1b1-44a99e61a5cf" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8d864b04-761c-4994-9693-51f9072b7dc5">
+                    <entityRef entityUuid="d62a2b98-d3f4-4eb4-a134-8157f44dbbaa"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4ed9cd65-1769-4cf7-9d68-404929269d38" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b64d5dc9-ffe3-4c9b-97f3-c701459d1673">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="fcf71eb5-e821-43b2-b2d3-7722832ade85" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6353941d-3852-47ce-8243-fdd72bea258b">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f036f0b2-d33b-4908-9159-559b2c33f0e6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="686739f8-ddbf-42f1-909a-042efe46cae5">
+                    <entityRef entityUuid="74783457-859a-46fc-9d98-9dfb332ddb26"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8f5b24fc-2357-4d99-bb2a-e38c42e15979" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1b7b58d6-71dc-4522-bfb3-1ee9282a3998">
+                    <entityRef entityUuid="9fe9d725-19ed-466f-81de-3677efd50dab"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

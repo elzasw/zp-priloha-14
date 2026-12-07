@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="713" entityType="COMPANY" entityUuid="ff6471ad-c66c-4ddb-8c42-21549098d0de" state="ERS_APPROVED">
+    <revision>
+        <rev>ac0737ad-0011-4173-9abe-adc6737eb5ce</rev>
+        <metadataRev>8df0a64a-f680-41b5-b584-ef497f8eba7b</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="81ada58f-7c47-47f9-b7d6-3570ae5547cc" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="fea4060f-8a06-4ccc-ba0a-76c1ce6c5fa8">Agrodos s.r.o.</string>
+            </items>
+        </part>
+        <part partUuid="95b5361f-f755-4d89-a011-da42dda7dce5" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="40dbb997-2ca2-49fc-a4bf-8a5b9e69c605"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_100200" type="ZP_PRIL14_SKTEMAT" uuid="4c889a34-8a2a-43e7-968a-a492a2591464"/>
+                <string type="BRIEF_DESC" uuid="4225db13-7ff8-4e90-b488-4c80bfb84b60">prodejce a poskytovatel zemědělské techniky a služeb</string>
+            </items>
+        </part>
+        <part partUuid="19ba3c8c-9b53-400b-9b36-e9c1ef66cb76" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="41c2594e-2e1d-47b7-b6e0-ad15e4d2cbab">
+                    <entityRef entityUuid="e451c718-e517-4de7-abab-f474c1e93d7b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="bcf37e4d-cc8a-4716-acb9-1b9034c2c587" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="04263376-177e-49b6-8a65-9aeba8950bdb">
+                    <entityRef entityUuid="dd986be1-bac0-47c2-937e-d54ed4d2c8cc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="85c55486-ce04-4097-adf9-aedf935d0bfe" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="439e6cd9-a768-475a-8b14-97ebb08f10f6">
+                    <entityRef entityUuid="f67740bf-8a8e-41c0-9dd5-5467f809f845"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8a54f906-09ea-4f56-a29d-2d57900f1048" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9e2e92f3-6c21-42bf-a6bb-ea596a871341">
+                    <entityRef entityUuid="65ff2e62-1398-4cdc-867a-890d1574922e"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="adb71cfe-cd10-410c-8879-6d4bed381990" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="746d48e2-996b-4b3c-9c30-c06b62e43020">
+                    <entityRef entityUuid="826334d1-4db2-436e-a7e9-76a3fc75ed60"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

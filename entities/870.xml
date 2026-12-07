@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="870" entityType="HEALTH_AND_EDU" entityUuid="4f3f3168-63c8-4b60-96dd-3123526fc768" state="ERS_APPROVED">
+    <revision>
+        <rev>a0dcdde9-e258-47e9-ae00-f9a3d42f95c4</rev>
+        <metadataRev>27599e7b-a845-4d58-8784-b9a6989ab57b</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="f3c79ec0-9bed-4ac3-b511-43378ba83d47" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="87b939ed-eb5d-42ee-b9f3-c35e6104b429">Waisenhaus XY</string>
+            </items>
+        </part>
+        <part partUuid="272a1d46-a5aa-4c2e-8178-823f42d1fc14" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f6824191-c9a3-40fa-8b62-d62bcd35e696">Sirotčinec XY</string>
+            </items>
+        </part>
+        <part partUuid="20e89c00-6943-4b76-95a7-90861c231447" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="e7bb6a51-f92c-4fbf-802e-68fbcc59364a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160500" type="ZP_PRIL14_SKTEMAT" uuid="c2ff9363-1b05-4d8c-b425-06b6337c9221"/>
+                <string type="BRIEF_DESC" uuid="00d3d615-ec5f-49ca-9dbd-56677939ad50">zařízení pro výchovu a péči o děti</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="a754dc6c-6b8a-47ba-b979-5e3a8b890423">zemské, okresní korporace
+veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="9667ed68-77a8-4493-b964-5f17ad9de9f0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1f8b0566-1944-4a0f-8b4a-bfd72e856630">
+                    <entityRef entityUuid="3171cb1c-f998-4498-9d0c-e5e6bb3037f4"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

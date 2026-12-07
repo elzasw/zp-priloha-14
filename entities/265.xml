@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="265" entityType="ORGANIZATION" entityUuid="cd92e643-866e-4544-89bc-9644e144b283" state="ERS_APPROVED">
+    <revision>
+        <rev>716fc4a8-a429-424c-a653-16d8cf0a7762</rev>
+        <metadataRev>b84a2eb8-53df-491a-a123-e3b3cb453977</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="8a10aa3c-da97-408f-bd86-73a4fc1e7249" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d81a59c0-a422-4c59-81de-fc512b869ae6">Společenství obcí ‹doplnit›</string>
+            </items>
+        </part>
+        <part partUuid="64a9f6de-33e6-4ff0-ba43-9b754cc0bb8a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="5d9d18a2-f2c8-43b4-857c-dc04a6110b63"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_40630" type="ZP_PRIL14_SKTEMAT" uuid="0f7a801a-7bed-4542-8ab5-2f0f72963caf"/>
+                <string type="BRIEF_DESC" uuid="ed40a727-7f3c-41c6-9de7-185f0f7ffd3c">regionální sdružení obcí</string>
+            </items>
+        </part>
+        <part partUuid="9afaffd1-86fd-4cf0-8626-b5de174429f0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ce5b3830-62e3-4a55-91a4-c9b926f6fd9d">
+                    <entityRef entityUuid="d1934d3d-be2e-4568-b078-b76f35bb8722"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8687685a-3319-4e82-b79c-c9d5fa29a810" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e3a7a05f-39bb-4efa-a4ef-615271670e89">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="808" entityType="COMPANY" entityUuid="79bf05a0-29fb-4c65-8b13-cc9e626492ad" state="ERS_APPROVED">
+    <revision>
+        <rev>6476dff4-9718-426b-baf2-d78883ae4949</rev>
+        <metadataRev>4f231b1b-8a84-4b7f-9c97-154fe6b29c2f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="bbcde092-f4ad-4aee-85cb-2c371acb63af" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8b46a1dd-7789-4f60-bf91-376eee93609d">Pojišťovna XY</string>
+            </items>
+        </part>
+        <part partUuid="1dc96bfa-a5e5-43fb-a613-74d43e730e72" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="2962065b-2773-45c5-880a-2ab7b626656b"/>
+                <string type="BRIEF_DESC" uuid="9bc0c441-180f-455c-bc7e-cc833686263d">finanční instituce poskytující pojištění</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="e3164ea9-1914-4d0f-b605-6029e77604ce">vzájemná pojišťovna</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="c9d99276-e952-4d88-9de6-52aaee4cfb13">pojišťovny (korporace), případně jejich druhy</string>
+            </items>
+        </part>
+        <part partUuid="da50f497-3b4c-47b8-aeb4-4b431ed68609" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ca3cc04f-f50b-424a-8b05-dd133ad3a38e">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="387820cc-f458-42ac-811b-d1b3b0d79332" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ba30ea53-9386-4706-aaa6-ac3dcc4d3f37">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

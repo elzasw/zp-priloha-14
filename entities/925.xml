@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="925" entityType="CLUB" entityUuid="ed74f801-1c91-470e-82eb-c71eea6b980e" state="ERS_APPROVED">
+    <revision>
+        <rev>4516d33b-a2f1-431c-88fa-d8786a797d6c</rev>
+        <metadataRev>0141048a-ec31-41c8-af0f-35daf3521bb5</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="f31d846b-0bf0-430a-9daa-763abe33487d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="1f533cf7-b69d-423c-a965-8f5f230a893a">Zemědělská nemocenská pokladna XY</string>
+            </items>
+        </part>
+        <part partUuid="6f3d3360-804a-4945-bfbe-9d32e35cf270" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="58f0197a-4f25-472f-a1bd-a5ee8b5d87af"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_170200" type="ZP_PRIL14_SKTEMAT" uuid="bd9f27ef-341d-43d3-a3ce-0bfd9b227591"/>
+                <string type="BRIEF_DESC" uuid="debbef09-a1fd-403d-87dd-cf3ea1b2074e">oborový orgán poskytující nemocenské a zdravotní pojištění</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="15782023-64d2-4915-9a91-23b58fff3c1c">veřejnoprávní korporace (případně jejich druhy)</string>
+            </items>
+        </part>
+        <part partUuid="dee9c5a3-5f40-42bd-bfca-3a842e9aa54b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6730301e-8297-42b1-b2ae-51265b44d558">
+                    <entityRef entityUuid="c8e6d0f4-89bb-44f9-891e-dc2c7b1abb90"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="be48325f-bbbe-4830-9ab6-8dd4b3737837" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="21cc2f4c-2d0d-4bef-8b71-c79b7dcc51ac">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

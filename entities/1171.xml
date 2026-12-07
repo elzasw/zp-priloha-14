@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1171" entityType="COMPANY" entityUuid="a565906b-ec89-4b25-904a-dc5eb354cdc1" state="ERS_APPROVED">
+    <revision>
+        <rev>9f2bdbde-f2c2-4240-b55d-332c4cc49694</rev>
+        <metadataRev>3068b846-a50e-4e0d-96b8-ce3e8642ff0a</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="1235bc2d-4516-4cff-85c9-eb3ac0f500a9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="1ec0919e-7882-4aeb-b096-f7072beababf">Jednota družstev</string>
+            </items>
+        </part>
+        <part partUuid="36e2201d-a4e5-472f-addc-67ea9597c0a9" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="6bf5f535-1c14-4776-9403-feb761368679"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_190100" type="ZP_PRIL14_SKTEMAT" uuid="c553a3c2-9233-4d75-a5d0-4aa60a75ca99"/>
+                <string type="BRIEF_DESC" uuid="9ea8fb42-054b-48c0-b01b-f835ce79321d">řídící orgán družstevních organizací</string>
+                <string type="ZP_PRIL14_NOTE" uuid="393a4b65-b292-4daa-a9e2-e08a9afb2037">ústřední, krajská, okresní, zemědělských, stavebních, spotřebních, výrobních, bytových, svépomocných ad.</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="ffb2723f-846b-4b3a-a3f0-ba1e373f555f">družstva (hospodářské korporace), případně jejich druhy
+korporace podle územní působnosti (celostátní, krajské, okresní, obvodní korporace), ústřední správy</string>
+            </items>
+        </part>
+        <part partUuid="87c6b58c-c13d-47a4-89a5-12e422c17468" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9b3cd807-657c-4511-9532-622e1bd4b50b">
+                    <entityRef entityUuid="82d40bd0-ada5-4469-8ed3-62e8fabc2bd3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ea5c8b74-265a-4642-b78f-750ebb6e579c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fdc615d8-d241-4cef-b827-fef2b855b58c">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

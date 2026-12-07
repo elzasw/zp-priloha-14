@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="867" entityType="HEALTH_AND_EDU" entityUuid="28e01a6f-c8bb-4f10-941c-f4848ce17344" state="ERS_APPROVED">
+    <revision>
+        <rev>0dc0f704-ca82-4596-a3e1-008a336a016e</rev>
+        <metadataRev>f2bfc2d1-0432-4b6e-9566-69963367cd50</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="e2482e2f-a04b-43f0-b930-4289a79e614c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3478c2e8-236f-4d04-bc4e-e7fc088e6870">Záchranná služba XY</string>
+            </items>
+        </part>
+        <part partUuid="ff47186e-553b-4dbe-8b5c-7740e22bb8ef" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="a770813a-28cf-4edd-8e45-6bc32ae2d770"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160400" type="ZP_PRIL14_SKTEMAT" uuid="fd64e351-3707-4995-983e-83b6dd0625b8"/>
+                <string type="BRIEF_DESC" uuid="4fd31d6e-6a98-41cf-ba8b-8f56244edae9">zdravotnické zařízení první pomoci</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="89b005fe-cbb7-4b4a-bcd3-00bae1440410">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace
+korporativnost - např. společnosti s ručením omezeným</string>
+            </items>
+        </part>
+        <part partUuid="2b50bfea-fdec-488a-9a8d-cb03a5878977" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5ec48a25-5d6c-49fe-b23e-d1abd11e63b5">
+                    <entityRef entityUuid="1741cfad-df84-44c4-8597-2c99af8bc4d1"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

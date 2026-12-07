@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="402" entityType="GUILD" entityUuid="f92aed8a-4456-4e2c-be38-29321e026aa1" state="ERS_APPROVED">
+    <revision>
+        <rev>2f600707-ed81-4b47-bfa2-9b7907eb57d6</rev>
+        <metadataRev>1dca088f-82ab-4424-9092-c6965f5eaa3c</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="bfef723c-dc4b-4312-8aee-f3fcca05d362" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="624a8be4-765d-443a-a5fc-72d89d541199">Werkluftschutz</string>
+                <string type="NM_MINOR" uuid="d6f0324a-b48b-4c99-96e4-53cc84c23733">Ortsvertrauensstelle XY</string>
+            </items>
+        </part>
+        <part partUuid="180be2f0-098f-4f5b-acb8-a962b48bd442" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="3ad672f6-487d-4316-9a69-0f3f9d6802ae">Závodní protiletecká ochrana</string>
+                <string type="NM_MINOR" uuid="94a487df-2260-4f00-af58-d32fd7051b98">Místní důvěrník XY</string>
+            </items>
+        </part>
+        <part partUuid="044ec54e-b1a2-4236-85f8-a7353ad68a59" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="ee2c94ce-2a48-43b8-be9e-c7424f6ebb9b"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60600" type="ZP_PRIL14_SKTEMAT" uuid="c84a7fc7-6a00-4719-8d9c-973b590cc6ff"/>
+                <string type="BRIEF_DESC" uuid="45c63a11-8ba6-4ed7-b9ce-ca27337252cc">německá okupační organizace zajišťující protileteckou ochranu průmyslových podniků</string>
+            </items>
+        </part>
+        <part partUuid="1d5f5471-7b66-4307-a104-93d21ea00c61" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="cbb53ef3-d003-441d-b088-807e7c6fe193">
+                    <entityRef entityUuid="761d3358-d5b1-4373-9cfe-61902dcbf94b"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c3a75c56-a534-400d-ad0a-c1af175d7a1e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="855b6a03-f500-457d-b5d5-c3fc5a3afbcc">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d6227032-da20-43ec-8f0c-27efb37fa7aa" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c2eb2f3e-9314-4c67-b616-ca587d8e5ecd">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="18833b93-3e8b-448d-b2a5-3ff6d544fa10" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="834ac63b-bd35-409f-bc28-91b0766a7eef">
+                    <entityRef entityUuid="7e2a39f3-a5a8-4970-89bc-649db64cd884"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2d73b092-3dc8-45d5-be82-892f9afd10d9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="59594483-3424-4c7c-85f9-68cad137e17f">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="341650f6-a683-4d8f-adbd-7b280f3f811b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b25b064e-e750-4caf-a745-64835a6a6fe7">
+                    <entityRef entityUuid="a3525d2b-c183-4ebb-ae7e-2ad6c0890c98"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="235" entityType="COMPANY" entityUuid="1694475c-c214-4db7-ba15-993b0255f8c8" state="ERS_APPROVED">
+    <revision>
+        <rev>39e34205-c58f-416c-a243-4d276716480e</rev>
+        <metadataRev>13c579c7-5d79-47ae-9042-521f17982b6f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="13663207-c6db-480e-af82-2d1affbf9859" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="fe016cd4-fb29-4a22-9f25-428bbab1780e">Technické služby města XY, s. r. o.</string>
+            </items>
+        </part>
+        <part partUuid="fa75fe25-eae9-48f1-a0a6-7d6e678ef32b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="65baed56-5998-41f4-b110-58e59d7ccd30"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_40420" type="ZP_PRIL14_SKTEMAT" uuid="c63ce1d3-7ff3-4007-9cf3-99c32a49f9d7"/>
+                <string type="BRIEF_DESC" uuid="7bc22174-0162-406b-be3b-a29c82d439e1">organizace založená za účelem správy obecního majetku</string>
+                <string type="ZP_PRIL14_CHRO" uuid="17083b74-3309-4e18-a743-e1b7a83d2ae8">1990-</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="3d949f34-aa7f-4c1a-a3a9-f41495c64267">obecní korporace</string>
+            </items>
+        </part>
+        <part partUuid="2e4706ff-ad7f-41bb-b2d7-106bb3db8998" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="30fb3691-27ff-4ed9-9709-57e8a046c3bd">
+                    <entityRef entityUuid="6d8653aa-013e-40fd-b5fd-c563b4c512a6"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="054fcdba-8859-498f-bd9d-80dc96c1df64" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c5441b31-203c-4f2d-ad02-6d0e4852ed83">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0fc8535c-48db-4d42-ad23-9fa2d12e16e2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="73e07dbc-a415-4e7f-b224-969b58a2ae73">
+                    <entityRef entityUuid="f67740bf-8a8e-41c0-9dd5-5467f809f845"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3d0730b2-2106-485c-8556-aa036f7fb353" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ac14578c-c800-4dfa-8e2f-c9d75124e58d">
+                    <entityRef entityUuid="ac92232e-26ec-4107-a87f-a60365e64066"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

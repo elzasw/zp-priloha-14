@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="464" entityType="GUILD" entityUuid="ae553b6b-075c-47fd-8ad2-c73f976e2096" state="ERS_APPROVED">
+    <revision>
+        <rev>adc1af0c-798e-4c78-95a8-123bc9a61c24</rev>
+        <metadataRev>1ffdff20-98ca-4904-baa3-e11a1a2a0d8c</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="8046d395-d510-4f7c-bc60-a5ff88cc00ee" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a3333745-ca07-4bf4-942e-7cfacc666f2f">Reichsbund der deutschen Beamten</string>
+                <string type="NM_MINOR" uuid="07bced1b-83b2-4854-a77e-fb82376c9a6b">Vetrauensmann AB</string>
+            </items>
+        </part>
+        <part partUuid="d93c0dab-8b20-4038-83d5-bde63e30039d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9259c846-f968-4bc0-8094-218774b87448">RDB; Říšský svaz německých úředníků</string>
+                <string type="NM_MINOR" uuid="b2de6eb5-0d8b-4acf-a628-df43e97e347b">Vetrauensmann AB; Důvěrník AB</string>
+            </items>
+        </part>
+        <part partUuid="de1e9604-7a3a-4ea4-93ef-b343b82145c9" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="e919f4f5-3b29-4cf1-a917-1a47b97186ea"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60620" type="ZP_PRIL14_SKTEMAT" uuid="d179c7d0-5d43-46cf-9f41-ad8963bc3f40"/>
+                <string type="BRIEF_DESC" uuid="d8cdd702-1e7e-445c-a3a5-02430e25b669">přidružený svaz župního vedení NSDAP</string>
+                <string type="ZP_PRIL14_NOTE" uuid="30225fff-e33f-4b9a-bd23-e6b11767d079">jako AB je uvedena oblast, kterou důvěrník spravuje, nikoliv jeho jméno</string>
+            </items>
+        </part>
+        <part partUuid="80327593-f6b1-43dc-b1d8-5871991ba362" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f0bdd025-d342-46c4-b230-8e5743bb6df5">
+                    <entityRef entityUuid="151403ef-d585-4c52-a95d-dc63dfe2ea4f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9d5e1001-cdb0-4926-9552-f113f7470752" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6132465c-c0fb-41c0-9ab2-d7b615dcae4a">
+                    <entityRef entityUuid="bf4d2a5e-9ad9-4383-bdf7-fd0b655b0907"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="11b5fb7c-f514-4bc3-b91d-c870e18d3882" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d6b16c21-c846-4b88-b7f5-90a99e8c34c8">
+                    <entityRef entityUuid="0b79e04c-72f9-4f56-9741-abacda87cce7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0b58000f-0534-4593-809f-cb11b36d112e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d5f89f13-da17-46e2-aacd-cdfb63406157">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4307826f-1802-4e1d-8c3e-8ee41904b3d5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="274fb77c-4a97-4a12-8fe2-7e86f6d70b4b">
+                    <entityRef entityUuid="7e2a39f3-a5a8-4970-89bc-649db64cd884"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2458c842-0c01-48b5-963b-1dc7d7501984" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="498e4d8d-7685-4fa5-82ba-8e0e67cbb276">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b16e0085-a85f-4d5e-a975-c3f7d1f93519" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="da05d951-6383-4e76-8761-edfa92de1857">
+                    <entityRef entityUuid="422f3d52-9dfa-4d1a-b9fa-9e0c13e779d6"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

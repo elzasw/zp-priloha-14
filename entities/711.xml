@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="711" entityType="PUBLIC_ADMINISTRATION" entityUuid="e13a100f-7334-4b6c-a488-90b87d949164" state="ERS_APPROVED">
+    <revision>
+        <rev>7534668c-c490-4354-8202-3fb95270bf1a</rev>
+        <metadataRev>84c674ce-f03a-4f4f-883c-e2c08386c03f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="fb5026d5-2140-4afa-9be5-0d8039eab8b9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="98c64149-428c-4327-ab50-7246509ad48f">Poštovní a telegrafní úřad XY</string>
+            </items>
+        </part>
+        <part partUuid="ec94b253-f386-4d85-9c09-1a6cdbdcd22b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="28412153-0e96-42bc-8c00-441dad475a4a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_100110" type="ZP_PRIL14_SKTEMAT" uuid="94ae6bae-9c6a-450a-9881-e71c2d8b7063"/>
+                <string type="BRIEF_DESC" uuid="8fabb69e-79dd-4343-af6d-e02323cea2c3">instituce zajišťující poštovní služby</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="276cdf04-e14f-4447-a49c-22a1b080a6ef">veřejnoprávní korporace (případně jejich druh), nebo soukromoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="8ccac18e-d3a3-4cd7-b565-93bf7509e3ca" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="423c7004-a63f-4749-ad1e-0206d917bd76">
+                    <entityRef entityUuid="030a2bf5-8dfb-4293-bc8a-f71b0e9438fc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="30e1ad64-5968-46c5-b00a-269ff90688a5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="658865b7-db25-40bd-ba37-da0436cdfe0a">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="76f7d11b-70fa-44ec-94aa-ff509366cd7c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="75667a70-934e-421d-a21d-bda817547f9d">
+                    <entityRef entityUuid="7fc3378d-f94c-4d3c-a653-6bed8528cce2"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

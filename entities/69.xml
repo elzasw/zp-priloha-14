@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="69" entityType="PUBLIC_ADMINISTRATION" entityUuid="90d08824-f13a-4ddb-8b24-e6cd72c8c5ad" state="ERS_APPROVED">
+    <revision>
+        <rev>81be3197-265c-4c03-a730-621f3c79cbfc</rev>
+        <metadataRev>9e29b295-1415-4242-8c8a-6e60e690096e</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="4d53ffd8-96d7-4a14-aab1-4312152abefd" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="1d04eac0-f22c-4924-969b-b0478fd3e85f">Česko</string>
+                <string type="NM_MINOR" uuid="774cd41a-b0b1-4f18-a0a4-9d9c6a4ef02d">Státní rostlinolékařská správa. Oblastní odbor XY</string>
+            </items>
+        </part>
+        <part partUuid="d61cd9ac-17fc-44a6-9e8a-1226c3a1387b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="21147e52-6a1e-478e-bc42-4ea236cf6866"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10300" type="ZP_PRIL14_SKTEMAT" uuid="02c914a4-32c6-46e6-a69e-268bb0e36589"/>
+                <string type="BRIEF_DESC" uuid="ccb79b59-362b-4463-8dad-59be959b91d8">regionální orgán zabývající se ochranou rostlin</string>
+            </items>
+        </part>
+        <part partUuid="431d088a-99b1-4a66-a75f-300dbbe11302" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="18bc791f-a1d4-42e3-97d2-d6f94a31af7a">
+                    <entityRef entityUuid="2f9be7ca-93cc-4d3f-a51d-a31ad0a523dc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b9410ac4-9151-4037-ad45-edaba847b4f4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c6a285c6-d277-4568-b98f-a92540ef0a7c">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="24e1c303-9342-4be3-9195-69571b96e8a8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bbca0231-8f1c-42f4-ace0-5fedf9203e59">
+                    <entityRef entityUuid="748ef1f3-01fa-4e49-b4e8-b6a58f979aac"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b1371b8d-99fd-4a21-84fe-6de80351be84" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="e4bcb104-e393-4715-9691-7b19a7e9627e">
+                    <entityRef entityUuid="474c8b45-9775-4e04-ab73-851f009262d4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d8ef2bca-cd8b-4652-8df4-eb5bee5b359f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="03d0535e-827e-4d11-bc88-f0ddacd299f6">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e09dcf97-2070-4d2c-a402-0292865c4293" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="78f2ee1a-4cdf-447d-9307-e4f8095b7fa5">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3c77e039-a33f-4f5a-a115-7e4b3a560057" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6d1d3b7d-6e87-43b2-8178-b5d1e8c477ee">
+                    <entityRef entityUuid="89b1fc6f-21b6-487f-839c-fbd3c236bfbd"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

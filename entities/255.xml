@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="255" entityType="GUILD" entityUuid="4f04ced9-3650-4b13-a0c1-a5fbb4a14dba" state="ERS_APPROVED">
+    <revision>
+        <rev>835e2229-d58f-4385-b14f-080a019715be</rev>
+        <metadataRev>a689b4a4-63ce-424a-8552-7d0a04469207</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="7a55318f-4cfb-48c0-85e2-d6388d7d614f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8f2c773c-98ad-4511-bd15-60a2c9fb334d">Českomoravský svaz chovatelů hospodářského zvířectva</string>
+                <string type="NM_MINOR" uuid="6b1d9f1d-e0bd-4982-b4c2-5dba59e36ee2">Zemská skupina XY</string>
+            </items>
+        </part>
+        <part partUuid="9481bd24-140a-4e56-b6c6-115c24f6eb6d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="7a939a94-3972-46fa-8001-4220e5b0ac45"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_40610" type="ZP_PRIL14_SKTEMAT" uuid="2594fa7c-0d0e-451f-9294-6807937edb29"/>
+                <string type="BRIEF_DESC" uuid="bb083a7b-a1c0-4850-bf70-5f3d3c343e29">regionální řídící orgán zájmového sdružení chovatelů</string>
+                <string type="ZP_PRIL14_NOTE" uuid="79c6513b-def9-4aec-93e6-e409f6a1e981">jedná se o zastřešující organizaci chovatelských spolků v době protektorátu</string>
+            </items>
+        </part>
+        <part partUuid="a6156587-47e2-489c-b2fb-3e5ca367ddbf" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6851f9b6-5151-4f69-a55e-f4a02f4daeb9">
+                    <entityRef entityUuid="c9488f7e-aa85-471a-b057-f47bc95d4937"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="269d5ef4-0bf5-4d5d-95dd-20b83c7c4e3e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="37d5c066-50a1-48c1-b558-1336114059af">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="243be2dd-e492-4d1a-84ba-dac18fe2cf25" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="25bec39d-45ab-49a7-a62a-c5f12fe8bd31">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ed945be7-ab15-46e5-ba15-243934434520" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="422038bc-194d-423e-89ee-5863f73c95a0">
+                    <entityRef entityUuid="36f3c283-8b16-45f4-980f-53b0a10d9b19"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3d7a9972-9b54-4925-b6fa-cb7651c74722" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9dd7408e-0029-4ec7-bc37-1059bf09dcaf">
+                    <entityRef entityUuid="a490f901-bb8a-45ba-93ce-292a0976f48a"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1217fc7a-555e-4764-9591-c74ab0212dbc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d18ce1c3-2527-4dde-9167-d80215d76855">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="53988094-1f48-4a8d-91b0-ed151342c48e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6c53308a-4c8c-4fc2-84ae-50d2f8029ff7">
+                    <entityRef entityUuid="0edd2e57-0139-4042-aed3-357b86b3f4d7"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

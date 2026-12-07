@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1241" entityType="CLUB" entityUuid="a79680f5-4359-4702-b3b8-4b77bfb95d68" state="ERS_APPROVED">
+    <revision>
+        <rev>824457a8-db9b-4338-8026-67237d2dbbf0</rev>
+        <metadataRev>22935628-213e-41f5-baf4-0cd98eb74258</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="99457dd0-ba75-4dd2-8f7f-e4910d3ab953" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="bfcc6243-c615-44dc-9e5c-d94bc781affc">Česká sociální pomoc / Česká národní pomoc</string>
+                <string type="NM_MINOR" uuid="e458c179-614f-4afa-89e3-f4246cc7d6fa">Úřadovna XY</string>
+            </items>
+        </part>
+        <part partUuid="42afbbbd-a0b1-4b32-957f-8efc4035acac" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="2859d025-2d3d-446f-897c-33f367fcb698"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_200400" type="ZP_PRIL14_SKTEMAT" uuid="780932cc-3ac5-45e4-900f-1f80f285dc68"/>
+                <string type="BRIEF_DESC" uuid="304c2ee7-49cd-4bce-a4f0-b318f42da6be">místní organizace sociálně-podpůrného sdružení</string>
+                <string type="ZP_PRIL14_CHRO" uuid="24fd6e44-9daf-460f-8216-9967edf7909a">národní pomoc 1938-1942, sociální pomoc 1942-1945</string>
+            </items>
+        </part>
+        <part partUuid="5c317fd5-8941-4078-887b-f61e840d4310" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5efbb3c3-af55-4556-8751-9adc4f4950d6">
+                    <entityRef entityUuid="3daf97dc-0fd0-4394-82d0-26291bd4f15d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="41bf1a24-a2f9-4ed6-b688-ef8a3470e700" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f7fdd5c3-f696-4c7f-915c-1c7d89c24429">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="95af482b-f9b9-4e0e-881f-96cb9d2b1df2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="70ee64c3-d10c-4a62-9842-d37eab2b54c8">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="6c635183-7252-4f1a-a4f8-efcd67da9695" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c3f78881-f2f2-4250-a2a2-2cff3eafe700">
+                    <entityRef entityUuid="b97b7925-0b78-4c21-a467-ecc05a62f319"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="52762ba1-dade-4244-8965-1fbcb2634db5" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c674a2a4-a4cf-4c70-bba3-d29bbd4053a7">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

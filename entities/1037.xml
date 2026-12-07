@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1037" entityType="GUILD" entityUuid="c6806b32-b438-4060-95f1-e79893d1f02f" state="ERS_APPROVED">
+    <revision>
+        <rev>7a1d45e9-1737-4c85-895f-0007dc9b1607</rev>
+        <metadataRev>5ed9c4c7-4785-43ce-a3ab-62ceb3eacee9</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="23e9c8f9-6493-4187-9b94-2be5f4c4a153" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="921234ea-5845-4185-b96b-11d7a9563312">Revoluční odborové hnutí</string>
+                <string type="NM_MINOR" uuid="7032c90e-c80c-4f5a-86b3-61fcdb2a3ee8">Okresní odborová rada XY</string>
+            </items>
+        </part>
+        <part partUuid="f04d4412-b06f-41c6-8091-6c261480b508" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="48f5cf77-ef94-44d5-a637-d233cf9bfec1">OOR ROH XY; Revoluční odborové hnutí</string>
+                <string type="NM_MINOR" uuid="61d5aae6-159c-48c6-9b19-67e165a10dcc">Okresní rada odborových svazů XY [datace použití jména 1969-1970]</string>
+            </items>
+        </part>
+        <part partUuid="706810e1-b6f8-4f92-8a83-76e6714867cc" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="81ce4812-685a-4cb8-b260-64a3c6ace2f5"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_180330" type="ZP_PRIL14_SKTEMAT" uuid="bfe6a62b-3661-468c-8d35-2ef3c66cc701"/>
+                <string type="BRIEF_DESC" uuid="ca13d193-2b3a-4a18-b44f-3ea8b6ef9753">regionální orgán monopolní organizace zajišťující ochranu práv pracujících</string>
+                <string type="ZP_PRIL14_CHRO" uuid="26febbde-5af3-4caf-9247-f743222a6239">1959-1990</string>
+            </items>
+        </part>
+        <part partUuid="bf9e61a7-0169-48f6-a392-2c6ebc0bf723" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3d0c6747-c44f-419b-8c3b-34aab55915d3">
+                    <entityRef entityUuid="7fb71135-6900-495c-8eb2-5462908cbb45"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="414251c7-d1fc-4840-81f4-765751eea45c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d0546db3-9c34-49b6-b00d-3d44cb0e93f0">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="747e5b1d-b23c-4ffb-af8e-e9ad48e630d9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6a552f6f-a0ab-4511-96bb-dda1475da04b">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5f234c46-17d7-438d-b309-3d606609a32d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f948b287-2183-44b1-8d3b-0103cee38418">
+                    <entityRef entityUuid="60637d11-b88a-41dd-b424-615d11f6c003"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

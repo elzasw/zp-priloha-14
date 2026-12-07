@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="784" entityType="COMPANY" entityUuid="257f8740-4f76-48ce-88d0-bde28e093b1e" state="ERS_APPROVED">
+    <revision>
+        <rev>9b84d0ce-6179-4b0b-a6ac-cfd3cb806112</rev>
+        <metadataRev>4446683d-1aa7-44cc-a4a5-cfc97cb71eb1</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="02c6e196-dc48-46a8-9db4-28d2a24a400f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="92cb6e59-f916-498c-8010-a808feb48dcf">Drobné zboží, s. p. XY</string>
+            </items>
+        </part>
+        <part partUuid="f9e40bed-2529-413a-a873-ce23e922a438" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="435da423-ff6d-4830-acd0-a52cb69de3e0">Drobné zboží XY</string>
+            </items>
+        </part>
+        <part partUuid="e7f83619-ec1d-42e0-96a2-4803f252c6f5" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="8d82955a-a300-493b-9447-1c58658860b6">DZ XY</string>
+            </items>
+        </part>
+        <part partUuid="5150a06e-1385-4138-97f2-398e34fa42bf" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="e86f04e3-a9f7-4bfb-b3df-3176c4c1b76c"/>
+                <string type="BRIEF_DESC" uuid="ac53a3ee-2699-4f48-83ba-b6bc8b8b6cb6">nevýrobní podnik ‹dopsat zaměření›</string>
+            </items>
+        </part>
+        <part partUuid="748361b1-ff43-499b-b62f-4a16b208f056" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="408387f9-6b5d-46aa-8333-dde93f3aee87">
+                    <entityRef entityUuid="f96914cb-2ad9-4261-8a14-634a0a58023f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b66af717-357a-491a-9022-22267adb0ec0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="cd0883fc-6218-4eb2-adfa-21f34df41e6d">
+                    <entityRef entityUuid="00587091-b4ba-4de0-99a0-f27130ab9545"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

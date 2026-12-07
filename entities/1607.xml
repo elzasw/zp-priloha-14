@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1607" entityType="PUBLIC_ADMINISTRATION" entityUuid="afe2a03c-5d15-409d-a832-7478aab0b83c" state="ERS_APPROVED">
+    <revision>
+        <rev>d372281b-be57-4bcc-9fc8-9e67717ed3b2</rev>
+        <metadataRev>08cd1f90-d8a4-4c16-9c45-0e9634cc9fcf</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="c34a5d05-e6ef-424e-a820-4c4d9ac714b0" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="dc629a19-6187-48ac-b656-c20397a4157d">Archiv XY</string>
+                <string type="NM_MINOR" uuid="a6e7b9d6-83a7-48b9-aaa8-d378978add0b">oddělení XY</string>
+            </items>
+        </part>
+        <part partUuid="edcf9265-b44f-4165-893a-ff15d0f2d1c5" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="b85e50ca-f85b-41c0-84cd-34e54deff6e9"/>
+                <string type="BRIEF_DESC" uuid="d163ef78-b19c-4cdf-b08d-b732adb5f289">pracoviště archivu</string>
+                <string type="ZP_PRIL14_ALSO_AS" uuid="3b1b52b6-51fe-4e67-9f51-bd58ce02e84e">odbor, pracoviště, pobočka</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="09c0756f-5bb3-4f3a-a34d-2efd44704e33">oddělení (organizační útvary) - pokud nejde o archivní oddělení, případně jiný druh organizačního útvaru (odbor ad.)
+veřejnoprávní korporace, případně</string>
+            </items>
+        </part>
+        <part partUuid="691080f8-fa83-474c-919b-c51bb2bf9974" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5bd1759a-377b-4ec0-9f91-0b9fbf6e44be">
+                    <entityRef entityUuid="c42f5cfc-d506-4d86-a91c-6091360d0f9c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0f741aa7-e2f6-4b02-9a5a-291d7de8ba7d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="04719655-66cc-410a-a7e2-9e0a01084967">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="13e16286-0e87-4fce-ba5a-035493343dfb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="f81bc6f7-720b-41f2-a111-4d10c52cfffe">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

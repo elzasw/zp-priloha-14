@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1529" entityType="CHURCH" entityUuid="4ef132c7-6cd1-4062-91c8-d41ebb3dd30c" state="ERS_APPROVED">
+    <revision>
+        <rev>c38ca190-f0b0-4512-b9d8-35aed724fccb</rev>
+        <metadataRev>14f13378-25fe-45f7-bbee-73366fb4d95c</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="b0d47bf1-0eb4-4673-ba84-28f3717a1de8" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="020e1bc7-5ecf-45f6-afbe-2e7c898cb3aa">Třetí řád XY</string>
+            </items>
+        </part>
+        <part partUuid="dad656e2-47e6-4059-9561-524055d94ee9" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="1c7e66c3-36e4-4e55-a59e-fc1ec695dab0"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250160" type="ZP_PRIL14_SKTEMAT" uuid="250c1ff9-a976-4ead-b8f9-060ca07a32ca"/>
+                <string type="BRIEF_DESC" uuid="2c8d8958-5965-48a1-857b-6afa970d86c8">náboženské sdružení při řeholním institutu</string>
+            </items>
+        </part>
+        <part partUuid="d4667d4e-b0ef-4167-a6a6-ce69d24129e6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9ad498d4-7133-4857-9e9c-326d44847412">
+                    <entityRef entityUuid="4ea1adbb-59b8-4b3e-85c2-ecd5fb1aa473"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e147adc8-03db-448f-b347-32dc6433ccdf" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="aa4626e7-66ea-4439-bd17-97cdc55a5a8e">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2bcd0fd4-9e7c-4374-9c9c-46a8a33667d3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d2ff7a50-50b1-4863-bfd0-46c3696f248c">
+                    <entityRef entityUuid="724ca7c4-e049-43bd-97ce-49ed422b5370"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

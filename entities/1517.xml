@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1517" entityType="CHURCH" entityUuid="b2547036-4642-494a-8cb6-c26949dba60e" state="ERS_APPROVED">
+    <revision>
+        <rev>09612ff4-e9ec-45bf-a81e-93f54d9573cc</rev>
+        <metadataRev>93adfb66-ea90-4951-95f3-bee1066950fa</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="8713cbe0-2c12-47b5-a9a9-c2f6ca188666" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="a825ce57-382f-45d9-88c3-1843b9a8c934">Augustiniáni kanovníci</string>
+                <string type="NM_MINOR" uuid="861f480e-8e86-4dd2-a5b8-015f2abd090c">Kanonie XY</string>
+            </items>
+        </part>
+        <part partUuid="c72a1b92-1a7d-4412-855d-f60e5cc32d06" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0b8d2a06-e5b3-4bb3-940a-3db3426533d9">Řád řeholních kanovníků sv. Augustina; Augustiniáni-kanovníci; augustiniánští kanovníci</string>
+                <string type="NM_MINOR" uuid="cbb55404-f53f-4e42-8cea-49a4ba1ba542">Kanonie XY</string>
+            </items>
+        </part>
+        <part partUuid="7efe1951-9fa5-4587-b933-c388c2f393cc" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="b36b2738-41fc-4ab0-b769-63e7af11a912"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250140" type="ZP_PRIL14_SKTEMAT" uuid="8336337d-fdda-45e5-9425-124921d83f93"/>
+                <string type="BRIEF_DESC" uuid="c0154003-2965-451d-a525-97a5cd906a4a">organizační jednotka řeholního institutu</string>
+                <string type="ZP_PRIL14_NOTE" uuid="1b132fd9-e946-4bc2-a1d1-09536df77172">nezaměňovat s jinými augustiniánskými řády</string>
+            </items>
+        </part>
+        <part partUuid="4fb025df-d28a-413f-9f7c-5076c27e4346" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="38a63994-62c9-4869-bf7d-dda3778b0696">
+                    <entityRef entityUuid="728074d9-4670-4cf1-acee-af3946b12036"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9f06db1a-892a-4a7a-b99b-a883899fc1a8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ff406cdd-b003-4711-a477-c1f88e47fdef">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="40b57156-a11f-4fc9-8c2e-28381b35b78c" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="da312676-1b3b-4513-9b51-e45a6d855f93">
+                    <entityRef entityUuid="724ca7c4-e049-43bd-97ce-49ed422b5370"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

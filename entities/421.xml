@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="421" entityType="ARMY" entityUuid="f87b5cf1-3fd8-4bbf-9706-f34673f123ed" state="ERS_APPROVED">
+    <revision>
+        <rev>cbcac640-55aa-417a-b159-1ec74fbe0196</rev>
+        <metadataRev>8cb941a0-b627-461d-95f3-902ccaa6bdf9</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="c3469c3f-919f-4062-a61b-34fe767bbf81" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9cfd8eef-4634-48ce-8e27-d5708f6994d5">Sturmabteilung der Nationalsozialistischen Deutschen Arbeiterpartei</string>
+                <string type="NM_MINOR" uuid="b63733fd-976d-4d91-9bfb-51aae58ff79a">Reitersturm XY</string>
+            </items>
+        </part>
+        <part partUuid="1b5a07db-4c71-4275-93be-639e67ae1e82" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c1d430bc-5efd-47be-b0a8-d21b548f99f1">SA</string>
+                <string type="NM_MINOR" uuid="3336a56c-ac80-4ed3-b61f-4e87ba6d9d52">Reitersturm XY</string>
+            </items>
+        </part>
+        <part partUuid="3b683ba7-b8ac-4877-b90d-9a912e0e4b59" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c5c4a908-0a12-4a3a-863b-e1d469b909ba">SA</string>
+                <string type="NM_MINOR" uuid="1ecdd157-e51b-48aa-90d0-239446722215">Jezdecký oddíl XY</string>
+            </items>
+        </part>
+        <part partUuid="60886774-3081-47f5-a492-8be9baa1a2c7" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="ef0d37c5-c5a5-49a9-8a5e-696408050414"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60610" type="ZP_PRIL14_SKTEMAT" uuid="ba14def6-b3f8-4064-9835-4510e93cfab1"/>
+                <string type="BRIEF_DESC" uuid="5f8c20db-adc4-4ffd-85e8-d8c9e476bc2b">organizační složka NSDAP - polovojenská organizace sloužící k prosazování politických cílů</string>
+            </items>
+        </part>
+        <part partUuid="f9781f44-976d-4db7-9cf2-1f6e2b2f1f4e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1b25fe9b-1c71-48f1-a922-64886516b1e5">
+                    <entityRef entityUuid="e3712edc-2ee7-4ca8-8b1e-1678770e66dc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0fe32d86-0bf3-4070-963b-aba366bae724" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="335e3917-c472-41f7-a522-4058d16cb6b4">
+                    <entityRef entityUuid="0b79e04c-72f9-4f56-9741-abacda87cce7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e2a3aade-f70d-4341-b423-1dd9917ee216" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5289d4c5-9589-47d3-a133-1b5c6af9fc75">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="cd8870a8-5f7f-4f16-aeae-f917e99023f1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7db8161d-97b3-43bb-b708-00a757b42732">
+                    <entityRef entityUuid="a20b40e1-2b94-4398-8d61-2d2d62fb59f5"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a091e92e-82ad-4166-9138-3ae29af5ac6e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="ff07cfeb-7fc2-4b74-a2e9-0282b8927a8c">
+                    <entityRef entityUuid="d6b1fda2-2557-4304-81a0-4bd4617deee7"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1090" entityType="POLITICAL_PARTY" entityUuid="89648b94-9306-4eb9-a9f1-c5b82af2ea98" state="ERS_APPROVED">
+    <revision>
+        <rev>8e62fbe7-b7f2-4158-a79d-7a19b8943003</rev>
+        <metadataRev>13a60af2-bd30-4d47-94b5-7590dc771d8f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="5366709b-4e87-40e2-b8f1-430c3761cec6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7328ad37-b8e4-43bf-a0ab-73dd3082e756">Klub českých poslanců sněmovny říšské rady</string>
+            </items>
+        </part>
+        <part partUuid="3fdd8ef5-eea9-4897-82f3-4c0fb35cca0a" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="d68cd33b-911a-434e-b9bc-ad4c281c5ece"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_180600" type="ZP_PRIL14_SKTEMAT" uuid="e0f9d4d5-c516-4314-93ae-d40b55a5b5b0"/>
+                <string type="BRIEF_DESC" uuid="8e323bc4-9920-4dcd-b430-6e06700fdd6c">poslanecký klub českých zastupitelů ve Vídni</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="2337a3f3-5ce4-4132-8cdb-980cab3f3e43">poslanecké kluby</string>
+            </items>
+        </part>
+        <part partUuid="21f8b470-8cc7-4f3c-8258-f3858f926221" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="43b28b76-c84e-4910-90a6-b985c120e128">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

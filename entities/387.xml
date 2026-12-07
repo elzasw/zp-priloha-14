@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="387" entityType="ARMY" entityUuid="9ed0e615-43f1-4bd0-93ff-ee44d746620b" state="ERS_APPROVED">
+    <revision>
+        <rev>2ae5a886-4ca9-44bf-b4a3-f3772745af74</rev>
+        <metadataRev>cad0bac3-28ef-4dbf-8b03-ff9d32c0faac</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="9ad1559f-d19a-4d56-9365-9f4b6e9dee8e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d1f4e32c-c420-41a0-897b-71a5e9d80993">Sicherheitspolizei XY</string>
+                <string type="NM_MINOR" uuid="5be2c681-0405-4107-88d6-0af94ecb2d65">Abteilung IV.</string>
+            </items>
+        </part>
+        <part partUuid="82be1442-db7f-45fa-8f3c-2e6e481cf20d" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="44411a4d-3d54-4164-be9f-0667a99bc531">Bezpečnostní policie</string>
+                <string type="NM_MINOR" uuid="35fde5ec-76bf-457f-932f-78addc74cc75">Oddělení IV.</string>
+            </items>
+        </part>
+        <part partUuid="42b7e02b-db27-4a6b-9e42-f91663c7465d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="31d8632a-7c62-4faa-bfa8-79a3b0f3f7b8"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60400" type="ZP_PRIL14_SKTEMAT" uuid="6879e0e7-c209-4887-a014-81e7569ea033"/>
+                <string type="BRIEF_DESC" uuid="9ff22caf-08dd-40b4-819e-c846d04e0edb">složka nacistického bezpečnostního aparátu</string>
+                <string type="ZP_PRIL14_CHRO" uuid="4b271381-5417-4caf-966d-abbe2954daa3">1944-1945</string>
+                <string type="ZP_PRIL14_NOTE" uuid="4503e94b-86d1-4e26-93ad-503393518394">Gestapo jako součást Sipo</string>
+            </items>
+        </part>
+        <part partUuid="520fce81-5850-49f9-aea9-200c4634a5bb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="99f9eb3f-d45d-4c8a-9006-f3e766c18fa8">
+                    <entityRef entityUuid="59ffdefd-af75-4883-938b-d39c303c7730"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="9c9f09aa-266e-4ec2-8094-0243d2d48a95" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6c459485-f1a3-46fb-bb2a-e57829d30a0f">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5c9c31c3-edbd-43f2-b16a-9161ba6b6797" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="fd5c0ea2-1759-4dbb-9543-fcd77a3ca42e">
+                    <entityRef entityUuid="fad16036-19e7-4d8c-a6e1-b8c75c636825"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="71b253b3-6172-444f-a059-3fdaa6e8c4f6" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="859fd94d-a0cb-4c74-95c3-814969cf1b1b">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="67c7f3d7-bbd2-4df5-a109-b8e66b5a4b09" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bebcb82e-764b-44fa-ac2e-f64b578968e9">
+                    <entityRef entityUuid="a3525d2b-c183-4ebb-ae7e-2ad6c0890c98"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="68be915b-7689-4b67-9a45-ec074576827b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d12d878b-2bb0-4616-81a6-10fc8f38d8e4">
+                    <entityRef entityUuid="45d3a5d1-2289-4f46-bd43-44640909f207"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

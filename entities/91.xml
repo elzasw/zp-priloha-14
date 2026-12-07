@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="91" entityType="PUBLIC_ADMINISTRATION" entityUuid="1682c0ae-624f-4278-8e91-36b67dd7dda5" state="ERS_APPROVED">
+    <revision>
+        <rev>cadfba90-4966-42e9-8789-3be6b981f0f4</rev>
+        <metadataRev>729a28d7-b0c7-4f25-a110-fe16b748fc23</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="a9dae715-97d0-44f6-928f-5058d770a4e7" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="638468f0-6e3c-46dc-b179-29016b76c6b8">Česko</string>
+                <string type="NM_MINOR" uuid="20b0c870-953c-4ffa-803f-9385ecf84ef1">Státní pozemkový úřad. Krajský pozemkový úřad pro AB kraj</string>
+            </items>
+        </part>
+        <part partUuid="51201b88-3adc-44e1-8737-2a4f65e06aec" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="757b3c72-9e52-4716-b80a-92d32e8c0479">KPÚ XY</string>
+            </items>
+        </part>
+        <part partUuid="91cd44ae-015d-48ff-9ac9-1fb988310ce8" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="1cc5c953-dda4-4437-ae6f-35e6ba050796">Krajský pozemkový úřad XY</string>
+            </items>
+        </part>
+        <part partUuid="e744535b-bf06-4e0a-a0ed-929d15c8a039" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="182de505-1fca-4647-8816-5c30bfe94344"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_10350" type="ZP_PRIL14_SKTEMAT" uuid="e841c957-4f2f-4eaf-a007-cb50cf387535"/>
+                <string type="BRIEF_DESC" uuid="03e101ad-82a4-4ef8-acca-8c56e83fa2d8">regionální orgán pro správu zemědělského majetku a jeho převod na soukromé a právnické osoby a vydávání restituentům, řízení pozemkových úprav, aktualizace bonitovaných půdně ekologických jednotek</string>
+                <string type="ZP_PRIL14_CHRO" uuid="7dc82993-f800-4787-9964-b03f2fd27fe4">2013-</string>
+            </items>
+        </part>
+        <part partUuid="7aef8fa2-d72b-40bf-a404-781f9ee88bc4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="037dc096-cfa4-4c19-ae1b-b71614dc05cf">
+                    <entityRef entityUuid="d90d225e-05c7-433d-8229-a56bbfa5f627"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="31e6b0e2-3d9b-42b2-86b5-6d1a5550131f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1b1c63d5-10c7-4bcf-a932-6f9ce869787f">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="7c7ed2ff-bf77-4b9c-8a10-c739f4eb0b50" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bac17816-e72e-4693-88da-2be3dbdcdf08">
+                    <entityRef entityUuid="cdcf07e8-97fd-4840-9e05-9f80962823e3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b1a039cf-1bdf-4e31-a7e7-686e17ca91b9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2efaf3be-0bff-4e71-9341-fdff020e312f">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="4c5c7e9e-8ed7-4ce2-b28c-c3143a3160c1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b4685666-ca5a-4016-87b0-02f2ca664180">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="8caac94b-bc58-4c99-aaf2-713dc9b09865" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="50b57e4b-a278-4dd8-8ae4-7269cd8b27d9">
+                    <entityRef entityUuid="9ace7b96-ba43-4575-91f6-f9f0c91a0234"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0180d007-7cb9-4d7c-8eaa-a7b8f846863b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="444385d4-ab1d-48ac-a6db-5769a9c8514a">
+                    <entityRef entityUuid="89b1fc6f-21b6-487f-839c-fbd3c236bfbd"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

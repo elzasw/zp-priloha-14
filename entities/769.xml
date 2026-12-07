@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="769" entityType="COMPANY" entityUuid="4d00406d-64b1-474f-a377-cdfbba36f907" state="ERS_APPROVED">
+    <revision>
+        <rev>9b0a03d0-8224-40c8-a63f-356b793473dd</rev>
+        <metadataRev>04ea6079-a8d7-4dd0-bfcd-373fde2294f9</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="4fa21748-323c-42ee-9021-56dc7d0c7816" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d639a796-acc6-468c-a810-cde7165138ec">Otakar Pokoj</string>
+                <string type="NM_SUP_GEN" uuid="6ba48021-c803-4485-81fd-796f31ec524f">firma</string>
+            </items>
+        </part>
+        <part partUuid="d35ec147-48db-47fa-9cb2-0b311dba0dfc" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="63991d69-83c7-4743-a139-3617a30bc282"/>
+                <string type="BRIEF_DESC" uuid="3a01e6c6-d2c8-4c24-8136-16fb57d0a918">nakladatelský podnik</string>
+                <string type="ZP_PRIL14_TS_NOTE" uuid="bca6a2fe-8101-4a64-8c48-d7e7b2aad6cf">TS podle konkrétního zaměření</string>
+            </items>
+        </part>
+        <part partUuid="84e0b755-e40d-4df9-9868-1ddcaf7631cf" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9452c380-3c51-48a7-a5c6-91cc1ff17627">
+                    <entityRef entityUuid="a4d23c4b-0ac2-4daa-b7e5-5a918007c5d6"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="89435475-d925-4ba1-8969-c0d8e1b11644" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4480bbd3-9aea-4b93-aa1c-7e11ffd0ce51">
+                    <entityRef entityUuid="dd986be1-bac0-47c2-937e-d54ed4d2c8cc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="404638ee-2e7e-467f-89bc-d2a77ad21260" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="349540cf-0dde-403a-beb6-16d0ecac2a58">
+                    <entityRef entityUuid="b918f1a0-b1bf-438d-9bb1-6b2e7d20014a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1490" entityType="HEALTH_AND_EDU" entityUuid="d19eb299-5d44-4bfa-b489-3648fa30c870" state="ERS_APPROVED">
+    <revision>
+        <rev>26f66511-d70f-4317-ac32-8418ab5ebf57</rev>
+        <metadataRev>326e548b-2bc8-4361-9745-77fce3d898d6</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="ecc4a81c-b017-48ad-92e4-f4ae4303705f" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="75f2fb46-2d9e-4ede-9ad7-d1c6be5d7854">Kulturní dům XY</string>
+            </items>
+        </part>
+        <part partUuid="8868364a-178b-4510-8198-e3d958fc84b5" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="7f825b64-aaa8-47a2-a19c-6deba4e206c2">KD XY</string>
+            </items>
+        </part>
+        <part partUuid="cd31eb14-11e1-434f-95b6-18eff3a5ff7d" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="a2a0734a-2864-4e9a-b70a-16eedcd1a690"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_241000" type="ZP_PRIL14_SKTEMAT" uuid="60dd7c64-c3db-4ac3-ae01-8312dbf1ee04"/>
+                <string type="BRIEF_DESC" uuid="4bc70a83-2d5a-4fd1-bf0a-21858f1226e9">instituce zajišťující veřejnou kulturní produkci</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="c24bbb3d-7497-41b7-99a5-8a865291c2d9">veřejnoprávní korporace, případně jejich druhy
+příspěvkové organizace, případně jejich druhy</string>
+            </items>
+        </part>
+        <part partUuid="c0d0d6cc-d3ec-4258-8d55-e691272f78dd" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="894ab703-d09a-4536-b5d9-a5d82d8851f7">
+                    <entityRef entityUuid="f10a1897-634c-4e6f-8919-bb01d1d56971"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

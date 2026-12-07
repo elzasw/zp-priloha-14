@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="510" entityType="PUBLIC_ADMINISTRATION" entityUuid="4805d803-fc7b-4cd4-b984-b4c623f74057" state="ERS_APPROVED">
+    <revision>
+        <rev>24067400-453b-40d4-bf1d-af23bf11fc28</rev>
+        <metadataRev>7b0d9fcb-b077-4fed-8102-773e1eb00e14</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="1e5d705b-0b54-49a6-8a61-820ee5d53d87" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="28b2194e-0084-43c5-a859-b7f040c07f8b">Zemský soud ‹civilní/trestní› XY</string>
+            </items>
+        </part>
+        <part partUuid="a988f1f5-f05c-4456-83e1-44738395fac2" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="fc44f8b9-fa1f-4bc7-b16b-f5a485e71e41">ZS XY</string>
+            </items>
+        </part>
+        <part partUuid="9246169f-c074-4fc7-a800-961fe49eaefa" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="5273e050-3c40-4662-85bf-a8aeb0cbedb4">Zemský soud pro věci ‹civilní/trestní›</string>
+            </items>
+        </part>
+        <part partUuid="23697080-e9bd-4b50-b534-48fb62463b6c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="719f0192-e211-4a9b-ba41-bfabfa8c550f">Landesgericht ‹für Zivilsachen/für Strafsachen› XY</string>
+            </items>
+        </part>
+        <part partUuid="12a389c7-48ab-4115-aab7-be60e1c9fd62" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="cc45ecb6-1c0d-4eda-bb53-7ada715a6175"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_70230" type="ZP_PRIL14_SKTEMAT" uuid="7235bd3c-c473-4469-b1c8-0ff20d86b237"/>
+                <string type="BRIEF_DESC" uuid="052bcd3a-6893-4eee-86e2-d5276d7fcd58">justiční orgán; obecný soud druhé instance, ve specializovaných případech rovněž první instance</string>
+                <string type="ZP_PRIL14_CHRO" uuid="253b7cea-95cb-4c07-9a5f-9c1b08d9f7f3">1850-1929</string>
+                <string type="ZP_PRIL14_NOTE" uuid="5e3e0158-71c8-4279-9c90-08c9649ef6a1">pouze v Brně, Opavě a Praze</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="25254b34-2bb0-48c5-93e6-7b548dc851d7">civilní soudy (korporace), nebo trestní soudy (korporace)</string>
+            </items>
+        </part>
+        <part partUuid="48ab794e-90c1-4c0d-8ee7-353f6bb17841" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="28a4a05f-f49d-494c-9955-33e517370496">
+                    <entityRef entityUuid="90f79ef3-829e-4e89-a6a7-e33e5ea5d65d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a95571a0-c0dd-403e-a6ef-43487a66c0c4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0b70a48a-31f9-44fc-a53f-a1641ed42609">
+                    <entityRef entityUuid="36f3c283-8b16-45f4-980f-53b0a10d9b19"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="5edaac3c-fa4d-4d07-84c6-2c827ec59f66" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9db5f990-5bf3-40cf-bee9-65abeb693a16">
+                    <entityRef entityUuid="718c7013-4d4c-48e8-ae8f-86b5a41ca65c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0db294d3-fcdb-4e02-8ce8-e41e806dc8ee" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d61d973e-3d0e-4f9b-80df-216bfdc1ecf0">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0862218a-c7e0-4b6c-9c9e-1f566608dd95" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="38174cde-819c-40bc-aafd-3719ed9c8dae">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

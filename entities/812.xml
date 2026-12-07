@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="812" entityType="COMPANY" entityUuid="e77919d8-903a-4d90-bbb5-3b7b25b233ae" state="ERS_APPROVED">
+    <revision>
+        <rev>ea4237e8-fe16-467f-941f-a17c58296259</rev>
+        <metadataRev>a897fa01-ffb8-40f8-b7c5-36f5fdeebc0b</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="18837cc8-b7ef-40d4-b459-adebd98e3c71" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0e29f7f5-835d-4a45-8b73-5c5a6bb5bfb1">Kampelička AB XY</string>
+            </items>
+        </part>
+        <part partUuid="d595af4f-8ca8-4a20-8d66-a6f758f7212b" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="b03cfcf8-bf5e-4524-a6d7-7cf6e5a1ace4"/>
+                <string type="BRIEF_DESC" uuid="f546c61f-c4b2-4f01-bf1b-5efce7564d12">peněžní ústav</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="c269f247-5584-4ba1-970f-a90cb26540b5">družstevní záložny (korporace), případně druhy družstevních záložen</string>
+            </items>
+        </part>
+        <part partUuid="a54dbb40-a799-4051-8811-e575a9c91d62" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b54056af-6698-4dc5-b534-ca349697706f">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ed2a22cb-628f-4636-9270-5d4c9a58a1ab" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8471e04d-0a0c-4b45-8158-c6d0c4f98ee7">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="f99e520b-3554-4b95-8877-c18fe34da366" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9ee736f7-139a-4db1-b304-ad3ec751ec87">
+                    <entityRef entityUuid="bcb6c3ec-714b-449b-adf4-637246946266"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

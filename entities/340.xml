@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="340" entityType="PUBLIC_ADMINISTRATION" entityUuid="be498ba4-e31a-415d-a3f5-51cdfdaaeb9b" state="ERS_APPROVED">
+    <revision>
+        <rev>93c7da8b-72ab-4486-873e-4ac719636ab7</rev>
+        <metadataRev>6cec3bfd-c28d-4d3e-8e1a-88920982aba4</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="284c068f-d484-4d29-9e10-c77435a157f6" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="d5fcd5f6-74a1-4a06-b01f-17bb0e805e0d">Landesernährungsamt XY</string>
+            </items>
+        </part>
+        <part partUuid="b256cb67-db61-4f25-93ae-bf0ca86132b0" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="4c81a8f5-870d-4441-b2a3-c01d356efce9">Zemský úřad pro výživu XY</string>
+            </items>
+        </part>
+        <part partUuid="43df1fe1-a564-4b40-8686-f8733665184c" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="8750367c-6f2b-424e-a9d5-1ba46fc11bfc"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60100" type="ZP_PRIL14_SKTEMAT" uuid="3edaa6e1-4f64-411c-b0e6-62df800bc69e"/>
+                <string type="BRIEF_DESC" uuid="7456fe9e-e27a-4dcf-9d87-be10a892739a">úřad německé okupační správy zřízený k přidělování potravin</string>
+            </items>
+        </part>
+        <part partUuid="d7f31fc7-1aa6-4cfa-9161-9c71e45bb9e0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="bd6aa5bd-e669-46da-82f8-fb39ebb4fa5b">
+                    <entityRef entityUuid="74a4d511-3b13-4a22-90aa-12f337d7d7b8"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="541a283c-3436-4e9e-bfe3-fa81cfcd59bc" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a94b7a2a-377a-443d-8e8c-f60525d676f6">
+                    <entityRef entityUuid="36f3c283-8b16-45f4-980f-53b0a10d9b19"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="bf7d44c1-b76e-47ac-80f8-d7aa56ef1432" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="108661ec-55bf-4869-af11-d648f578fa59">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="969b06ab-8732-4edc-a552-e72b009ea3eb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5a18e40a-4f55-4a93-ad9e-764e0c15c48b">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="942fbe2c-0865-4a0d-b2e2-afb901767fa8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2be9aa0e-5f7d-4619-b10d-ecc3100b3699">
+                    <entityRef entityUuid="a3525d2b-c183-4ebb-ae7e-2ad6c0890c98"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

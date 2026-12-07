@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1223" entityType="CLUB" entityUuid="8ba243c4-c267-48b4-b96c-8b98059bd356" state="ERS_APPROVED">
+    <revision>
+        <rev>bdab8813-8099-4881-9541-e32aab5d80e6</rev>
+        <metadataRev>d8281ba5-c18f-473c-bdd9-10587b3d9e17</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="368bf740-7ee9-4f00-bf9b-7eec5d83044b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="b70af6f1-a57c-4b7d-8d64-2ee2217f77c4">Junák</string>
+                <string type="NM_MINOR" uuid="fe55d85e-2b56-4d1a-9b91-c00dfd46022d">Středisko XY</string>
+            </items>
+        </part>
+        <part partUuid="10f9644e-fd3f-43ce-8998-4b980188301b" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="fc89f885-4f9a-4ac2-a70e-e1ff414fb51c">Junák - český skaut; Svaz junáků - skautů Republiky československé; Svaz junáků - skautů a skautek Republiky československé; Junák - ústředí skautské výchovy</string>
+                <string type="NM_MINOR" uuid="7b659814-2531-4b9d-8757-aa6b8b37106f">Středisko XY</string>
+            </items>
+        </part>
+        <part partUuid="e2c81c7d-e943-40d8-a0ef-c8a67b4a9c0e" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="c119c686-f04b-4c07-8815-618cf00f03b5"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_200300" type="ZP_PRIL14_SKTEMAT" uuid="681cc962-e826-4761-bfdc-2583e8433fb3"/>
+                <string type="BRIEF_DESC" uuid="0311cac7-3648-44a4-a6ce-d78284c89bf9">regionální řídící orgán zájmového mládežnického sdružení</string>
+                <string type="ZP_PRIL14_CHRO" uuid="aa266e21-5826-4960-aa59-e1dab340fdf6">-1950</string>
+                <string type="ZP_PRIL14_NOTE" uuid="e0cb7c49-cf89-4463-90ca-0ea75f5ea307">Junák - český skaut (1914-1919), Svaz junáků - skautů Republiky československé (1919-1934), Svaz junáků - skautů a skautek Republiky československé (1934-1939), Junák - ústředí skautské výchovy (1939-1950)</string>
+            </items>
+        </part>
+        <part partUuid="dcc322b3-a043-432a-a09e-a18d90ed8dcb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0afa8def-d67a-4c08-ba8e-a24841290283">
+                    <entityRef entityUuid="07264a9b-2a9a-4efb-8564-2ee3e6ba63c9"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="b8a67ddf-255a-4e5e-8ba1-9e37ac73d2b9" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9579dcd3-f54f-422e-a029-701f93702f67">
+                    <entityRef entityUuid="6bd3da1a-629f-48a3-94ca-30f4c789451d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0d83bf4b-1593-4587-b72d-98241057b4ea" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="2d93bda4-7c8d-49bb-9b6f-812d2763d3c4">
+                    <entityRef entityUuid="0edd2e57-0139-4042-aed3-357b86b3f4d7"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1ddc6d74-1cbf-4f6c-accc-5bc804cce687" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="decb8688-fae5-4829-ac07-af1676eeca5b">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="69d90360-59c7-46d7-a9e3-ed65fed4b7e1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="eb3a2519-aa92-46da-954c-1fbeaf658e1a">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a4329f0a-91bd-44e2-9842-62184809e3cf" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="276b1d1f-3f1f-4ea4-9033-61c5ae9b4b4e">
+                    <entityRef entityUuid="5dbcab1b-086e-419f-849c-0435662f7812"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="02615590-5e9f-4226-a4cb-1d85c0e4e64d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8dfcb51b-7a13-45cc-9772-c214b8212a19">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

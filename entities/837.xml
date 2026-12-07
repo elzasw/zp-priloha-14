@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="837" entityType="HEALTH_AND_EDU" entityUuid="cb5b8023-5849-46ed-b983-450cde2ecf38" state="ERS_APPROVED">
+    <revision>
+        <rev>3106d3c9-d2b2-4256-9ceb-0901576a4195</rev>
+        <metadataRev>05bb7f20-83b5-4e75-859a-dd45342a5c0b</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="40d87b61-a2a1-421d-bb4b-07e13e60e9a9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="56926cc5-6d34-488b-8b7d-5bc2076398b5">Poliklinika XY</string>
+            </items>
+        </part>
+        <part partUuid="a15f0f56-fd41-4f19-bec8-ac1d984eded7" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_MOD_MAIN" type="ZP_PRIL14_OBLIGATION" uuid="54e8b6bd-5d3d-416e-9798-55d4210040f1"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_160210" type="ZP_PRIL14_SKTEMAT" uuid="3c79cc2b-d5a4-488b-a0ba-26e2e9d39f31"/>
+                <string type="BRIEF_DESC" uuid="789f8848-97af-4303-bc18-697b93a9d3a7">zdravotnické zařízení ambulantní</string>
+                <string type="ZP_PRIL14_NOTE" uuid="825a7361-6fec-4701-a7b3-b867ab1cc6dc">s. r. o., soukromá, veřejná</string>
+                <string type="ZP_PRIL14_THEME_NOTE" uuid="460444eb-9428-447a-a5f0-5445f0a29792">veřejnoprávní korporace (případně jejich druhy), nebo soukromoprávní korporace
+korporativnost - např. společnosti s ručením omezeným</string>
+            </items>
+        </part>
+        <part partUuid="bac41d95-1868-42fd-bce6-dd51ed58fcf3" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="7fb13017-1a38-4113-a299-6a1b41e4577f">
+                    <entityRef entityUuid="5d9eaf00-dcd3-4bba-bce2-c1602bc2da95"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

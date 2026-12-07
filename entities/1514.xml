@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1514" entityType="CHURCH" entityUuid="caa8d760-5def-4a26-b525-feda639c91b8" state="ERS_APPROVED">
+    <revision>
+        <rev>92fe8317-5d37-4c33-af24-b287aa5958db</rev>
+        <metadataRev>247616f2-cc32-4a8d-9640-5fcb33204934</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="e91a5790-4406-41ee-ae5f-66f4c0b03a63" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="c7d8a060-4f18-426f-afdf-3c330fb73975">Děkanský úřad XY</string>
+            </items>
+        </part>
+        <part partUuid="71281020-6479-4349-878f-db620fe3ce13" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="9dbec7d4-799b-47c3-b70e-46098a55245a">Děkanství XY</string>
+            </items>
+        </part>
+        <part partUuid="3fcb9c75-b3af-435e-b25b-31528256eded" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="dad06717-d538-4ff1-aabc-271c350e7bd0">Dekanalamt XY</string>
+            </items>
+        </part>
+        <part partUuid="0ae799c7-fbcf-4eca-bc19-3c6cae2c5970" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="1eda7a59-13ce-4401-a931-9f626ed43aae"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_250140" type="ZP_PRIL14_SKTEMAT" uuid="665db8d3-0e56-43ce-8258-743d9a555e9e"/>
+                <string type="BRIEF_DESC" uuid="6c67deda-f8ae-4616-961f-1884ecc3d983">místní organizační jednotka římskokatolické církve</string>
+                <string type="ZP_PRIL14_NOTE" uuid="f590d23a-cb7a-40a4-a420-8b2dc1c1a50f">platí pouze pro Čechy, na Moravě má termín děkanství jiný význam!; VAR se používá dle období existence</string>
+                <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="b39636bb-a92e-4515-81d8-122bed3f746c">soukromoprávní korporace
+veřejnoprávní korporace</string>
+            </items>
+        </part>
+        <part partUuid="c4657c9f-c07d-4227-a2cb-d7610ffb590b" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="75b4fff5-aff2-4621-a7b0-570aa1c6744b">
+                    <entityRef entityUuid="9b687b5c-0d82-44e3-a87e-aeeba9e2f73d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="84df117c-fc2a-464c-bbf8-1c591e7e27d0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8cf907fa-d36c-4b97-96f0-4004fe702150">
+                    <entityRef entityUuid="2d26f311-561e-4bce-9e7e-d55212b12b17"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2e5b7e5f-eeb0-4806-96db-27a80ca3b251" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9c257714-51e4-46b2-b37f-f7d8f73a4eda">
+                    <entityRef entityUuid="1d473ea2-fb63-4fb9-9185-af683ce3c47f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2089d08e-7679-4a8b-8e3a-591499f2bd75" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="9697fc88-1a2a-498c-a499-0cbdf6d55de7">
+                    <entityRef entityUuid="724ca7c4-e049-43bd-97ce-49ed422b5370"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

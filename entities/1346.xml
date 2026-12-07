@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1346" entityType="GUILD" entityUuid="1e0ae9e9-3ff7-41e5-8537-6e55911e7a80" state="ERS_APPROVED">
+    <revision>
+        <rev>fcfbec00-0b23-410e-b91d-3af5acb7d243</rev>
+        <metadataRev>5434ef5c-9b92-4c6d-b186-71f50436c66c</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="67a06be6-8142-41db-8dc8-10321bccf90c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="dbb03db2-f13e-4d0b-9eac-81ef80d3104e">Československý svaz požární ochrany</string>
+                <string type="NM_MINOR" uuid="71c4fc78-0062-4cc3-b6ff-b1d100113fbe">Okresní výbor XY</string>
+            </items>
+        </part>
+        <part partUuid="e4ce536f-8037-4c17-9a72-56a4c1fcefdd" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="f87f26cb-01a2-4893-9cfe-4ba37b9d6bd9">OV ČSPO XY; Český svaz požární ochrany; Svaz požární ochrany</string>
+                <string type="NM_MINOR" uuid="15a1cdbd-6855-433e-8fe4-7e79e14142d4">Okresní výbor XY</string>
+            </items>
+        </part>
+        <part partUuid="d970d6d0-0a30-4068-a5ec-40280e2ce593" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="8e1a66ad-d3be-4262-850a-52f7b8be5901"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_210300" type="ZP_PRIL14_SKTEMAT" uuid="e2ab9924-c714-4d4e-a932-1e9a8bc911d1"/>
+                <string type="BRIEF_DESC" uuid="73c903ac-e530-42d0-8477-ffa163774590">regionální řídící orgán zájmového hasičského sdružení</string>
+                <string type="ZP_PRIL14_CHRO" uuid="9726eb2f-82d6-4377-bdbc-96cb79ab2d94">1952-1992</string>
+            </items>
+        </part>
+        <part partUuid="85251172-dcde-453d-9645-87eb2ead074d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="b33ded2c-f52d-48dc-b23f-2e6fb139920c">
+                    <entityRef entityUuid="8ec3e2f0-cf06-40c9-9c88-a4464ea9340d"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="c7b1dfa5-6824-41b6-bdeb-76596fb3e437" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="0a185c02-c931-4811-8945-3bdd8569f3fa">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="1fe6bd9d-0f09-4a27-8733-7e3c79ad4179" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d1e53a6a-2a91-4d15-b356-6bcc804aa1cf">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="e8736f22-a3ac-456a-8eaf-cffb9f02cf49" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="14267e0d-cc44-4d30-835c-e217239c2719">
+                    <entityRef entityUuid="99ff3412-d649-4ce9-96dd-707ed6a5948c"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="65ea1b10-dde7-4dca-a59e-492a1f6d38b0" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="987d14c6-f98f-4beb-97a7-c398770f6509">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="322fb266-269b-4ff0-a880-710b59ff60e4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5f0ebcf4-bfb4-482e-9741-4e6aca87258f">
+                    <entityRef entityUuid="23e17da8-4f62-4074-a2b3-91839f286287"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

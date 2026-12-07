@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="1308" entityType="CLUB" entityUuid="10f28552-9b42-4e24-83e1-b1783df3005f" state="ERS_APPROVED">
+    <revision>
+        <rev>7eb59096-a300-4b04-9fad-60deebd4443b</rev>
+        <metadataRev>d63245ad-00d4-4626-b639-2d0ac048f57a</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="826503d6-8f40-4c50-984d-faeda0f042cb" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="5584769e-2937-4caf-a327-f6548e630306">Česká astronomická společnost XY</string>
+            </items>
+        </part>
+        <part partUuid="6383997d-3def-4600-be16-b71676820229" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="b521952a-0449-4f09-94c5-fdca9cf96543"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_201600" type="ZP_PRIL14_SKTEMAT" uuid="0108fb8a-664f-4e31-a36f-9fd91e326a94"/>
+                <string type="BRIEF_DESC" uuid="21bfe4e0-1b58-4b50-8822-c985d8767b22">odborné sdružení</string>
+            </items>
+        </part>
+        <part partUuid="666077d5-402a-4645-9a0c-534dc86cd624" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="cab5ccf6-da13-485c-8230-1d8909c7ab79">
+                    <entityRef entityUuid="cf2d4493-4626-4dbd-93e7-0f2ece44d306"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="3c6b6f82-efd8-4000-988b-4cff0ae68aeb" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="a840b7b7-9b83-4915-bdbb-a6b1c862abba">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="91068322-cf98-49b7-b7d5-e3248eda1bfa" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6bf81806-a800-4f76-aa9a-df5e794d9ed3">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="971" entityType="COMPANY" entityUuid="65ca7e6c-02b7-4a06-9e52-0229611426fa" state="ERS_APPROVED">
+    <revision>
+        <rev>d916adff-149a-4745-b0c2-1931201234cb</rev>
+        <metadataRev>19044979-1860-4f0b-a76e-f8492da33c4f</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="103a5b97-5211-498d-b51c-b40a2a557ce9" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="246fd704-8e0c-40f3-b027-0bd065d45a0d">Zdravotní pojišťovna Škodováků Plzeň</string>
+            </items>
+        </part>
+        <part partUuid="ef72242e-c3ab-4476-a9c4-a22ad5330a1e" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_EXAMPLE" type="ZP_PRIL14_OBLIGATION" uuid="15ecc26c-a1d4-4ff2-ae22-7c2b30f7ee35"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_170700" type="ZP_PRIL14_SKTEMAT" uuid="acf0ba7c-5104-48e0-add9-ce436f24e9f4"/>
+                <string type="BRIEF_DESC" uuid="c9b34668-4215-4ee6-b639-5901fa1d4f51">orgán poskytující veřejné zdravotní pojištění</string>
+            </items>
+        </part>
+        <part partUuid="2e919610-29f2-42b7-a28c-02d90c370bb8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c7999d67-f012-4942-87d2-197fd13317bc">
+                    <entityRef entityUuid="7136aa3c-3612-4977-a5a2-208d1379cd5f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="2ccae3b6-e47b-4552-b7e2-a3ff0d06bb47" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="6ebc128e-8552-4532-9ce6-02ae73fde39a">
+                    <entityRef entityUuid="91bed5f3-2101-4e24-a9ba-940b956d7b2a"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="499" entityType="PUBLIC_ADMINISTRATION" entityUuid="4c2fb796-66c6-44aa-b05d-e4c4a1e4a9cd" state="ERS_APPROVED">
+    <revision>
+        <rev>ef820d95-2105-4c99-bfe2-8477b1ce3b5d</rev>
+        <metadataRev>b55f1203-4433-4881-92dc-55a40b296ebf</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="aaec58e7-0868-4816-bb6b-501dc86ee346" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="bfdf5ae2-a3eb-440d-882c-6adaa002c1cf">Živnostenský soud XY</string>
+            </items>
+        </part>
+        <part partUuid="b1a0def5-b5cd-4753-834f-5fce009acfdb" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="e0f20acc-f693-4dfb-8bba-179fed7a55ae">Gewerbegericht XY</string>
+            </items>
+        </part>
+        <part partUuid="6b4501a0-b03f-4c83-af00-3d49376b8518" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="15a602d6-466b-42ba-84a0-63196519647a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_70200" type="ZP_PRIL14_SKTEMAT" uuid="12454812-95b2-4b9a-9edc-23ad113f2963"/>
+                <string type="BRIEF_DESC" uuid="7aac7d7e-ef12-4662-a349-ede6b9210b83">justiční orgán; specializovaný soud první instance</string>
+            </items>
+        </part>
+        <part partUuid="ad08b5d4-57f7-4791-9980-169a9c7134b1" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4873a41f-d1d3-46d3-bf02-60f919b1ff84">
+                    <entityRef entityUuid="9dd99d02-574c-4070-9db4-a9d6e33da536"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="505533f3-0739-4ff0-97b2-b8978c322ea2" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="838a1bba-dde6-452a-8257-90c97d5fb893">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="a1218f2a-c43e-4c7c-a57b-d91c427ff9de" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="5dde49aa-78ac-42e2-b7f3-af1f95180ed7">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

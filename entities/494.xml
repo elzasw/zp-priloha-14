@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="494" entityType="CLUB" entityUuid="21258fe7-6b5c-4d27-a3e9-9248259c9866" state="ERS_APPROVED">
+    <revision>
+        <rev>7071e1fa-952a-4c6d-8b92-e5574567132d</rev>
+        <metadataRev>2566779f-bb12-497d-a9d6-8ee3954b8cb1</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="b3cc7907-4a66-45d5-8bd8-9712a85c0e3e" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="11ff63ce-e0ae-4038-9854-5d94a2f0ca42">Bund Deutscher Osten</string>
+                <string type="NM_MINOR" uuid="d4493eec-07bd-4f2c-ac59-3399a1ef0767">Kreisverband XY</string>
+            </items>
+        </part>
+        <part partUuid="33448a39-fb7c-4d26-ad7b-05b154f54615" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="5c18d6c6-2829-4843-92a2-afd14c6f8509">BDO; Spolek německého východu; Spolek Němců z východu</string>
+                <string type="NM_MINOR" uuid="66d2838c-f849-4800-aed5-793936d5f566">Kreisverband XY; Okresní svaz XY</string>
+            </items>
+        </part>
+        <part partUuid="b7b28588-4e6a-44f9-ba60-3d4babcbfe9f" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="aaccc3a4-5581-4511-8496-504ee95ccb2a"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60800" type="ZP_PRIL14_SKTEMAT" uuid="d78e0cc5-3115-4588-b61f-2037afb1c456"/>
+                <string type="BRIEF_DESC" uuid="e25bae7b-2a5c-4d1c-9f2c-7ab2ff2bc018">organizace pro kulturní a sociální podporu německého obyvatelstva v zahraničí</string>
+            </items>
+        </part>
+        <part partUuid="808ac0f8-9f2f-476b-8105-3d8b3222ebc8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="623eb0cb-b70d-4682-81f9-f9d032c8536a">
+                    <entityRef entityUuid="fcff895f-90b7-416d-9c6f-1c0bfacd2cfc"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="597617dd-e19b-4225-94dc-58a46948677d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d8beeb8d-a2d3-4178-9bef-e57f7a456ec2">
+                    <entityRef entityUuid="8e3103d6-745c-4458-a174-91c52c0112e4"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="0a3d1bf7-0894-4a9d-9bec-0d655e92f94d" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="4dff83db-f4b2-46fe-b144-d786884dec91">
+                    <entityRef entityUuid="7c657f5b-d476-4940-ab10-53b95235f32f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="d9f89702-fa37-48bd-84c3-f361181825cd" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="1688bfee-4630-4241-bd95-242dc863a33b">
+                    <entityRef entityUuid="753c18c7-cc81-474b-b7a1-b6fdc39815d3"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="cd585d18-c4d6-4bb1-9cd8-f188d8eabb34" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="d2f66344-9673-4c04-96be-daad0d3b9266">
+                    <entityRef entityUuid="11b89be8-f4c1-4f17-a6e2-2e694aa30c7f"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>

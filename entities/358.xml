@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<entity xmlns="http://cam.tacr.cz/2025" entityId="358" entityType="PUBLIC_ADMINISTRATION" entityUuid="e685385f-5456-4aa6-a39f-2ca5d496d2e3" state="ERS_APPROVED">
+    <revision>
+        <rev>2dca2ef1-d2dd-4492-9f56-2535e591fddd</rev>
+        <metadataRev>e48a8f36-b85f-483e-8a1c-0ab04943c534</metadataRev>
+        <user>
+            <id>import</id>
+            <name>import</name>
+        </user>
+        <createdAt>2026-12-05T00:00:00Z</createdAt>
+    </revision>
+    <parts>
+        <part partUuid="cb5efebc-0809-4110-8a59-2a65f3b3872c" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="0508babd-e43f-44ff-aab3-c56b8bf22c1a">Punzierungsamt XY</string>
+            </items>
+        </part>
+        <part partUuid="e8d3b47b-1536-4df9-92c7-b86207e85a8a" type="PT_NAME">
+            <items>
+                <string type="NM_MAIN" uuid="6c55f8b3-ce31-4142-be09-3b214d864b6c">Puncovní úřad XY</string>
+            </items>
+        </part>
+        <part partUuid="9a169797-5c96-4db1-9441-df4c9f1c7bcb" type="PT_BODY">
+            <items>
+                <enum spec="ZP_PRIL14_OBL_FULL" type="ZP_PRIL14_OBLIGATION" uuid="2e6f6704-70c9-453a-84c8-03e6e3930ef9"/>
+                <enum spec="ZP_PRIL14_SKTEMAT_60200" type="ZP_PRIL14_SKTEMAT" uuid="5c3ad1a1-843d-4516-a224-ee5786e9c691"/>
+                <string type="BRIEF_DESC" uuid="6e6ace77-6243-425e-a570-885660ef5955">orgán německé okupační státní správy pro puncovnictví a zkoušení drahých kovů</string>
+            </items>
+        </part>
+        <part partUuid="df742d90-973d-46a8-a466-d80f756900b8" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="8d52f5ad-41d4-4910-9664-da2907449e9d">
+                    <entityRef entityUuid="2be409f3-ccaa-4d9d-a9ac-918752f3c14f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="10bf6f98-aa60-4a7c-933c-d06772ca6d6e" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="3a063e75-73bf-4fe6-8bbb-c0ba5a769c0e">
+                    <entityRef entityUuid="e8e1e01b-9bd9-47c3-801d-81fab682dd44"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="ad7b241a-57a5-41a6-959c-7c2cddea9a4f" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="c6caf5f0-b82c-465b-b267-ddca5e41a59f">
+                    <entityRef entityUuid="3a873bed-6fdd-4156-9ee6-8b4993255c0f"/>
+                </entityRef>
+            </items>
+        </part>
+        <part partUuid="53af19d0-cff2-4755-8d49-d35ef2efa1e4" type="PT_REL">
+            <items>
+                <entityRef spec="RT_THEME" type="REL_ENTITY" uuid="be31c39c-8fe1-4515-bdeb-b9a49f2903ff">
+                    <entityRef entityUuid="a3525d2b-c183-4ebb-ae7e-2ad6c0890c98"/>
+                </entityRef>
+            </items>
+        </part>
+    </parts>
+</entity>
