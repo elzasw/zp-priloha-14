@@ -2,10 +2,10 @@
   "layout": 2,
   "nextId": 1608,
   "transaction": {
-    "id": "b02d3a81-3555-420c-a0e9-e05bfa2511a1",
-    "time": "2026-12-07T13:05:26Z",
+    "id": "99436d41-6e3f-4529-bff5-a1a3a9df12fa",
+    "time": "2026-12-07T13:45:37Z",
     "source": "batch",
-    "batch": "dbfc782b-dead-4309-aece-3ef7130b15b7",
+    "batch": "92de3d45-9fd6-4afd-a0c2-ba143a2cd5c2",
     "user": "NArP: Národní archiv (Praha, Česko)"
   }
 }

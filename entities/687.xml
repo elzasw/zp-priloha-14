@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <entity xmlns="http://cam.tacr.cz/2025" entityId="687" entityType="HEALTH_AND_EDU" entityUuid="4f9ca705-9217-4878-908f-05d7cffbe1d2" state="ERS_APPROVED">
     <revision>
-        <rev>78db0494-0c72-4d6a-a4a1-99b1b3006aa7</rev>
-        <metadataRev>b24a4dc5-aa80-4962-ae02-ba1db280d107</metadataRev>
-        <prevRev>f3d119c3-a7a0-4192-8d82-00617500946d</prevRev>
+        <rev>8dd9771b-424d-4431-872b-80d258cddc8c</rev>
+        <metadataRev>c1cfd089-296a-4af9-b853-261d8e76afff</metadataRev>
+        <prevRev>78db0494-0c72-4d6a-a4a1-99b1b3006aa7</prevRev>
         <user>
             <id>1</id>
             <uuid>9f783015-b9af-42fc-bff4-11ff57cdb072</uuid>
             <name>NArP: Národní archiv (Praha, Česko)</name>
         </user>
-        <createdAt>2026-12-07T13:05:26Z</createdAt>
+        <createdAt>2026-12-07T13:45:37Z</createdAt>
         <participant>
             <role>EDITOR</role>
-            <lastChange>2026-12-07T13:05:17Z</lastChange>
+            <lastChange>2026-12-07T13:45:19Z</lastChange>
             <user>
                 <id>1</id>
                 <uuid>9f783015-b9af-42fc-bff4-11ff57cdb072</uuid>
@@ -21,7 +21,7 @@
         </participant>
         <participant>
             <role>APPROVER</role>
-            <lastChange>2026-12-07T13:05:23Z</lastChange>
+            <lastChange>2026-12-07T13:45:27Z</lastChange>
             <user>
                 <id>1</id>
                 <uuid>9f783015-b9af-42fc-bff4-11ff57cdb072</uuid>
@@ -49,6 +49,9 @@
                 <string type="ZP_PRIL14_THEME_NOTE" uuid="903c1b2d-832f-4331-9714-472ffd1f99e1">veřejnoprávní školy (případně jejich druh)
 veřejnoprávní korporace (případně jejich druh)</string>
                 <string type="ZP_PRIL14_THEME_AVOID_NOTE" uuid="d76cccb4-bd7f-4419-97d1-1918c2dc7bbd">úřady (korporace veřejné správy)</string>
+                <entityRef type="ZP_PRIL14_PREVIOUS_RECORD" uuid="610b13a3-9204-441d-b1f4-7fc17c6fedd6">
+                    <entityRef entityId="688"/>
+                </entityRef>
             </items>
         </part>
         <part partUuid="e4ad12df-ba4b-4136-95e3-bf3529442800" type="PT_REL">
