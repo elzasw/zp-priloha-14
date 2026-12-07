@@ -1,18 +1,38 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <entity xmlns="http://cam.tacr.cz/2025" entityId="687" entityType="HEALTH_AND_EDU" entityUuid="4f9ca705-9217-4878-908f-05d7cffbe1d2" state="ERS_APPROVED">
     <revision>
-        <rev>f3d119c3-a7a0-4192-8d82-00617500946d</rev>
-        <metadataRev>0682124b-e4ba-49ff-9006-da05eab49837</metadataRev>
+        <rev>78db0494-0c72-4d6a-a4a1-99b1b3006aa7</rev>
+        <metadataRev>b24a4dc5-aa80-4962-ae02-ba1db280d107</metadataRev>
+        <prevRev>f3d119c3-a7a0-4192-8d82-00617500946d</prevRev>
         <user>
-            <id>import</id>
-            <name>import</name>
+            <id>1</id>
+            <uuid>9f783015-b9af-42fc-bff4-11ff57cdb072</uuid>
+            <name>NArP: Národní archiv (Praha, Česko)</name>
         </user>
-        <createdAt>2026-12-05T00:00:00Z</createdAt>
+        <createdAt>2026-12-07T13:05:26Z</createdAt>
+        <participant>
+            <role>EDITOR</role>
+            <lastChange>2026-12-07T13:05:17Z</lastChange>
+            <user>
+                <id>1</id>
+                <uuid>9f783015-b9af-42fc-bff4-11ff57cdb072</uuid>
+                <name>NArP: Národní archiv (Praha, Česko)</name>
+            </user>
+        </participant>
+        <participant>
+            <role>APPROVER</role>
+            <lastChange>2026-12-07T13:05:23Z</lastChange>
+            <user>
+                <id>1</id>
+                <uuid>9f783015-b9af-42fc-bff4-11ff57cdb072</uuid>
+                <name>NArP: Národní archiv (Praha, Česko)</name>
+            </user>
+        </participant>
     </revision>
     <parts>
         <part partUuid="eec2179f-9fc3-4c9e-ba84-8932757946d4" type="PT_NAME">
             <items>
-                <string type="NM_MAIN" uuid="983730c1-b0ab-4ee0-a2c9-597e54ddf0d8">Pomocná škola XY</string>
+                <string type="NM_MAIN" uuid="983730c1-b0ab-4ee0-a2c9-597e54ddf0d8">Pomocná škola XYZ</string>
             </items>
         </part>
         <part partUuid="6a8499cd-61c8-4d51-9e95-54ea0b7c6da8" type="PT_NAME">
