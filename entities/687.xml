@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <entity xmlns="http://cam.tacr.cz/2025" entityId="687" entityType="HEALTH_AND_EDU" entityUuid="4f9ca705-9217-4878-908f-05d7cffbe1d2" state="ERS_APPROVED">
     <revision>
-        <rev>8dd9771b-424d-4431-872b-80d258cddc8c</rev>
-        <metadataRev>c1cfd089-296a-4af9-b853-261d8e76afff</metadataRev>
-        <prevRev>78db0494-0c72-4d6a-a4a1-99b1b3006aa7</prevRev>
+        <rev>24810499-ab2d-4e96-a663-67cb6d72364f</rev>
+        <metadataRev>1300bed1-7b43-4ecf-9886-132913391199</metadataRev>
+        <prevRev>8dd9771b-424d-4431-872b-80d258cddc8c</prevRev>
         <user>
             <id>1</id>
             <uuid>9f783015-b9af-42fc-bff4-11ff57cdb072</uuid>
             <name>NArP: Národní archiv (Praha, Česko)</name>
         </user>
-        <createdAt>2026-12-07T13:45:37Z</createdAt>
+        <createdAt>2026-12-08T08:27:50Z</createdAt>
         <participant>
             <role>EDITOR</role>
-            <lastChange>2026-12-07T13:45:19Z</lastChange>
+            <lastChange>2026-12-08T08:27:42Z</lastChange>
             <user>
                 <id>1</id>
                 <uuid>9f783015-b9af-42fc-bff4-11ff57cdb072</uuid>
@@ -21,7 +21,7 @@
         </participant>
         <participant>
             <role>APPROVER</role>
-            <lastChange>2026-12-07T13:45:27Z</lastChange>
+            <lastChange>2026-12-08T08:27:47Z</lastChange>
             <user>
                 <id>1</id>
                 <uuid>9f783015-b9af-42fc-bff4-11ff57cdb072</uuid>
@@ -32,7 +32,7 @@
     <parts>
         <part partUuid="eec2179f-9fc3-4c9e-ba84-8932757946d4" type="PT_NAME">
             <items>
-                <string type="NM_MAIN" uuid="983730c1-b0ab-4ee0-a2c9-597e54ddf0d8">Pomocná škola XYZ</string>
+                <string type="NM_MAIN" uuid="983730c1-b0ab-4ee0-a2c9-597e54ddf0d8">Pomocná škola XY</string>
             </items>
         </part>
         <part partUuid="6a8499cd-61c8-4d51-9e95-54ea0b7c6da8" type="PT_NAME">
